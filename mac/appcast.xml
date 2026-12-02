@@ -6,6 +6,51 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.41.0 — One strip says why a message can’t go</title>
+            <pubDate>Wed, 02 Dec 2026 17:10:32 +0000</pubDate>
+            <sparkle:version>112</sparkle:version>
+            <sparkle:shortVersionString>1.41.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>Coming from 1.39.1 or older? Turn dictation on once</h2>
+                <ul>
+                <li>To your Mac, Abalone has been a new app since 1.40.0. So macOS asks again for the Microphone and for Keyboard access (macOS calls it Accessibility). Until both are on, dictation and Scribe are off. Chats and Agents work as before.</li>
+                <li>A card drops from the notch: “Dictation is off”, with Microphone, Keyboard access and one Turn On button. Press it and follow the two steps macOS shows. When both are on, the notch says “Ready — hold Fn to start”.</li>
+                <li>You stay signed in. Your settings, shortcuts, history and app icon are kept.</li>
+                <li>Already did this on 1.40.0? Nothing is asked again.</li>
+                </ul>
+                <h2>When a message can’t be sent, one strip says why</h2>
+                <ul>
+                <li>The reason is always in one amber strip above the message box, with one button that fixes it: Upgrade plan, Update card, Sign in or Carry on.</li>
+                <li>Nothing is said inside the box any more. Send stays the arrow and greys out until the message can go.</li>
+                <li>While a message can’t go, Return sends nothing and opens nothing, and the same for a message spoken with the dictation key. Your words stay in the box. Before, Return could open the Upgrade screen or a sign-in.</li>
+                <li>The sign-in button says “Sign in”.</li>
+                </ul>
+                <h2>A payment that didn’t go through is easier to see</h2>
+                <ul>
+                <li>The strip says “Your last payment didn’t go through. AI provided by Abalone is paused until it’s paid.” with Update card.</li>
+                <li>Your picture at the foot of the sidebar gets an amber dot. The account menu says “Payment failed” next to your plan, and its first row is Update card.</li>
+                <li>Dictation keeps working.</li>
+                </ul>
+                <h2>Taking control of the cloud computer gives you the whole screen</h2>
+                <ul>
+                <li>When you press Take control, the chat folds to one line in its corner, so the computer fills the window. Click the line to open the chat; press – to fold it again.</li>
+                <li>When you give the computer back, or control ends by itself, the chat opens again.</li>
+                </ul>
+                <h2>Skip on a question is a small × at its top right</h2>
+                <ul>
+                <li>A question from your Agent has a × at the right end of the question’s line. It does what Skip did: the Agent carries on without your answer. The word “Skip” at the bottom of the card is gone.</li>
+                <li>The sign-in card and the card that asks for an API key have the same ×.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.41.0/Abalone-1.41.0.dmg"
+                sparkle:edSignature="04VlEnPll8ouoJIuRoCvDIseaKRq1TlgviLmqkEBNO2tri3wqtDrw2paiNz/IPOTyhEhmSPhQYiiBheHrdJFCQ=="
+                length="161308994"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.40.0 — One Turn On for dictation, and locks that name their plan</title>
             <pubDate>Wed, 02 Dec 2026 11:32:05 +0000</pubDate>
             <sparkle:version>111</sparkle:version>
