@@ -6,6 +6,85 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.42.0 — Chats open at their end, and your Mac’s keys work on the cloud computer</title>
+            <pubDate>Thu, 03 Dec 2026 00:11:44 +0000</pubDate>
+            <sparkle:version>113</sparkle:version>
+            <sparkle:shortVersionString>1.42.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>Coming from 1.39.1 or older? Turn dictation on once</h2>
+                <ul>
+                <li>To your Mac, Abalone has been a new app since 1.40.0. So macOS asks again for the Microphone and for Keyboard access (macOS calls it Accessibility). Until both are on, dictation and Scribe are off. Chats and Agents work as before.</li>
+                <li>A card drops from the notch: “Dictation is off”, with Microphone, Keyboard access and one Turn On button. Press it and follow the two steps macOS shows. When both are on, the notch says “Ready — hold Fn to start”.</li>
+                <li>You stay signed in. Your settings, shortcuts, history and app icon are kept.</li>
+                <li>Already did this on 1.40.0 or 1.41.0? Nothing is asked again.</li>
+                </ul>
+                <h2>A chat opens at its end</h2>
+                <ul>
+                <li>Every chat opens on its newest message and stays there while it loads, until you scroll. A long chat no longer opens at its top or in its middle.</li>
+                <li>A question waiting for you shows whole, just above the message box.</li>
+                <li>Pressing a row in the Inbox opens its chat on that row’s card.</li>
+                </ul>
+                <h2>A chat that needs you looks different from a new reply</h2>
+                <ul>
+                <li>While a chat waits for you, for example a question or a message draft, its row in the sidebar has an amber dot and a bold title.</li>
+                <li>A blue dot now means only a new reply you haven’t seen yet.</li>
+                <li>The dot by the notch’s face takes the same colours for your first pinned Agent, and so does the chat’s own “Waiting for you” line.</li>
+                <li>Answer the card and the row goes plain at once.</li>
+                </ul>
+                <h2>Your Mac’s keys work on the cloud computer</h2>
+                <ul>
+                <li>After you press Take control, keys do on the computer what they do on your Mac: ⌘C, ⌘V, ⌘Z, ⌘T and the rest, with no click on the screen first.</li>
+                <li>⌘V pastes what you copied on your Mac, once per press.</li>
+                <li>⌘← and ⌘→ go to the start and end of a line, ⌥← and ⌥→ jump a word, Shift with an arrow selects, ⌥Delete deletes a word and ⌘Delete the line.</li>
+                <li>⌘-click opens a link in a new tab, and Control-click opens the right-click menu.</li>
+                <li>Abalone’s own keys still work while you hold the computer: ⌘Q, ⌘H, ⌘M, ⌘, for Settings, ⌘N for a new chat and ⌘K for search.</li>
+                <li>Not yet: Shift-Tab, ⌘[ and ⌘] for back and forward, accented letters typed with ⌥, emoji, Chinese, Japanese and Korean input, and smooth or sideways scrolling (scrolling moves in steps). These need a newer cloud computer.</li>
+                </ul>
+                <h2>“Update available” shows up sooner</h2>
+                <ul>
+                <li>If Abalone can’t reach the update server when it opens, for example while Wi-Fi is still connecting, it tries again after 1, 2, 4 and 8 minutes, then every 15 minutes, until it gets an answer.</li>
+                <li>So “Update available” shows at the bottom left about a minute after you open Abalone, not an hour later.</li>
+                </ul>
+                <h2>A chat that is still loading shows its shape</h2>
+                <ul>
+                <li>A chat this Mac hasn’t opened before shows a grey outline of a conversation while it loads, then its messages. It never looks empty.</li>
+                <li>Send a message before it loads and your message shows at once, with a thin grey line over the message box until the rest of the chat arrives.</li>
+                <li>A chat you opened before shows its messages at once. If it takes more than half a second to catch up, the same thin line shows, then goes. Nothing moves when it goes.</li>
+                </ul>
+                <h2>The notch stays put while you dictate or Scribe</h2>
+                <ul>
+                <li>While you dictate or Scribe, pointing at the notch no longer drops down the panel with Dictate and Scribe. That includes dictating into Abalone’s own message box.</li>
+                <li>If you finish with the pointer still on the notch, the panel stays closed until you move the pointer away and back.</li>
+                <li>Over a message or “Cancelling… · Undo”, the pointer still holds the countdown.</li>
+                </ul>
+                <h2>Scribe says when the fast model writes</h2>
+                <ul>
+                <li>On the free plan, Scribe writes with a faster, simpler model. After your first draft, the Scribe badge in the notch shows a small bolt: “⚡Scribe”.</li>
+                <li>Under each draft, one grey line says “Scribe is on the fast model.” with Upgrade plan, which opens the plans with the one that gives Scribe the stronger model ringed.</li>
+                <li>Paid plans already write with a stronger model, with no update needed. They see no bolt and no line.</li>
+                </ul>
+                <h2>Auto-learn catches more of your fixes</h2>
+                <ul>
+                <li>Auto-learn now also watches Scribe drafts you insert, the same way it watches dictations.</li>
+                <li>Fix a word, then dictate again a couple of seconds later: Auto-learn now catches that fix. Before, it was thrown away.</li>
+                <li>Leave the text alone for 2 minutes and a word it learns is added to your dictionary quietly, without the “Learned” card.</li>
+                </ul>
+                <h2>A notch for the MacBook Pro with the Dynamic Island</h2>
+                <ul>
+                <li>On a MacBook Pro whose camera sits in a small island below the top edge of the screen, the notch has its own look: nothing at rest, a small pill with your Agent’s face while a chat is ready, and cards that hang from the island.</li>
+                <li>It is built from the sizes other developers reported for that Mac. We haven’t seen it on one yet, so tell us if anything looks off.</li>
+                <li>On every other Mac the notch looks exactly as before.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.42.0/Abalone-1.42.0.dmg"
+                sparkle:edSignature="ZvkI/JArWhbaDgO9r9u1cHvnjT9an1kIXroFvcECmArwwskPbpWwAJQSkJoii4CurivbgYso+51LK6M1Bce/Dw=="
+                length="161336655"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.41.0 — One strip says why a message can’t go</title>
             <pubDate>Wed, 02 Dec 2026 17:10:32 +0000</pubDate>
             <sparkle:version>112</sparkle:version>
