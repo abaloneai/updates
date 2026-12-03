@@ -6,6 +6,38 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.42.1 — Scribe shows a blue star on the stronger model</title>
+            <pubDate>Thu, 03 Dec 2026 04:35:03 +0000</pubDate>
+            <sparkle:version>114</sparkle:version>
+            <sparkle:shortVersionString>1.42.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>Coming from 1.39.1 or older? Turn dictation on once</h2>
+                <ul>
+                <li>To your Mac, Abalone has been a new app since 1.40.0. So macOS asks again for the Microphone and for Keyboard access (macOS calls it Accessibility). Until both are on, dictation and Scribe are off. Chats and Agents work as before.</li>
+                <li>A card drops from the notch: “Dictation is off”, with Microphone, Keyboard access and one Turn On button. Press it and follow the two steps macOS shows. When both are on, the notch says “Ready — hold Fn to start”.</li>
+                <li>You stay signed in. Your settings, shortcuts, history and app icon are kept.</li>
+                <li>Already did this on 1.40.0 or newer? Nothing is asked again.</li>
+                </ul>
+                <h2>A blue star for Scribe’s stronger model</h2>
+                <ul>
+                <li>On a plan that gives Scribe the stronger model, the Scribe badge in the notch now ends with a small blue star: “Scribe ✦”. It shows after your first draft since opening Abalone.</li>
+                <li>The bolt from 1.42.0 is gone. On the free plan the badge is the plain “Scribe”.</li>
+                <li>On the free plan, the line under each draft now reads “Scribe has a stronger model.” with Upgrade plan, which opens the plans with the right one ringed.</li>
+                </ul>
+                <h2>Your spoken request is easier to read</h2>
+                <ul>
+                <li>The request shown above a Scribe draft is brighter, so you can check what Scribe heard at a glance.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.42.1/Abalone-1.42.1.dmg"
+                sparkle:edSignature="72bMnUFe6R+r5jkt5jcMPzeNj4qFKp2T/LTRSCqlVeEEgJmg/UG6tHYgy1r1poHW/OkzrRui7E8JuRdV6LmoAQ=="
+                length="161338864"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.42.0 — Chats open at their end, and your Mac’s keys work on the cloud computer</title>
             <pubDate>Thu, 03 Dec 2026 00:11:44 +0000</pubDate>
             <sparkle:version>113</sparkle:version>
