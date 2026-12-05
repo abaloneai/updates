@@ -6,6 +6,49 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.42.2 — Scribe’s star from your first draft, and any Agent can find any chat</title>
+            <pubDate>Sat, 05 Dec 2026 16:33:40 +0000</pubDate>
+            <sparkle:version>115</sparkle:version>
+            <sparkle:shortVersionString>1.42.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>Coming from 1.39.1 or older? Turn dictation on once</h2>
+                <ul>
+                <li>To your Mac, Abalone has been a new app since 1.40.0. So macOS asks again for the Microphone and for Keyboard access (macOS calls it Accessibility). Until both are on, dictation and Scribe are off. Chats and Agents work as before.</li>
+                <li>A card drops from the notch: “Dictation is off”, with Microphone, Keyboard access and one Turn On button. Press it and follow the two steps macOS shows. When both are on, the notch says “Ready — hold Fn to start”.</li>
+                <li>You stay signed in. Your settings, shortcuts, history and app icon are kept.</li>
+                <li>Already did this on 1.40.0 or newer? Nothing is asked again.</li>
+                </ul>
+                <h2>Scribe’s blue star shows from your first draft</h2>
+                <ul>
+                <li>On a plan that gives Scribe the stronger model, the badge reads “Scribe ✦” from the first time you hold the Scribe key after opening Abalone. In 1.42.1 it showed only from the second draft.</li>
+                <li>After you upgrade, the star shows on your next Scribe with no restart.</li>
+                </ul>
+                <h2>An Agent can find a chat you had with another Agent</h2>
+                <ul>
+                <li>Ask any Agent about something you discussed before and it now searches your chats with all your Agents, not only its own.</li>
+                <li>When the chat was with another Agent, it tells you which one.</li>
+                </ul>
+                <h2>Connected apps say when they aren’t on your plan</h2>
+                <ul>
+                <li>On a plan without connected apps, the Connected apps window says so under its title, with Upgrade plan. Your connected accounts stay listed, and you can still add or remove one.</li>
+                <li>Your Agent now knows too. It tells you once that the app needs a plan and shows the app’s row, with no failed try first.</li>
+                <li>The button at the bottom of the sidebar says “Connected apps” beside its icon. Your apps’ logos show when the sidebar is wide enough, and a narrow sidebar shows the icon alone.</li>
+                </ul>
+                <h2>Two small fixes</h2>
+                <ul>
+                <li>A chat you open after Abalone has sat idle now loads by itself. Before, it could say “Lost the connection.” until you pressed Try again.</li>
+                <li>The small zoom strip (“100% − + Reset”) no longer shows over the chat’s top right buttons. Zoom with ⌘+, ⌘− and ⌘0, or from the View menu.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.42.2/Abalone-1.42.2.dmg"
+                sparkle:edSignature="5iw8D/jvS8HxuD38CLN20qRZQjY+j5kQ5zwJalhRGWYTUnKaQjzUaG2HQXHeYCsurSvOrE5ERqwxWxezlju7AA=="
+                length="161316727"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.42.1 — Scribe shows a blue star on the stronger model</title>
             <pubDate>Thu, 03 Dec 2026 04:35:03 +0000</pubDate>
             <sparkle:version>114</sparkle:version>

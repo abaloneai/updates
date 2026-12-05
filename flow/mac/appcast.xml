@@ -6,6 +6,21 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.42.2 — Scribe’s star from your first draft, and any Agent can find any chat</title>
+            <pubDate>Sat, 05 Dec 2026 16:33:40 +0000</pubDate>
+            <sparkle:version>115</sparkle:version>
+            <sparkle:shortVersionString>1.42.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:informationalUpdate>true</sparkle:informationalUpdate>
+            <link>https://updates.abalone.ai/download/mac</link>
+            <description><![CDATA[
+                <h2>Abalone has a new identity</h2>
+                <p>This update needs a fresh install — click <strong>Learn More</strong> to download it. It's 7 MB and takes about 30 seconds.</p>
+                <p>Open the downloaded file, drag <strong>Abalone</strong> to your Applications folder, then launch it. Your history, hotkey, and settings carry over automatically.</p>
+                <p>Once the new app is running, delete <strong>Abalone Flow</strong> from Applications.</p>
+            ]]></description>
+        </item>
+        <item>
             <title>Version 1.42.1 — Scribe shows a blue star on the stronger model</title>
             <pubDate>Thu, 03 Dec 2026 04:35:03 +0000</pubDate>
             <sparkle:version>114</sparkle:version>
