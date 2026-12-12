@@ -4,8 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Terms of Service — Abalone</title>
-    <meta name="description" content="The terms for using Abalone. Plain English.">
-    <link rel="canonical" href="https://updates.abalone.ai/flow/terms">
+    <meta name="description" content="The terms for using Abalone, in every Abalone app. Plain English.">
+    <link rel="canonical" href="https://abalone.ai/terms">
     <link rel="icon" type="image/svg+xml" href="https://updates.abalone.ai/flow/icon.svg">
     <style>
         :root {
@@ -29,6 +29,7 @@
             max-width: 720px;
             margin: 0 auto;
             padding: 64px 24px 96px;
+            overflow-wrap: break-word;
         }
         .back {
             /* The brand, as on the download page (flow/index.html .brand): the app icon and the name, linking home. */
@@ -53,6 +54,11 @@
         .updated {
             color: var(--muted);
             font-size: 14px;
+            margin-bottom: 32px;
+        }
+        .lead {
+            color: var(--muted);
+            font-size: 16px;
             margin-bottom: 32px;
         }
         h2 {
@@ -82,6 +88,7 @@
             margin-bottom: 16px;
         }
         li { margin-bottom: 8px; }
+        li ul { margin-top: 8px; margin-bottom: 0; }
         strong { color: var(--text); font-weight: 600; }
         table {
             width: 100%;
@@ -102,167 +109,137 @@
             font-weight: 600;
             background: var(--panel);
         }
+        @media (max-width: 600px) {
+            th, td { padding: 8px; }
+        }
+        hr { border: 0; border-top: 1px solid var(--panel-border); margin: 48px 0 24px; }
+        .contact {
+            background: var(--panel);
+            border: 1px solid var(--panel-border);
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 16px;
+        }
+        .contact .address {
+            font-size: 24px;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            margin-bottom: 8px;
+        }
+        .contact p:last-child { margin-bottom: 0; }
         footer {
             text-align: center;
             font-size: 12px;
             color: var(--muted);
-            padding: 24px 0 32px;
+            padding: 24px 24px 32px;
             letter-spacing: 0.02em;
         }
+        footer nav { font-size: 14px; margin-bottom: 8px; }
+        footer nav a { color: var(--muted); margin: 0 8px; }
+        footer p { font-size: 12px; color: var(--muted); margin: 0; }
+        footer nav a:hover { color: var(--text); }
     </style>
 </head>
 <body>
     <main>
-        <a class="back" href="https://abalone.ai/flow"><img src="https://updates.abalone.ai/flow/icon.svg" alt="" width="24" height="24">Abalone</a>
+        <a class="back" href="https://abalone.ai/"><img src="https://updates.abalone.ai/flow/icon.svg" alt="" width="24" height="24">Abalone</a>
 
         <h1>Terms of Service</h1>
-        <p class="updated">Last updated: 3 November 2026</p>
-
-        <p>
-            These are the terms for using <strong>Abalone</strong> (the Mac app), its
-            agents, and the
-            <a href="https://abalone.ai">abalone.ai</a> website (together,
-            &ldquo;Abalone&rdquo;). They're written in plain English. By signing in or
-            using Abalone, you agree to them. If you don't agree, please don't use it.
-        </p>
-        <p>
-            How we handle your data is in our
-            <a href="https://updates.abalone.ai/flow/privacy">Privacy Policy</a>, which
-            is part of these terms.
-        </p>
+        <p class="updated">Last updated: @@DATE@@</p>
+        <p>These are the terms for using <strong>Abalone</strong>: the Abalone Mac app, the Abalone iPhone app, the Abalone web app, its agents, and these pages of the <a href="https://abalone.ai">abalone.ai</a> website: its home page, abalone.ai/flow, /privacy, /terms, /support and /changelog (together, "Abalone"; the three apps together, "the Abalone apps"). They don't cover the older translation and writing tools elsewhere on abalone.ai, such as abalone.ai/translate. They're the same on every device, and where an app works differently, they say so. They're written in plain English. By signing in or using Abalone, you agree to them. If you don't agree, please don't use it.</p>
+        <p>How we handle your data is in our <a href="https://abalone.ai/privacy">Privacy Policy</a>, which is part of these terms.</p>
 
         <h2>Who we are</h2>
-        <p>
-            Abalone is provided by <strong>Vincent Wei Pte. Ltd.</strong>, a company
-            registered in Singapore, at 167 Jalan Bukit Merah, #05-12, Connection One,
-            Singapore 150167 (&ldquo;we&rdquo;, &ldquo;us&rdquo;). Contact:
-            <a href="mailto:hello@abalone.ai">hello@abalone.ai</a>.
-        </p>
+        <p>Abalone is provided by <strong>Vincent Wei Pte. Ltd.</strong>, a company registered in Singapore, at 167 Jalan Bukit Merah, #05-12, Connection One, Singapore 150167 ("we", "us"). Contact: <a href="mailto:hello@abalone.ai">hello@abalone.ai</a>.</p>
 
         <h2>Your account</h2>
         <ul>
-            <li>You sign in with your Google account. Keep it safe: what happens in your Abalone account is your responsibility.</li>
+            <li>You sign in with Google, with Apple, or with a code we email you; each app's sign-in screen shows the ways it offers. Keep the account you sign in with safe: what happens in your Abalone account is your responsibility.</li>
             <li>One person per account. Don't share an account or open extra accounts to get around your plan's limits.</li>
+            <li>One account works in every Abalone app: your plan, agents and chats are the same on each.</li>
         </ul>
 
         <h2>What Abalone does</h2>
-        <p>
-            Abalone turns your speech into text (dictation), writes drafts for you
-            (Scribe), and runs AI agents that do work for you. Dictation on your Mac
-            is free. Polish, Scribe, cloud dictation and agents use AI models that run
-            on our servers and those of our providers.
-        </p>
-        <p>
-            Abalone is a young product and changes often (see &ldquo;Changes to
-            Abalone&rdquo; below). Some features are marked as beta; they may change
-            more, or stop. We may ask you to update the app to keep using its cloud
-            features: an older version can stop working with our servers until you
-            update.
-        </p>
+        <p>Abalone turns your speech into text (dictation), writes drafts for you (Scribe), and runs AI agents that do work for you. Dictation in the Mac app is free. Polish, Scribe, cloud dictation and agents use AI models that run on our servers and those of our providers.</p>
+        <p>Abalone is a young product and changes often (see "Changes to Abalone" below). Some features are marked as beta; they may change more, or stop. We may ask you to update an app to keep using its cloud features: an older version can stop working with our servers until you update. The iPhone app is updated through the App Store.</p>
 
         <h2>Plans and prices</h2>
         <table>
             <thead>
-                <tr><th>Plan</th><th>Price</th><th>What it adds</th></tr>
+                <tr>
+                    <th>Plan</th>
+                    <th>What it adds</th>
+                </tr>
             </thead>
             <tbody>
-                <tr><td>Free</td><td>$0</td><td>Dictation, plus some Scribe, polish and cloud dictation each week. Agents need a paid plan.</td></tr>
-                <tr><td>Plus</td><td>$30 a month</td><td>Agents in chats and on Schedules, a cloud computer for them, connected apps, and more Scribe, polish and cloud dictation.</td></tr>
-                <tr><td>Pro</td><td>$100, $200 or $500 a month</td><td>Everything in Plus, with more usage at each size, and the Heavy level for your hardest work.</td></tr>
+                <tr>
+                    <td>Free</td>
+                    <td>Dictation, plus some Scribe, polish and cloud dictation each week. Agents on AI provided by Abalone need a paid plan.</td>
+                </tr>
+                <tr>
+                    <td>Plus</td>
+                    <td>Agents in chats and on Schedules, a cloud computer for them, connected apps, and more Scribe, polish and cloud dictation.</td>
+                </tr>
+                <tr>
+                    <td>Pro</td>
+                    <td>Everything in Plus, with more usage at each size, and the Heavy level for your hardest work.</td>
+                </tr>
             </tbody>
         </table>
-        <p>
-            Plan names and descriptions, such as &ldquo;3&times; more usage than
-            Plus&rdquo;, describe the plans relative to each other. They aren't a
-            promise of a fixed amount.
-        </p>
-        <p>
-            Prices are in US dollars and billed monthly. Your plan is with Vincent Wei
-            Pte. Ltd. Stripe processes your payment: you pay on Stripe's own page,
-            Stripe shows the total before you pay, and your card details go to
-            Stripe, not to us.
-        </p>
-        <p>
-            The app shows the plans on sale and their current prices. Subject to
-            applicable law, if the price of your plan goes up, we'll give you
-            reasonable notice, and the new price applies from your next renewal. You
-            can cancel before then.
-        </p>
+        <p>Plan names and descriptions, such as "3× more usage than Plus", describe the plans relative to each other. They aren't a promise of a fixed amount.</p>
+        <p>Plans are billed monthly. Your plan is with Vincent Wei Pte. Ltd. The app shows the plans on sale and their current prices before you buy, and the price you pay is the one shown then:</p>
+        <ul>
+            <li><strong>On the web and in the Mac app</strong>, prices are in US dollars. Stripe processes your payment: you pay on Stripe's own page, Stripe shows the total before you pay, and your card details go to Stripe, not to us.</li>
+            <li><strong>In the iPhone app</strong>, you buy through Apple's App Store, at the price the App Store shows for your country and currency. Apple takes the payment, and the App Store's terms on payment, billing and refunds apply instead of ours.</li>
+        </ul>
+        <p>We may change our prices, and what our plans include, from time to time, as we choose. If the price of a plan you pay for by card goes up, we'll tell you at least 30 days before, by email or in the app, and the new price applies from your next renewal, so you can cancel before then if you don't agree. For a plan bought through Apple, Apple's own rules on price changes apply.</p>
+        <p>A plan works in every Abalone app you sign in to with the same account, wherever you bought it. You have one plan at a time.</p>
 
         <h3>Usage limits</h3>
-        <p>
-            Every plan includes an amount of AI use, shared by your agents, Scribe,
-            polish and cloud dictation. It's counted two ways:
-        </p>
+        <p>Every plan includes an amount of AI use, shared by your agents, Scribe, polish and cloud dictation. It's counted two ways:</p>
         <ul>
-            <li><strong>A weekly limit.</strong> When the week's use is used up, the features that use it stop until it resets. Dictation on your Mac keeps working.</li>
+            <li><strong>A weekly limit.</strong> When the week's use is used up, the features that use it stop until it resets. Dictation in the Mac app keeps working.</li>
             <li><strong>A five-hour limit.</strong> Agents also stop when a five-hour session is used up, until it resets. Dictation and Scribe keep working until the week is used up.</li>
         </ul>
-        <p>
-            We set these limits, and at our sole discretion we may change them,
-            including how much each plan includes. We do this to manage capacity and
-            keep Abalone fast and fair. The app tells you when you get close to a
-            limit and when it resets (for example, &ldquo;Resets in 3 hours&rdquo;).
-            Unused use doesn't carry over to the next week or session.
-        </p>
+        <p>We set these limits, and at our sole discretion we may change them, including how much each plan includes. We do this to manage capacity and keep Abalone fast and fair. The app tells you when you get close to a limit and when it resets (for example, "Resets in 3 hours"). Unused use doesn't carry over to the next week or session.</p>
 
-        <h3>Renewal, changes and cancelling</h3>
+        <h3>Renewal, changes and cancelling: a plan bought by card</h3>
         <ul>
             <li>A paid plan renews every month until you cancel it.</li>
             <li><strong>Upgrades</strong> start right away. You pay the new plan's monthly price that day, less a credit for the unused part of your current month.</li>
             <li><strong>Downgrades and cancelling</strong> take effect at the end of the month you've paid for. You keep your plan until then, and you can undo the change until then.</li>
-            <li>Cancel in Settings &rarr; Usage &amp; Billing with <strong>Cancel plan</strong>, or through <strong>Manage billing</strong> (Stripe's page, where you also manage your card and see your invoices).</li>
-            <li>If a payment fails, agents pause until it's paid. Dictation keeps working. Update your card in Settings &rarr; Usage &amp; Billing.</li>
+            <li>Cancel in Settings → Usage &amp; Billing with <strong>Cancel plan</strong>, or through <strong>Manage billing</strong> (Stripe's page, where you also manage your card and see your invoices).</li>
+            <li>If a payment fails, your plan pauses until it's paid. Dictation in the Mac app keeps working. Update your card in Settings → Usage &amp; Billing.</li>
+        </ul>
+
+        <h3>Renewal, changes and cancelling: a plan bought through Apple</h3>
+        <ul>
+            <li>A plan you buy in the iPhone app is an auto-renewing subscription. The app shows its name, what it includes, its length (one month) and its price before you buy. It renews every month until you cancel it.</li>
+            <li>Change or cancel it in your Apple subscriptions (Manage subscription in the app, or <a href="https://apps.apple.com/account/subscriptions/">https://apps.apple.com/account/subscriptions/</a>). Apple's terms decide when a change or a cancel takes effect and what you're charged for it.</li>
+            <li>If Apple can't take a payment, your plan pauses until Apple can.</li>
+            <li><strong>Restore purchases</strong> in the app brings a plan you bought through Apple to the Abalone account you're signed in to. It can move between accounts once in each billing month.</li>
+            <li>If you buy a plan through Apple while a plan you pay for by card is still running, the card plan ends at once, without a refund for its unused part, and your Apple plan takes its place.</li>
         </ul>
 
         <h3>Refunds</h3>
-        <p>
-            <strong>Payments aren't refunded</strong>, except where the law requires it.
-            When you pay, you ask for your plan to start right away; where the law gives
-            you a right to withdraw from a purchase (for example in the EU or UK), you
-            agree that right ends once your plan starts. If a mistake on our side ever
-            starts a second plan for you, we cancel it and refund it in full. If a
-            payment for your current month is refunded, your plan ends at once.
-        </p>
+        <p><strong>Payments aren't refunded</strong>, except where the law requires it. When you pay, you ask for your plan to start right away; where the law gives you a right to withdraw from a purchase (for example in the EU or UK), you agree that right ends once your plan starts. If a mistake on our side ever starts a second plan for you, we cancel it and refund it in full. If a payment for your current month is refunded, your plan ends at once.</p>
+        <p>Refunds for a plan bought through Apple are Apple's to decide, under the App Store's terms, not these terms. You can ask Apple for one at <a href="https://support.apple.com/118223">https://support.apple.com/118223</a>. If Apple refunds it, your plan ends.</p>
 
         <h2>Agents act for you</h2>
-        <p>
-            An agent does real things on your behalf, with the access you give it:
-        </p>
+        <p>An agent does real things on your behalf, with the access you give it:</p>
         <ul>
             <li><strong>Connected apps</strong> (for example Gmail, Google Calendar, Notion or Slack): it reads what it needs. Before it changes something there, it shows you a card naming the action and the account, and does it only when you press the action's button. A message to other people is a draft you send yourself.</li>
             <li><strong>The cloud computer</strong>: a computer we run in the cloud for your agents, with its own browser. Its time counts toward your usage.</li>
-            <li><strong>Your Mac</strong>: with your permission, the browser built into the app, the folders you give an agent, and a look at your windows and screen.</li>
+            <li><strong>Your Mac</strong> (Mac app only): with your permission, the browser built into the app, the folders you give an agent, and a look at your windows and screen.</li>
         </ul>
-        <p>
-            You're responsible for what you ask an agent to do, for the actions you
-            approve, and for making sure you're allowed to use each account and service
-            you connect. Check a card before you press it, and a draft before you send
-            it. The other apps and services you connect have their own terms, which
-            still apply to you.
-        </p>
-        <p>
-            If you connect your own ChatGPT subscription (where Abalone offers it),
-            your use of it is also under OpenAI's terms.
-        </p>
+        <p>You're responsible for what you ask an agent to do, for the actions you approve, and for making sure you're allowed to use each account and service you connect. Check a card before you press it, and a draft before you send it. The other apps and services you connect have their own terms, which still apply to you.</p>
+        <p>If you connect your own ChatGPT subscription (where Abalone offers it), your use of it is also under OpenAI's terms.</p>
 
         <h2>AI can be wrong</h2>
-        <p>
-            Transcripts, drafts, answers and actions come from AI models. They can be
-            wrong, incomplete or out of date, and they can sound sure when they aren't.
-            Check anything important before you rely on it, send it or act on it.
-            Abalone isn't professional advice (medical, legal, financial or otherwise).
-        </p>
+        <p>Transcripts, drafts, answers and actions come from AI models. They can be wrong, incomplete or out of date, and they can sound sure when they aren't. Check anything important before you rely on it, send it or act on it. Abalone isn't professional advice (medical, legal, financial or otherwise).</p>
 
         <h2>Your content</h2>
-        <p>
-            What you dictate, write, upload or ask is yours, and so is what Abalone
-            makes for you. You give us permission to store, process and send it to
-            our providers as needed to run Abalone for you and to make Abalone
-            better, as the Privacy Policy describes (you can ask us to stop the
-            second by emailing hello@abalone.ai). You confirm you have the right to give us anything you upload
-            or connect.
-        </p>
+        <p>What you dictate, write, upload or ask is yours, and so is what Abalone makes for you. You give us permission to store, process and send it to our providers as needed to run Abalone for you and to make Abalone better, as the Privacy Policy describes (you can ask us to stop the second by emailing hello@abalone.ai). You confirm you have the right to give us anything you upload or connect.</p>
 
         <h2>Acceptable use</h2>
         <p>Don't use Abalone, or ask an agent, to:</p>
@@ -275,74 +252,40 @@
             <li>get around your plan's limits, our safety checks, or the rules of the AI providers we use;</li>
             <li>copy, resell or reverse engineer Abalone, or use it to build a competing AI model.</li>
         </ul>
-        <p>
-            If you break these terms, we may pause or close your account, or stop an
-            agent's work. Where we reasonably can, we'll tell you why first.
-        </p>
+        <p>If you break these terms, we may pause or close your account, or stop an agent's work. Where we reasonably can, we'll tell you why first.</p>
 
         <h2>Our software</h2>
-        <p>
-            We give you a personal right to use Abalone while you follow these terms.
-            Abalone and its name and logo stay ours. Abalone includes open-source
-            software under its own licences.
-        </p>
+        <p>We give you a personal right to use Abalone while you follow these terms. Abalone and its name and logo stay ours. Abalone includes open-source software under its own licences.</p>
+
+        <h2>If you got the iPhone app from Apple's App Store</h2>
+        <p>Your licence to use the iPhone app is Apple's standard <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement</a>, with us as the app's provider. These terms apply to your use of Abalone through the app as well. If the two disagree about the app itself, Apple's agreement comes first.</p>
+        <p>Apple isn't responsible for Abalone or for supporting it. Support is ours: write to <a href="mailto:hello@abalone.ai">hello@abalone.ai</a>.</p>
 
         <h2>Deleting your account</h2>
-        <p>
-            You can stop using Abalone at any time. To delete your account, use
-            <strong>Delete account</strong> in Settings &rarr; General, or email
-            <a href="mailto:hello@abalone.ai">hello@abalone.ai</a> from the address you
-            sign in with. Deleting your account ends any paid plan at once. What
-            happens to your data is in the
-            <a href="https://updates.abalone.ai/flow/privacy">Privacy Policy</a>.
-        </p>
+        <p>You can stop using Abalone at any time. To delete your account, use <strong>Delete account</strong> in Settings → Account, in any Abalone app, or email <a href="mailto:hello@abalone.ai">hello@abalone.ai</a> from the address you sign in with. Deleting your account ends a plan you pay for by card at once. A plan bought through Apple is billed by Apple until you cancel it there, so cancel it first. What happens to your data is in the <a href="https://abalone.ai/privacy">Privacy Policy</a>.</p>
 
         <h2>No warranty</h2>
-        <p>
-            Abalone is provided &ldquo;as is&rdquo; and &ldquo;as available&rdquo;. We
-            work hard to keep it running and correct, but we don't promise it will
-            always be available, free of errors, or right. Where the law lets us, we
-            give no other warranties.
-        </p>
+        <p>Abalone is provided "as is" and "as available". We work hard to keep it running and correct, but we don't promise it will always be available, free of errors, or right. Where the law lets us, we give no other warranties.</p>
 
         <h2>Limits on our liability</h2>
-        <p>
-            Where the law lets us, we aren't liable for indirect or consequential
-            losses (for example lost profits, lost data or lost business), or for what
-            an agent did on an action you approved or a draft you sent. Our total
-            liability to you is limited to the fees you paid us in the 12 months before
-            the claim.
-            Nothing in these terms limits a right you have under consumer law that
-            can't be limited.
-        </p>
+        <p>Where the law lets us, we aren't liable for indirect or consequential losses (for example lost profits, lost data or lost business), or for what an agent did on an action you approved or a draft you sent. Our total liability to you is limited to the fees you paid us in the 12 months before the claim. Nothing in these terms limits a right you have under consumer law that can't be limited.</p>
 
         <h2>Changes to Abalone</h2>
-        <p>
-            At our sole discretion, we may add, change or remove features, AI models
-            and providers. We may change usage limits, and slow, queue or pause heavy
-            use. We may also modify, suspend or discontinue Abalone, or any part of
-            it, temporarily or permanently.
-        </p>
+        <p>At our sole discretion, we may add, change or remove features, AI models and providers. We may change usage limits, and slow, queue or pause heavy use. We may also modify, suspend or discontinue Abalone, or any part of it, temporarily or permanently.</p>
 
         <h2>Changes to these terms</h2>
-        <p>
-            If we change these terms in a way that matters, we'll update the &ldquo;Last
-            updated&rdquo; date and tell signed-in users in the app before the change
-            takes effect. If you keep using Abalone after that, the new terms apply.
-            If you don't agree, stop using Abalone and cancel your plan.
-        </p>
+        <p>If we change these terms in a way that matters, we'll update the "Last updated" date and tell signed-in users in the app before the change takes effect. If you keep using Abalone after that, the new terms apply. If you don't agree, stop using Abalone and cancel your plan.</p>
 
         <h2>Governing law</h2>
-        <p>
-            These terms are governed by the laws of Singapore, and disputes go to the
-            courts of Singapore, unless the
-            consumer law of where you live says otherwise.
-        </p>
+        <p>These terms are governed by the laws of Singapore, and disputes go to the courts of Singapore, unless the consumer law of where you live says otherwise.</p>
 
         <h2>Contact</h2>
-        <p>Vincent Wei Pte. Ltd., 167 Jalan Bukit Merah, #05-12, Connection One, Singapore 150167 &middot; <a href="mailto:hello@abalone.ai">hello@abalone.ai</a></p>
+        <p>Vincent Wei Pte. Ltd., 167 Jalan Bukit Merah, #05-12, Connection One, Singapore 150167 · <a href="mailto:hello@abalone.ai">hello@abalone.ai</a></p>
     </main>
 
-    <footer>© 2026 Abalone.ai</footer>
+    <footer>
+        <nav aria-label="Abalone"><a href="https://abalone.ai/privacy">Privacy</a> <a href="https://abalone.ai/terms">Terms</a> <a href="https://abalone.ai/support">Support</a> <a href="https://abalone.ai/changelog">Changelog</a></nav>
+        <p>© 2026 Abalone.ai</p>
+    </footer>
 </body>
 </html>

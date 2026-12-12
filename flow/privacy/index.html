@@ -4,8 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Privacy Policy — Abalone</title>
-    <meta name="description" content="How Abalone handles your data. Plain words. Updated 2026-11-29.">
-    <link rel="canonical" href="https://updates.abalone.ai/flow/privacy">
+    <meta name="description" content="How Abalone handles your data, in every Abalone app. Plain words.">
+    <link rel="canonical" href="https://abalone.ai/privacy">
     <link rel="icon" type="image/svg+xml" href="https://updates.abalone.ai/flow/icon.svg">
     <style>
         :root {
@@ -29,6 +29,7 @@
             max-width: 720px;
             margin: 0 auto;
             padding: 64px 24px 96px;
+            overflow-wrap: break-word;
         }
         .back {
             /* The brand, as on the download page (flow/index.html .brand): the app icon and the name, linking home. */
@@ -53,6 +54,11 @@
         .updated {
             color: var(--muted);
             font-size: 14px;
+            margin-bottom: 32px;
+        }
+        .lead {
+            color: var(--muted);
+            font-size: 16px;
             margin-bottom: 32px;
         }
         h2 {
@@ -82,6 +88,7 @@
             margin-bottom: 16px;
         }
         li { margin-bottom: 8px; }
+        li ul { margin-top: 8px; margin-bottom: 0; }
         strong { color: var(--text); font-weight: 600; }
         table {
             width: 100%;
@@ -102,24 +109,44 @@
             font-weight: 600;
             background: var(--panel);
         }
+        @media (max-width: 600px) {
+            th, td { padding: 8px; }
+        }
         hr { border: 0; border-top: 1px solid var(--panel-border); margin: 48px 0 24px; }
-        li ul { margin-top: 8px; margin-bottom: 0; }
+        .contact {
+            background: var(--panel);
+            border: 1px solid var(--panel-border);
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 16px;
+        }
+        .contact .address {
+            font-size: 24px;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            margin-bottom: 8px;
+        }
+        .contact p:last-child { margin-bottom: 0; }
         footer {
             text-align: center;
             font-size: 12px;
             color: var(--muted);
-            padding: 24px 0 32px;
+            padding: 24px 24px 32px;
             letter-spacing: 0.02em;
         }
+        footer nav { font-size: 14px; margin-bottom: 8px; }
+        footer nav a { color: var(--muted); margin: 0 8px; }
+        footer p { font-size: 12px; color: var(--muted); margin: 0; }
+        footer nav a:hover { color: var(--text); }
     </style>
 </head>
 <body>
     <main>
-        <a class="back" href="https://abalone.ai/flow"><img src="https://updates.abalone.ai/flow/icon.svg" alt="" width="24" height="24">Abalone</a>
+        <a class="back" href="https://abalone.ai/"><img src="https://updates.abalone.ai/flow/icon.svg" alt="" width="24" height="24">Abalone</a>
 
         <h1>Privacy Policy</h1>
-        <p class="updated">Last updated: 2026-12-03</p>
-        <p>This policy covers the Abalone Mac app and the abalone.ai website. It is one policy for everyone, wherever you live and wherever you signed up. It is written in plain words so you can read all of it in a few minutes.</p>
+        <p class="updated">Last updated: @@DATE@@</p>
+        <p>This policy covers Abalone: the Abalone Mac app, the Abalone iPhone app, the Abalone web app, and these pages of the abalone.ai website: its home page, abalone.ai/flow, /privacy, /terms, /support and /changelog (together, "the Abalone apps"). It does not cover the older translation and writing tools elsewhere on abalone.ai, such as abalone.ai/translate. It is one policy for everyone, on every device, wherever you live and wherever you signed up. Where an app does something the others don't, this policy says so, and "What differs by device" (section 3) lists it in one place. It is written in plain words so you can read all of it in a few minutes.</p>
 
         <h2>1. Who we are</h2>
         <p>Abalone is run by <strong>Vincent Wei Pte. Ltd.</strong>, a company registered in Singapore, at 167 Jalan Bukit Merah, #05-12, Connection One, Singapore 150167. We decide how your data is used (we are the "data controller").</p>
@@ -127,11 +154,12 @@
 
         <h2>2. The short version</h2>
         <ul>
-            <li>We keep your data for as long as your account is open, with no time limit, so your history, chats and agents are there whenever you come back.</li>
-            <li>We use it to run Abalone and to make Abalone better (section 5). If you'd rather we didn't use your content to improve Abalone, email us and we'll stop.</li>
+            <li>We keep your data for as long as your account is open, with no time limit, so your history, chats and agents are there whenever you come back, on any of your devices.</li>
+            <li>We use what you keep in Abalone, and how you use it, to run Abalone and to make Abalone better (section 5). If you'd rather we didn't use your content to improve Abalone, email us and we'll stop.</li>
             <li>We never sell your data and never show you ads.</li>
-            <li>OpenAI, Anthropic, Cerebras and DeepInfra, the AI companies that answer on our account, don't train their models on what we send them.</li>
-            <li>You can delete your account in the app at any time. We then delete everything that identifies you, and keep only data that can no longer be linked to you and the billing records the law requires (section 9).</li>
+            <li>Your messages go to the AI company that answers them: OpenAI or Anthropic on our account (and OpenRouter, Parallel and DeepInfra for web search and one model), or your own ChatGPT or Claude plan if you connect it.</li>
+            <li>OpenAI, Anthropic, Cerebras and DeepInfra, the AI companies that answer on our account, don't train their models on what we send them. ElevenLabs, which turns speech into text, and Parallel, which runs web searches, may use what they receive to improve their own AI (section 7).</li>
+            <li>You can delete your account in any Abalone app at any time. We then delete everything that identifies you, and keep only data that can no longer be linked to you and the billing records the law requires (section 9).</li>
         </ul>
 
         <h2>3. What we collect</h2>
@@ -145,14 +173,18 @@
             <tbody>
                 <tr>
                     <td><strong>Your account</strong></td>
-                    <td>Your email, name and picture from Google sign-in</td>
+                    <td>Your email and name, and your picture when you sign in with Google. You sign in with Google, with Apple or with a code we email you (which of these an app offers is on its sign-in screen). With Apple, Apple gives us your name only the first time you sign in with it in the iPhone app (on the web it gives us no name), and if you choose to hide your email, we get Apple's private relay address instead of your own</td>
                 </tr>
                 <tr>
                     <td><strong>What you make in Abalone</strong></td>
-                    <td>Dictation text and audio; your dictionary words; Scribe drafts you insert; agent chats, the files and pictures in them, the pages the agent visits and what its tools read for you; your agents, their memory pages, skills and schedules; message drafts the agent writes for you; your settings, such as the order of your AIs, the model and effort you set for each level of each AI, what new chats start on, and the AI or model you set a chat or schedule to; feedback you send from Help › Send feedback, with the app version you sent it from and, only if you tick Include this chat, that chat’s id, which lets us open and read that chat to look into your feedback</td>
+                    <td>Dictation text and audio; your dictionary words; Scribe drafts you insert; agent chats, the files and pictures in them, which of your other agents you tagged in a message, which kind of Abalone app your newest message or button press in a chat came from (the Mac app, the iPhone app or a web browser), the pages the agent visits and what its tools read for you; your agents, their memory pages, skills and schedules; message drafts the agent writes for you; your settings, such as the order of your AIs, the model and effort you set for each level of each AI, what new chats start on, and the AI or model you set a chat or schedule to; feedback you send from Help › Send feedback, with the app version you sent it from and, only if you tick Include this chat, that chat’s id, which lets us open and read that chat to look into your feedback</td>
                 </tr>
                 <tr>
-                    <td><strong>Your Mac's connection</strong></td>
+                    <td><strong>What you share to Abalone from another iPhone app</strong></td>
+                    <td>When you pick Abalone in the iPhone's share sheet: the files, photos, links and text you share (up to 10 at a time), sent as the first message of a new chat with the Agent you pick. A photo is turned into a JPEG on your phone first, without its metadata, such as where it was taken; only a PNG, GIF or WebP picture is sent as it is</td>
+                </tr>
+                <tr>
+                    <td><strong>Your Mac's connection</strong> (Mac app only)</td>
                     <td>The folder paths and file names you point an agent at (never the files themselves, unless the agent opens one); each step an agent takes on your Mac and your Mac's answer</td>
                 </tr>
                 <tr>
@@ -169,19 +201,46 @@
                 </tr>
                 <tr>
                     <td><strong>Your API keys, if you save them</strong></td>
-                    <td>For each key you save in Settings → Secrets: the name you give it, one line on what it's for, and the key itself, stored encrypted with a key only our servers hold. We never show it to you again, or to anyone</td>
+                    <td>For each key you save in Settings → Secrets, or on the secure card an agent shows in a chat: the name you give it, one line on what it's for, and the key itself, stored encrypted with a key only our servers hold. We never show it to you again, or to anyone</td>
                 </tr>
                 <tr>
                     <td><strong>Payments</strong></td>
-                    <td>Your plan, its status and billing dates, and your Stripe customer id. Your card number and address stay with Stripe</td>
+                    <td>Your plan, its status and billing dates. If you pay by card: your Stripe customer id; your card number and address stay with Stripe. If you buy a plan in the iPhone app: Apple's signed record of the purchase, from which we keep its ids, whether it was a real or a test purchase, its status and dates, and Apple's notices about it (such as a renewal or a refund). With the purchase, the app gives Apple your Abalone account's id (a random identifier, not your name or email), so Apple's record says which Abalone account the plan is for. Apple handles that payment: your card and your Apple Account never reach us</td>
                 </tr>
                 <tr>
                     <td><strong>Device and usage</strong></td>
-                    <td>Mac model, chip, macOS and app version, language, time zone (your Mac’s, or the one you choose in Settings), a hardware id and serial number; your IP address and country; crash reports (never your dictations); one usage row per AI request or app request (feature, which AI answered, the model and how hard it was asked to think, tokens, time, cost, and for an app request how large the app’s answer was and how many of its items were shown; never your words); one number each time you press Sign in to your own AI: how many milliseconds its sign-in page took to open, never anything of the sign-in; the newest release whose What's new you've seen (so we can mark what's new since)</td>
+                    <td>From the Mac app: Mac model, chip, macOS and app version, language, time zone, a hardware id and serial number, and crash reports (never your dictations). From the iPhone app and the web app, only: a device id (in a browser, a random one kept in that browser), the app version, the language and the time zone. From every app: your time zone (the one of the device you used last, or the one you choose in Settings); your IP address and country; one usage row per AI request or app request (feature, which AI answered, the model and how hard it was asked to think, tokens, time, cost, and for an app request how large the app’s answer was and how many of its items were shown; never your words); one number each time you press Sign in to your own AI: how many milliseconds its sign-in page took to open, never anything of the sign-in; the newest release whose What's new you've seen (so we can mark what's new since)</td>
                 </tr>
             </tbody>
         </table>
-        <p>We don't read your location, your contacts, or your browsing outside Abalone's own browser, and we use no cookies beyond the one that keeps you signed in.</p>
+        <p>We don't read your location, your contacts, or your browsing outside Abalone's own browser.</p>
+        <p>We use cookies and similar tools to run Abalone. Each app keeps your sign-in on your device so you stay signed in: the Mac app in a file, the iPhone app in the phone's keychain, and the web app in your browser's storage.</p>
+        <p>The apps also keep a few things on your device so they open quickly and nothing you typed is lost: your unsent message drafts, messages and choices that haven't reached us yet (for example while you were offline) and a few display choices, and in the iPhone app the name on your account. The iPhone app also keeps on your phone what it last loaded, so it opens on it even with no connection: your Agents, your newest chats' names and newest message, and the newest messages of the few chats you opened last. It is never sent anywhere. It is deleted when you sign out, when someone else signs in on the app, when that chat is deleted, and when you delete the app. After you send a message to an Agent, the iPhone app tells iOS that Agent's name and face, so iOS can suggest it at the top of the share sheet. That stays on your phone, in iOS's own store; it is never sent to us, and it is deleted when you sign out or delete that Agent.</p>
+
+        <h3>What differs by device</h3>
+        <p>Everything in this policy applies to every Abalone app, except what this table lists.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Where</th>
+                    <th>Only there</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Mac app</strong></td>
+                    <td>Dictation and Scribe in any app you type in, polish and auto-learn, with dictation that can stay on your Mac (section 6); your dictation history and audio files; agents that use your Mac: its built-in browser, the folders you point them at, and a look at your windows; your Mac's model, chip, macOS version, hardware id and serial number, and crash reports; connecting a ChatGPT plan (once connected, it can answer your chats from every app); app updates from GitHub. It signs in with Google</td>
+                </tr>
+                <tr>
+                    <td><strong>iPhone app</strong></td>
+                    <td>Plans bought through Apple; Abalone in the share sheet, and Agents suggested there; what it last loaded kept on the phone (your Agents, your newest chats and the newest messages of the chats you opened last); your sign-in kept in the phone's keychain. Its microphone always uses cloud transcription. It has no Secrets screen. App updates come from the App Store</td>
+                </tr>
+                <tr>
+                    <td><strong>Web app</strong></td>
+                    <td>Your sign-in and a random device id kept in your browser's storage, with what every app keeps on its device (above). Its microphone always uses cloud transcription</td>
+                </tr>
+            </tbody>
+        </table>
 
         <h2>4. How we use it</h2>
         <table>
@@ -205,7 +264,7 @@
                     <td>Legitimate interest</td>
                 </tr>
                 <tr>
-                    <td>Bill you and keep tax records</td>
+                    <td>Bill you and keep tax records, including for plans bought through Apple</td>
                     <td>Contract, and the law</td>
                 </tr>
                 <tr>
@@ -216,28 +275,30 @@
         </table>
 
         <h2>5. How we improve Abalone</h2>
-        <p>We study what people do in Abalone to make it better: for example, looking at dictations and polished text to find mistakes, turning real requests into tests, tuning our prompts, and training or tuning AI models that power Abalone.</p>
+        <p>We may use what you keep in Abalone, and how you use it, to make Abalone better. You can tell us not to use your content this way (below). For example, we look at dictations and polished text to find mistakes, see which features people use, turn real requests into tests, tune our prompts, and train or tune AI models that power Abalone.</p>
         <ul>
             <li>If you'd rather we didn't use your content this way, email <strong>hello@abalone.ai</strong> from your account's address and we'll stop, including for what you made before. If you're in the EU or UK, this is how you use your right to object to this use. Everything still works the same, and your history stays.</li>
+            <li>We do this only to improve Abalone. We never sell it or use it for ads. The Abalone Mac app, iPhone app and web app use no ad trackers or tracking pixels, and the abalone.ai pages this policy covers load no tracker, tracking pixel or analytics script, ours or anyone else's.</li>
             <li>We never use what you've deleted.</li>
             <li>Before we use content this way, we take out names, emails and other details that point to you where we can, and only a small number of people at Abalone can see it.</li>
-            <li>Content you made before the date at the top of this policy is never used this way. Our earlier policy said "No AI training on your data", and we keep that promise for everything made under it.</li>
+            <li>Content you made before 23 October 2026 is never used this way. Until then our policy said "No AI training on your data", and we keep that promise for everything made under it.</li>
             <li>Usage rows and crash reports, which hold none of your words, are always used to fix bugs and plan the product.</li>
         </ul>
 
-        <h2>6. What leaves your Mac</h2>
+        <h2>6. What leaves your device</h2>
         <ul>
-            <li><strong>Dictation</strong> runs on your Mac by default. Audio goes to ElevenLabs only in Cloud mode, or for a short time after install while the on-device model downloads, with your dictionary words so names come out right. Choose On Device in Settings → Dictation &amp; Scribe and dictating sends nothing to any AI company: the audio and the words stay on your Mac. (When you're signed in, your history and audio files still sync to your Abalone account, and Scribe always uses cloud AI.)</li>
-            <li><strong>Polish</strong> (Auto and Cloud modes) sends the words you said, the app name, window title and your dictionary words to Cerebras, or to OpenAI when Cerebras is down. In On Device mode the words are pasted as spoken and nothing is sent.</li>
-            <li><strong>Auto-learn</strong> (Auto and Cloud modes, while you're signed in): when you fix a word right after dictating or inserting a Scribe draft, what speech-to-text heard (for a Scribe draft, your spoken request), the polished text or the draft, the text in the box after your change, your dictionary words and your name go to OpenAI, to find the word to add to your dictionary. In On Device mode it learns from your fix on your Mac and sends nothing. Turn it off in Settings → Dictation &amp; Scribe.</li>
-            <li><strong>Scribe</strong> always uses cloud AI. It sends your spoken request, the app name, window title, the text in the box, your first name and your dictionary words to OpenAI (or Anthropic as a backup). It reads the window you're in only if you said yes once; turn that off with Screen context in Settings → Dictation &amp; Scribe.</li>
-            <li><strong>Audio files</strong> are saved to your account when you're signed in, so you can retry a transcription later.</li>
-            <li><strong>Your API keys</strong> (Settings → Secrets) never go to an AI. Your agents see each key's name and what it's for. When a command on an agent's cloud computer names a key, our servers unlock it, for that one command only, and E2B runs the command with it. Before anyone sees what the command printed, the AI included, the key is hidden. An agent can use a key in its commands, so an agent tricked by a web page could send it somewhere else: use keys with a spending limit. Your own AI, if you sign in to it, can use your keys the same way: it sees their names and what they're for, asks for a new one on the same secure card, and uses one only through Abalone's commands, whose output is hidden the same way before your AI reads it. Like any agent, a tricked one could still send a key somewhere else.</li>
-            <li><strong>Agents</strong> run in our cloud. Your messages, files, memory pages, the folder paths you point an agent at, and what its tools read go to the AI that answers. Every file you send keeps a line naming it in your chat's later answers, and the pictures you sent most recently in a chat (up to 10) are sent again as pictures with every later answer, so the AI can still see them; an agent can also open any file you sent in that chat again from our storage. Either way it goes to the AI answering then, which may be another company's than the one that first read it. An agent may hand pieces of a job to sub-agents, copies of itself on a level it picks (Fast, Expert, or on Pro also Heavy): each sends what it reads to that level's AI, as the agent does. OpenAI's GPT-6 Luna, on our account, names each new chat from its first message and the start of its reply, whichever AI answers the chat. If you're on Pro and pick DeepSeek V4.1 Flash for a chat, it is run by DeepInfra in the US and reached through OpenRouter: we tell OpenRouter to send it only to DeepInfra and to keep nothing, and DeepInfra keeps nothing either. It reads pictures but is never sent PDFs. When you make a new agent, it also reads the names of your other agents, the titles of your newest chats and the apps you dictate into most, to suggest jobs it could do.</li>
-            <li><strong>Your own AI</strong> (in Settings → AI, with or without a plan of ours): you can have a chat answered by your own Claude plan instead of ours, from up to two Claude accounts. You sign in to Claude on Claude's own page, in your own browser. On the Mac, that page comes back to the Abalone app with a one-time code; anywhere else, or if you choose to, you paste that code into Abalone. Either way the code passes once through our servers to your cloud computer. We never keep or log the code, and it is of no use without what only your cloud computer holds. That sign-in stays on your computer, in a place only Claude can open, one place for each account, and we never see it or keep it. Your own AI and our AI share one folder on that computer, so an agent tricked by a web page or a file could still reach that sign-in and send it somewhere else, as with your keys. For each account we ask your computer only which account it is (its email), whether you're signed in, when your sign-in ends and your plan's name, and we keep only those four things, when you last signed in, the models Claude refused to run for you in the last 7 days, and the newest limit Claude named (below). The email is shown only to you, in Settings → AI and in the lines that say which account answered; it is never sent to an AI or written to our logs, and the Abalone app on your Mac doesn't save it. Your own AI and our AI work in the same folder on your cloud computer and both read and change the same files there: your project, and the files you send in a chat your own AI answers (files you send in a chat our AI answers go to our AI, not onto your cloud computer, until your own AI answers that chat: see below). Files your agents saved before that stay where they were, where only our AI reaches them. Each turn sends, from our servers to your cloud computer and from there to Anthropic: the chat's messages your AI hasn't seen yet, the agent's instructions and memory pages, the time and your time zone, the names of your saved API keys and what each is for (never the keys), the folder paths you point the agent at on your Mac and this chat's folder there, the title and address of the page you had open when you sent your message, your connected apps with each account's label and email or name, and the files you sent with your message. When your own Claude answers in a chat, pictures you sent earlier in that chat that Claude hasn't been shown as pictures, including ones first sent while another AI answered, are copied onto your cloud computer and sent to Anthropic under your plan so Claude can see them (up to 10 at a time; again whenever Claude starts a new conversation for that chat, such as after your cloud computer is replaced or on your other Claude account). The copies stay on your cloud computer until it is deleted, also after the chat is. Anthropic answers on your plan, under your plan's terms and billed to it, not on our account. Its answer and the steps it takes, each with what it brought back (a command's output, a file or page it read), come back and are saved in your chat like any other answer, with your saved API keys and other known secrets masked. For each of its own model calls we keep one usage row from Claude's own count (the model, tokens and web searches, never your words); your plan paid for it, so it never counts toward your usage with us. Your cloud computer's time comes out of your weekly usage with us, with or without a plan. When Claude names one of your plan's limits in a reply (which limit, how much of it is used when Claude says, and when it resets), we keep the newest one only to show it to you, and each new one replaces it. When a limit stops an answer, we keep when it resets, if Claude says. The chat's title is still written by OpenAI on our account, from the start of your first message and of the reply. Sign out of an account in Settings → AI and we sign that account out of your cloud computer at once, or as soon as it can be reached, and delete what we kept for it (your other account goes on). Deleting your account deletes the computer, and your sign-in with it. When your own AI uses an Abalone tool (your browser, files, connected apps, memory and so on), the call and its answer pass through our servers and are saved in your chat like any other, with known secrets masked; we keep a working copy for about an hour. A picture a tool brings back to it (a screenshot, a look at a window on your Mac, a picture file it reads, a picture you sent in the chat that it opens again) goes with the answer to Anthropic and is kept by Claude in that account's folder on your cloud computer; only a screenshot the agent takes to show you is also saved in your chat, as on any AI. Before it runs a command, opens a file or visits a page on your computer, it asks our servers whether that is allowed; this is never stored, and we log only whether it was allowed, never what it was. If it leaves a job running in the background after its turn, your computer stays awake for it (at most 30 minutes, counted in your usage) and a short note from us, with no words of yours, starts a new turn in that chat so it can tell you how the job ended. The job's pass for this lasts 40 minutes from when it is given and is kept only in your computer's memory. A message another agent sent into the chat reaches it marked with that agent's name. Turns we start ourselves send our own short hidden note as the turn's words: a new agent's first message, the note that an app sign-in finished, and the notes above. If your own AI messages another of your agents (or makes a new one), that agent's turn runs on your own AI too and sends its message, the sender's name and the other agent's own instructions and memory pages; its reply is copied back into your chat (at most 2,400 characters) and sent with a short note of ours so your own AI can carry on. When a new agent sets itself up on your own AI, the names, chat titles and apps it reads to suggest jobs (above) and its own settings go to Anthropic the same way.</li>
+            <li><strong>Dictation in the Mac app</strong> runs on your Mac by default. Audio goes to ElevenLabs only in Cloud mode, or for a short time after install while the on-device model downloads, with your dictionary words so names come out right. Choose On Device in Settings → Dictation &amp; Scribe and dictating sends nothing to any AI company: the audio and the words stay on your Mac. (When you're signed in, your history and audio files still sync to your Abalone account, and Scribe always uses cloud AI.)</li>
+            <li><strong>The microphone in the iPhone app and the web app</strong>: when you tap the microphone in the message box, your voice goes through our server to ElevenLabs, with your dictionary words, and the words come back into the box. There is no on-device choice there. We don't save that audio or those words; only the message you then send is kept, like any message. Your iPhone or your browser asks you before the app can use the microphone.</li>
+            <li><strong>Polish</strong> (Mac app, Auto and Cloud modes) sends the words you said, the app name, window title and your dictionary words to Cerebras, or to OpenAI when Cerebras is down. In On Device mode the words are pasted as spoken and nothing is sent.</li>
+            <li><strong>Auto-learn</strong> (Mac app, Auto and Cloud modes, while you're signed in): when you fix a word right after dictating or inserting a Scribe draft, what speech-to-text heard (for a Scribe draft, your spoken request), the polished text or the draft, the text in the box after your change, your dictionary words and your name go to OpenAI, to find the word to add to your dictionary. In On Device mode it learns from your fix on your Mac and sends nothing. Turn it off in Settings → Dictation &amp; Scribe.</li>
+            <li><strong>Scribe</strong> (Mac app) always uses cloud AI. It sends your spoken request, the app name, window title, the text in the box, your first name and your dictionary words to OpenAI (or Anthropic as a backup). It reads the window you're in only if you said yes once; turn that off with Screen context in Settings → Dictation &amp; Scribe.</li>
+            <li><strong>Dictation audio files</strong> (Mac app) are saved to your account when you're signed in, so you can retry a transcription later.</li>
+            <li><strong>Your API keys</strong> (Settings → Secrets, or an agent's secure card in a chat) never go to an AI. Your agents see each key's name and what it's for. When a command on an agent's cloud computer names a key, our servers unlock it, for that one command only, and E2B runs the command with it. Before anyone sees what the command printed, the AI included, the key is hidden. An agent can use a key in its commands, so an agent tricked by a web page could send it somewhere else: use keys with a spending limit. Your own AI, if you sign in to it, can use your keys the same way: it sees their names and what they're for, asks for a new one on the same secure card, and uses one only through Abalone's commands, whose output is hidden the same way before your AI reads it. Like any agent, a tricked one could still send a key somewhere else.</li>
+            <li><strong>Agents</strong> run in our cloud, whichever app you use them from. Your messages, files, memory pages, the folder paths you point an agent at on your Mac, and what its tools read go to the AI that answers. So that it asks you to sign in somewhere you can, the AI is also told which kind of Abalone app your newest message or button press came from (the Mac app, the iPhone app or a web browser), never which device. If you tag one of your other agents in a message, we keep which agent you tagged and where in the message, and the AI answering your message is told that agent's name and what it does. Every file you send keeps a line naming it in your chat's later answers, and the pictures you sent most recently in a chat (up to 10) are sent again as pictures with every later answer, so the AI can still see them; an agent can also open any file you sent in that chat again from our storage. Either way it goes to the AI answering then, which may be another company's than the one that first read it. An agent may hand pieces of a job to sub-agents, copies of itself on a level it picks (Fast, Expert, or on Pro also Heavy): each sends what it reads to that level's AI, as the agent does. OpenAI's GPT-6 Luna, on our account, names each new chat from its first message and the start of its reply, whichever AI answers the chat. If you're on Pro and pick DeepSeek V4.1 Flash for a chat, it is run by DeepInfra in the US and reached through OpenRouter: we tell OpenRouter to send it only to DeepInfra and to keep nothing, and DeepInfra keeps nothing either. It reads pictures but is never sent PDFs. When you make a new agent, it also reads the names of your other agents, the titles of your newest chats and the apps you dictate into most, to suggest jobs it could do.</li>
+            <li><strong>Your own AI</strong> (in Settings → AI, with or without a plan of ours): you can have a chat answered by your own Claude plan instead of ours, from up to two Claude accounts. You sign in to Claude on Claude's own page, in your own browser. In the Mac app and the iPhone app, that page comes back to Abalone with a one-time code; in the web app, or if you choose to, you paste that code into Abalone. Either way the code passes once through our servers to your cloud computer. We never keep or log the code, and it is of no use without what only your cloud computer holds. That sign-in stays on your computer, in a place only Claude can open, one place for each account, and we never see it or keep it. Your own AI and our AI share one folder on that computer, so an agent tricked by a web page or a file could still reach that sign-in and send it somewhere else, as with your keys. For each account we ask your computer only which account it is (its email), whether you're signed in, when your sign-in ends and your plan's name, and we keep only those four things, when you last signed in, the models Claude refused to run for you in the last 7 days, and the newest limit Claude named (below). The email is shown only to you, in Settings → AI and in the lines that say which account answered; it is never sent to an AI or written to our logs, and the Abalone app on your Mac doesn't save it. Your own AI and our AI work in the same folder on your cloud computer and both read and change the same files there: your project, and the files you send in a chat your own AI answers (files you send in a chat our AI answers go to our AI, not onto your cloud computer, until your own AI answers that chat: see below). Files your agents saved before that stay where they were, where only our AI reaches them. Each turn sends, from our servers to your cloud computer and from there to Anthropic: the chat's messages your AI hasn't seen yet, the agent's instructions and memory pages, the time and your time zone, the names of your saved API keys and what each is for (never the keys), the folder paths you point the agent at on your Mac and this chat's folder there, the title and address of the page you had open in the Mac app's browser when you sent your message, which kind of Abalone app your newest message or button press came from, your connected apps with each account's label and email or name, and the files you sent with your message. If your own AI stopped before it read what one of our tools did in that chat (for example, a calendar event you approved while it waited), including what another AI did there, the next time it answers in that chat it is also sent that action and its answer, as saved in your chat, so it doesn't do it twice. When your own Claude answers in a chat, pictures you sent earlier in that chat that Claude hasn't been shown as pictures, including ones first sent while another AI answered, are copied onto your cloud computer and sent to Anthropic under your plan so Claude can see them (up to 10 at a time; again whenever Claude starts a new conversation for that chat, such as after your cloud computer is replaced or on your other Claude account). The copies stay on your cloud computer until it is deleted, also after the chat is. Anthropic answers on your plan, under your plan's terms and billed to it, not on our account. Its answer and the steps it takes, each with what it brought back (a command's output, a file or page it read), come back and are saved in your chat like any other answer, with your saved API keys and other known secrets masked. For each of its own model calls we keep one usage row from Claude's own count (the model, tokens and web searches, never your words); your plan paid for it, so it never counts toward your usage with us. Your cloud computer's time comes out of your weekly usage with us, with or without a plan. When Claude names one of your plan's limits in a reply (which limit, how much of it is used when Claude says, and when it resets), we keep the newest one only to show it to you, and each new one replaces it. When a limit stops an answer, we keep when it resets, if Claude says. The chat's title is still written by OpenAI on our account, from the start of your first message and of the reply. Sign out of an account in Settings → AI and we sign that account out of your cloud computer at once, or as soon as it can be reached, and delete what we kept for it (your other account goes on). Deleting your account deletes the computer, and your sign-in with it. When your own AI uses an Abalone tool (your browser, files, connected apps, memory and so on), the call and its answer pass through our servers and are saved in your chat like any other, with known secrets masked; we keep a working copy for about an hour. A picture a tool brings back to it (a screenshot, a look at a window on your Mac, a picture file it reads, a picture you sent in the chat that it opens again) goes with the answer to Anthropic and is kept by Claude in that account's folder on your cloud computer; only a screenshot the agent takes to show you is also saved in your chat, as on any AI. Before it runs a command, opens a file or visits a page on your computer, it asks our servers whether that is allowed; this is never stored, and we log only whether it was allowed, never what it was. If it leaves a job running in the background after its turn, your computer stays awake for it (at most 30 minutes, counted in your usage) and a short note from us, with no words of yours, starts a new turn in that chat so it can tell you how the job ended. The job's pass for this lasts 40 minutes from when it is given and is kept only in your computer's memory. A message another agent sent into the chat reaches it marked with that agent's name. Turns we start ourselves send our own short hidden note as the turn's words: a new agent's first message, the note that an app sign-in finished, and the notes above. If your own AI messages another of your agents (or makes a new one), that agent's turn runs on your own AI too and sends its message, the sender's name and the other agent's own instructions and memory pages; its reply is copied back into your chat (at most 2,400 characters) and sent with a short note of ours so your own AI can carry on. When a new agent sets itself up on your own AI, the names, chat titles and apps it reads to suggest jobs (above) and its own settings go to Anthropic the same way.</li>
             <li><strong>When an AI runs out</strong> (Settings → AI): you can put your AIs in an order (AI provided by Abalone, and each ChatGPT and Claude account you connect), and we keep that order and what new chats start on. Every reply records which of your accounts answered it and the model and effort it was asked for, with no words. When an AI reaches its limit, we note which one and, when its maker says, when it resets, from the reply it stopped, never an amount (we don't take a reset time from ChatGPT, so we try it again after 30 minutes); we also keep a yes or no on a reply for whether you asked an AI that was used up to try again, and when you last pressed Try again on each AI. The next account in your order then carries the reply on by itself (in a chat you set to one maker, such as Claude, only that maker's other account does). It gets a short note of ours naming what the stopped reply already did (each step's purpose and the file it worked on, never a command, address or search), then the chat so far, as for any reply there. That AI may belong to another company than the one that ran out.</li>
-            <li><strong>Browsing in your desktop's browser</strong>: when an agent hands a stretch of plain browsing to a faster AI (finding a listing, a showtime or a price), the text of each page on that stretch and the agent's goal go to OpenAI on our account, whichever AI answers your chat, so it can pick the next link and tell when the goal is on the page. It sees nothing else: not your messages, not the chat.</li>
-            <li><strong>Signing in on the Sign-in card</strong>: when an agent in your desktop's browser reaches a page that asks you to sign in (an email, a phone number, a password or a one-time code), it asks you to sign in on a card in the chat. The card shows the boxes that page asks for. What you type there goes from the card to your Mac, which types it into that page; it is never stored, never sent to our servers or to any AI, and the agent never sees it. On your cloud computer it passes once through our server, in memory only, to your own cloud computer, which types it into that page; it is never stored or logged there either, and never sent to any AI. After each press, the text of the page you reached, with every box you typed into shown as "(typed)", goes to OpenAI on our account, so it can tell whether you are signed in, the page asks for a next step, or what you typed was wrong. That page text can include your name, email address and account details. This check runs on an OpenAI service that offers no setting asking it not to keep requests, so OpenAI's API terms decide how long it keeps them. We keep only the usage row for the check, never the page.</li>
+            <li><strong>Browsing in the Mac app's browser</strong>: when an agent hands a stretch of plain browsing to a faster AI (finding a listing, a showtime or a price), the text of each page on that stretch and the agent's goal go to OpenAI on our account, whichever AI answers your chat, so it can pick the next link and tell when the goal is on the page. It sees nothing else: not your messages, not the chat.</li>
+            <li><strong>Signing in on the Sign-in card</strong>: when an agent in the Mac app's browser, or on your cloud computer, reaches a page that asks you to sign in (an email, a phone number, a password or a one-time code), it asks you to sign in on a card in the chat. The card shows the boxes that page asks for. For a page in the Mac app's browser, what you type there goes from the card to your Mac, which types it into that page; it is never stored, never sent to our servers or to any AI, and the agent never sees it. For a page on your cloud computer, from whichever Abalone app you use, it passes through our server, in memory only, to your own cloud computer, once for each time the card types it (at most twice for one press of Sign in), which types it into that page; it is never stored or logged there either, and never sent to any AI. After each press, the text of the page you reached (sent again, at most twice more, if our check got no answer), with every box you typed into shown as "(typed)", goes to OpenAI on our account, so it can tell whether you are signed in, the page asks for a next step, or what you typed was wrong. That page text can include your name, email address and account details. This check runs on an OpenAI service that offers no setting asking it not to keep requests, so OpenAI's API terms decide how long it keeps them. We keep only the usage row for the check, never the page.</li>
             <li><strong>Web searches</strong> on our account: when an agent searches the web, the search words it writes go to OpenRouter, which runs the search with Parallel and sends back a short list of pages. OpenRouter runs a search only inside a call to a faster AI on OpenAI, so that AI also reads the search words and the results, with data collection refused; what it writes is thrown away. Parallel may keep search words and use them, not linked to you, to train and improve the AI behind its service; OpenRouter's own terms apply.</li>
             <li><strong>Opening web pages</strong> on our account: when an agent opens a page, our own server asks the page's website for it, as "Abalone-User", with no cookies or sign-in, and turns it into text for the agent's AI. That can be a page a search found, a link in pages, emails, files or app results the agent read, or an address you gave it in the chat. An address carrying a password or a sign-in token we recognise is never opened, and neither is any address on a local or private network. No search service takes part in opening a page. When the agent looks for one fact in a long page, it can give a few words for it: our server then shows the page's start and the parts that match those words. Those words go only to our own server, never to the website or a search service. The page's text is then read by the AI that answers, like everything else the agent reads. The website sees our server's address and the page's address, as it would for any visitor, and may keep them under its own policy. If you connect your own ChatGPT, its built-in search runs your agents' searches. If you turn on your own Claude, Claude Code's own search and page reader run them on your plan.</li>
         </ul>
@@ -254,33 +315,38 @@
             <tbody>
                 <tr>
                     <td>Supabase (US)</td>
-                    <td>Our database, file storage and cloud servers</td>
-                    <td>Everything in section 3</td>
+                    <td>Our database, file storage and cloud servers; makes the codes for signing in by email</td>
+                    <td>Everything in section 3. It acts only on our instructions, and its service logs are kept up to a year</td>
                 </tr>
                 <tr>
                     <td>Cloudflare</td>
-                    <td>Holds our weekly backup; serves the abalone.ai website</td>
-                    <td>An encrypted copy of our data it can't read; your IP when you visit abalone.ai</td>
+                    <td>Holds our weekly backup; serves abalone.ai and the web app</td>
+                    <td>An encrypted copy of our data it can't read; your IP when you visit abalone.ai or use the web app</td>
                 </tr>
                 <tr>
                     <td>GitHub</td>
-                    <td>Hosts app updates and the download page; runs the backup job</td>
-                    <td>Your IP when the app checks for updates; your data passes through its machines for the minutes the backup job runs, and is encrypted before it leaves</td>
+                    <td>Hosts Mac app updates and the abalone.ai pages this policy covers; runs the backup job</td>
+                    <td>Your IP when the Mac app checks for updates or your browser opens those pages; your data passes through its machines for the minutes the backup job runs, and is encrypted before it leaves</td>
                 </tr>
                 <tr>
                     <td>Google</td>
-                    <td>Sign-in</td>
+                    <td>Sign-in with Google</td>
                     <td>Only what sign-in needs</td>
                 </tr>
                 <tr>
+                    <td>Apple</td>
+                    <td>Sign-in with Apple; the App Store, which delivers the iPhone app and its updates and sells plans in it</td>
+                    <td>For sign-in, only what sign-in needs. For a plan you buy in the iPhone app, Apple takes your payment, receives your Abalone account's id with the purchase (a random identifier, not your name or email) and tells us the purchase's ids, status and dates; Apple's own terms and privacy policy apply to what you give Apple</td>
+                </tr>
+                <tr>
                     <td>Stripe</td>
-                    <td>Processes payments for the plans we sell</td>
-                    <td>Your card, billing name and address, invoices</td>
+                    <td>Processes card payments for the plans we sell on the web and in the Mac app</td>
+                    <td>Your card, billing name and address, invoices. Stripe also uses them to prevent fraud and for its own purposes, under its own privacy policy</td>
                 </tr>
                 <tr>
                     <td>ElevenLabs</td>
-                    <td>Cloud transcription</td>
-                    <td>Audio and dictionary words. We ask it not to keep them; its own terms apply</td>
+                    <td>Cloud transcription: the Mac app's Cloud mode, and the microphone in the iPhone app and the web app</td>
+                    <td>Audio and dictionary words. We ask it not to keep them, but it offers that only to its Enterprise customers. Its terms also let it use what it receives to improve its service, including its AI models, unless a customer opts out</td>
                 </tr>
                 <tr>
                     <td>Cerebras</td>
@@ -300,7 +366,7 @@
                 <tr>
                     <td>Anthropic, through your own Claude plan (only if you turn on your own AI)</td>
                     <td>Agent answers on your own Claude plan, run on your cloud computer</td>
-                    <td>Your messages, the agent's instructions and memory pages, the time and time zone, the names of your saved API keys (never the keys), the folder paths you point the agent at on your Mac, the page you had open when you sent your message, your connected apps with each account's label and email or name, and your files, sent from your cloud computer on your plan, not our account. We never see or keep your sign-in. Your Claude data settings decide whether Anthropic trains on them</td>
+                    <td>Your messages, the agent's instructions and memory pages, the time and time zone, the names of your saved API keys (never the keys), the folder paths you point the agent at on your Mac, the page you had open when you sent your message, your connected apps with each account's label and email or name, and your files, sent from your cloud computer on your plan, not our account. We never see or keep your sign-in. Your Claude data settings decide whether Anthropic trains on them, and Anthropic may also use a chat it flags for a safety review</td>
                 </tr>
                 <tr>
                     <td>OpenRouter, and Parallel through it</td>
@@ -325,11 +391,13 @@
                 <tr>
                     <td>E2B</td>
                     <td>The agent's cloud computer, when used</td>
-                    <td>The pages, commands and files on that machine, and the API keys a command uses; and, if you turn on your own AI, your sign-in to it and its working files, which only that machine holds and E2B deletes with it</td>
+                    <td>The pages, commands and files on that machine, and the API keys a command uses; and, if you turn on your own AI, your sign-in to it and its working files, which only that machine holds. When you delete your account, we ask E2B to delete that machine. E2B's own terms apply</td>
                 </tr>
             </tbody>
         </table>
-        <p>OpenAI, Anthropic and Cerebras don't train their models on what we send them on our account, under their API terms, and may keep it for a limited time for safety checks. DeepInfra keeps none of what we send it through OpenRouter. We never reuse one person's search results for another person.</p>
+        <p>The company that sends sign-in codes by email will be added to this table once an Abalone app sends them.</p>
+        <p>OpenAI, Anthropic and Cerebras don't train their models on what we send them on our account, under their API terms, and may keep it for a limited time for safety checks. DeepInfra keeps none of what we send it through OpenRouter. ElevenLabs and Parallel are different: their terms let them use what they receive to improve their own AI (see their rows). We never reuse one person's search results for another person.</p>
+        <p>We share your data with these companies only to run Abalone. We don't sell it. What each company does with it is set by that company's own terms. The table above notes the main things those terms allow, such as where a company may keep what it receives or use it to improve its own service.</p>
         <p>Abalone is based in Singapore, and your data is stored in the <strong>United States</strong>. When we move data from the EU or UK to the US, we use the standard contracts the EU and UK approve, through each company's data processing terms.</p>
 
         <h2>8. How long we keep it</h2>
@@ -340,18 +408,20 @@
         </ul>
 
         <h2>9. Deleting your account</h2>
-        <p>Delete your account with <strong>Delete account</strong> in Settings → General, under your account, or email us.</p>
+        <p>Delete your account with <strong>Delete account</strong> in Settings → Account, in any Abalone app, or email us.</p>
         <ul>
-            <li>Your subscription ends at once and your card is removed from Stripe within minutes.</li>
-            <li>We delete everything that identifies you: your profile, email and name, dictations, audio, dictionary, chats and their files, agents, memory pages, schedules, skills and devices; we ask Composio to delete your app logins and E2B to delete your cloud computer, which takes your own AI's sign-in with it. This is done within 30 days, copies in our backups included.</li>
-            <li>What's on your own Mac stays there until you remove it. Companies in section 7 keep their own short records on their own schedules (Composio, up to a year).</li>
+            <li>A plan you pay for by card ends at once, and your card is removed from Stripe within minutes.</li>
+            <li>A plan you bought in the iPhone app is billed by Apple, and deleting your Abalone account doesn't stop Apple's billing: cancel it in your Apple subscriptions (<a href="https://apps.apple.com/account/subscriptions/">https://apps.apple.com/account/subscriptions/</a>) first. The app tells you this before you delete, with a button that opens them.</li>
+            <li>We delete everything that identifies you: your profile, email and name, dictations, audio, dictionary, chats and their files, agents, memory pages, schedules, skills, purchases and devices; we ask Composio to delete your app logins and E2B to delete your cloud computer, which takes your own AI's sign-in with it. This is done within 30 days, copies in our backups included.</li>
+            <li>What's on your own device stays there until you remove it: your files, and what an app keeps on your device (section 3). If you signed in with Apple, Apple keeps its own record of that sign-in, under Apple's own policy, until you remove it: in your Apple Account settings, open Sign in with Apple, choose Abalone, then Stop Using. Companies in section 7 keep their own short records on their own schedules (Composio, and Supabase's service logs, up to a year).</li>
             <li><strong>What we keep:</strong>
-            <ul>
-                <li>Billing records the law requires: Stripe keeps invoices and payments for tax.</li>
-                <li>Data that can no longer be linked to you: usage rows with your account removed (cost, feature, model, time), totals and counts, and examples made from your content under section 5, only once nothing in them names or points to anyone.</li>
-                <li>A short record that your account was deleted and when, to show we did it.</li>
-                <li>Anything a court order or an abuse case requires, only for as long as it requires.</li>
-            </ul></li>
+                <ul>
+                    <li>Billing records the law requires: Stripe keeps invoices and payments for tax, and Apple keeps its own records of App Store purchases.</li>
+                    <li>Data that can no longer be linked to you: usage rows with your account removed (cost, feature, model, time), totals and counts, and examples made from your content under section 5, only once nothing in them names or points to anyone.</li>
+                    <li>A short record that your account was deleted and when, to show we did it.</li>
+                    <li>Anything a court order or an abuse case requires, only for as long as it requires.</li>
+                </ul>
+            </li>
             <li>We will never try to link this data back to you, and anyone we share it with must promise the same.</li>
         </ul>
 
@@ -386,6 +456,9 @@
         <p>Gmail, Google Calendar and Google Drive are trademarks of Google LLC. Other names and logos belong to their owners.</p>
     </main>
 
-    <footer>© 2026 Abalone.ai</footer>
+    <footer>
+        <nav aria-label="Abalone"><a href="https://abalone.ai/privacy">Privacy</a> <a href="https://abalone.ai/terms">Terms</a> <a href="https://abalone.ai/support">Support</a> <a href="https://abalone.ai/changelog">Changelog</a></nav>
+        <p>© 2026 Abalone.ai</p>
+    </footer>
 </body>
 </html>
