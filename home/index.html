@@ -78,7 +78,8 @@ a { color: inherit; }
 .brand { display: inline-flex; align-items: center; gap: 8px; font-size: 20px; font-weight: 600; line-height: 28px; text-decoration: none; }
 .brand .mark { width: 24px; height: 24px; }
 /* The old site's menu, kept with its names and addresses (13 Dec 2026), so the pages it linked keep their links. */
-.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; }
+/* 28 under, not 24: the name used to sit in a text line 4px taller than itself, so the bar stays 80 tall and nothing under it moves. */
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; padding-bottom: 28px; }
 .site-nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 28px; }
 .site-nav a { color: var(--muted); font-size: 16px; line-height: 24px; text-decoration: none; }
 @media (hover: hover) { .site-nav a:hover { color: var(--text); } }
