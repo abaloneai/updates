@@ -6,6 +6,64 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.45.0 — Usage you can read at a glance, a softer look, and 35 more apps</title>
+            <pubDate>Mon, 14 Dec 2026 23:09:04 +0000</pubDate>
+            <sparkle:version>118</sparkle:version>
+            <sparkle:shortVersionString>1.45.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>Coming from 1.39.1 or older? Turn dictation on once</h2>
+                <ul>
+                <li>To your Mac, Abalone has been a new app since 1.40.0. So macOS asks again for the Microphone and for Keyboard access (macOS calls it Accessibility). Until both are on, dictation and Scribe are off. Chats and Agents work as before.</li>
+                <li>A card drops from the notch: “Dictation is off”, with Microphone, Keyboard access and one Turn On button. Press it and follow the two steps macOS shows. When both are on, the notch says “Ready — hold Fn to start”.</li>
+                <li>You stay signed in. Your settings, shortcuts, history and app icon are kept.</li>
+                <li>Already did this on 1.40.0 or newer? Nothing is asked again.</li>
+                </ul>
+                <h2>Your limits say how much is used</h2>
+                <ul>
+                <li>Every limit now says a share instead of “used up”: “This week’s usage is 100% used.” and “Your 5-hour session is 100% used.”</li>
+                <li>Under a reply that stopped at its limit: “Claude is 100% used. Carried on with ChatGPT.”</li>
+                <li>When a limit stands, one clear panel sits just above the message box. It says which limit or which AI is out and when it resets.</li>
+                <li>Its buttons: View usage opens your limits in Settings → Usage &amp; Billing. Where a bigger plan would help, ✦ Upgrade plan sits beside it.</li>
+                <li>Under a stopped reply, an empty message box shows only the microphone. Send comes back as soon as you type.</li>
+                </ul>
+                <h2>A new sign-in screen</h2>
+                <ul>
+                <li>Signing in has a new, simpler screen: Continue with Google or Continue with Apple.</li>
+                <li>Already signed in? Nothing changes.</li>
+                </ul>
+                <h2>Agents and chats</h2>
+                <ul>
+                <li>An @ tag shows the Agent’s face, then its name in the Agent’s colour, in the message box and in the message you send.</li>
+                <li>New Agent: pick its eyes too, beside its face and colour.</li>
+                <li>An Agent’s page lists each chat on two lines, with its newest message.</li>
+                <li>Change the order of your AIs, a level’s model, or sign in or out of an AI, and the model menu updates at once.</li>
+                <li>A Schedule’s Instructions and Past runs are clear headings. A document’s box grows with its words.</li>
+                </ul>
+                <h2>A softer look</h2>
+                <ul>
+                <li>The window is one clean surface: the chat, the side panel and Settings run to the window’s edges, with one thin line between the chat and the side panel, in light and dark. The cards inside stay soft and rounded.</li>
+                <li>The side panel’s button sits level with the Agent’s face, and the name at the foot of the sidebar lines up with your Agents.</li>
+                <li>Settings is rebuilt in plain, even rows.</li>
+                <li>The message box’s buttons sit inside the box. Menus, ⌘K, What’s new and Send feedback share one floating card.</li>
+                <li>Your account menu opens right above your picture at the foot of the sidebar.</li>
+                <li>The Upgrade screen is simpler: the plan we suggest has a black button and a mark.</li>
+                </ul>
+                <h2>35 more apps to connect</h2>
+                <ul>
+                <li>158 apps in all. New: Microsoft 365, Word, PowerPoint, OneNote, To Do, Planner, Bookings, Power BI, Fabric, Pipedrive, HighLevel, Meta Ads, Google AdSense, Google Business Profile, Aircall, Resend and 19 Zoho apps.</li>
+                <li>In more apps, a message your Agent writes to other people waits as a draft until you press Send.</li>
+                <li>In the Connected apps window, a back arrow at the top left takes you to the view you came from, and Esc goes back one step.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.45.0/Abalone-1.45.0.dmg"
+                sparkle:edSignature="kuUbo0tU9xc3reKyhyCux30YjP17nJAkyoIVuH0n0BIQfRuAxj5wHKXbtGVpZc9UMrd5qQdQ2rSYHTKvhrRPAA=="
+                length="161242935"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.44.0 — A New Agent card, @ tags, and long commands that keep going</title>
             <pubDate>Sat, 12 Dec 2026 21:42:56 +0000</pubDate>
             <sparkle:version>117</sparkle:version>
