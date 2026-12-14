@@ -239,7 +239,7 @@ footer a { color: var(--muted); text-decoration: none; }
   .tr:hover>.tr-arrow svg{transform:rotate(180deg)}}
 .tr:focus-within>.tr-card,.tr.tr-open>.tr-card{visibility:visible;opacity:1;transform:none;pointer-events:auto;transition:opacity .16s ease,transform .16s ease,visibility 0s}
 .tr:focus-within>.tr-arrow svg,.tr.tr-open>.tr-arrow svg{transform:rotate(180deg)}
-.tr.tr-shut>.tr-card{visibility:hidden;opacity:0;transform:translateY(-4px);pointer-events:none;transition:opacity .16s ease,transform .16s ease,visibility 0s linear .16s}
+.tr.tr-shut>.tr-card{visibility:hidden;opacity:0;transform:translateY(-4px);pointer-events:none;transition:none}
 .tr.tr-shut>.tr-arrow svg{transform:none}
 /* the card: the page's soft card, 24 round, no edge, one soft shadow; two text colours */
 .tr-panel{--tr-bg:#ffffff;--tr-text:#161616;--tr-muted:#5c5c5c;--tr-tint:rgba(0,0,0,.05);--tr-shadow:0 16px 48px -8px rgba(0,0,0,.18);
@@ -499,7 +499,12 @@ footer a { color: var(--muted); text-decoration: none; }
     /* a finger on a screen that also hovers (a touch laptop) puts :hover on the arrow, so a tap goes by the tap's own state */
     var touched = false;
     btn.addEventListener("pointerdown", function (e) { touched = e.pointerType === "touch"; });
-    btn.addEventListener("click", function () { set(touched ? !tr.classList.contains("tr-open") : !shown()); touched = false; });
+    btn.addEventListener("click", function (e) {
+      var on = touched ? !tr.classList.contains("tr-open") : !shown();
+      /* a mouse click that shuts it lets go of the focus too, or the focus would open it again once the pointer leaves */
+      if (!on && !touched && e.detail > 0) btn.blur();
+      set(on); touched = false;
+    });
     tr.addEventListener("keydown", function (e) {
       if (e.key !== "Escape" || !shown()) return;
       e.stopPropagation();
