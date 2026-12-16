@@ -31,8 +31,8 @@
    true (the day the web app is live for strangers): "Log in" shows at the top right, every main button says "Open in
    your browser" and goes to WEB_APP_URL, "Get Plus" and "Get Pro" go there too, and the words that say "web: coming
    soon" say the web is here. Change only these two lines. */
-var WEB_APP_LIVE = false;
-var WEB_APP_URL = "https://app.abalone.ai"; /* not settled yet: app.abalone.ai or abalone.ai itself (web-live-1212/plan.md, call 1) */
+var WEB_APP_LIVE = true;
+var WEB_APP_URL = "https://abalone.ai/sign-in"; /* the web app, live at abalone.ai since 16 Dec 2026 */
 if (WEB_APP_LIVE) document.documentElement.classList.add("web-live");
 </script>
 <style>
@@ -780,8 +780,8 @@ html:not(.bgjs) .close,html:not(.bgjs) footer{background:var(--night)}
         </ul>
       </nav>
       <div class="nav-right">
-        <a class="nav-signin web-only" data-web>Log in</a>
-        <a class="btn sm nav-dl" href="https://abalone.ai/flow" data-web><span class="mac-only">Download for Mac</span><span class="web-only">Open in your browser</span></a>
+        <a class="nav-signin web-only" data-web>Sign in</a>
+        <a class="btn sm nav-dl" href="https://abalone.ai/flow" data-web><span class="mac-only">Download for Mac</span><span class="web-only">Get started</span></a>
         <button class="burger" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Menu"><i></i><i></i></button>
       </div>
     </div>
@@ -834,8 +834,8 @@ html:not(.bgjs) .close,html:not(.bgjs) footer{background:var(--night)}
       <a class="s-row" href="https://abalone.ai/images">Image</a>
       <a class="s-row" href="https://abalone.ai/pricing">Pricing</a>
       <div class="s-foot">
-        <a class="btn" href="https://abalone.ai/flow" data-web><svg class="mac-only" aria-hidden="true"><use href="#i-dl"/></svg><svg class="web-only" aria-hidden="true"><use href="#i-web"/></svg><span class="mac-only">Download for Mac</span><span class="web-only">Open in your browser</span></a>
-        <p><span class="mac-only">On Mac today.</span><span class="web-only">On Mac and the web today.</span><a class="nav-signin web-only" data-web>Log in</a></p>
+        <a class="btn" href="https://abalone.ai/flow" data-web><svg class="mac-only" aria-hidden="true"><use href="#i-dl"/></svg><svg class="web-only" aria-hidden="true"><use href="#i-web"/></svg><span class="mac-only">Download for Mac</span><span class="web-only">Get started</span></a>
+        <p><span class="mac-only">On Mac today.</span><span class="web-only">On Mac and the web today.</span><a class="nav-signin web-only" data-web>Sign in</a></p>
       </div>
     </div>
   </div>
@@ -850,7 +850,7 @@ html:not(.bgjs) .close,html:not(.bgjs) footer{background:var(--night)}
     <h1 class="h-hero rise-words" id="h-hero"><span class="ln">Give your Agents the job.</span> <span class="ln">Get it back done.</span></h1>
     <p class="lead">Recruit Agents for the work you never get to. Your Chief of Staff leads them. They work in Gmail, Calendar, Notion and Slack.</p>
     <div class="cta">
-      <a class="btn" href="https://abalone.ai/flow" data-web><svg class="mac-only" aria-hidden="true"><use href="#i-dl"/></svg><svg class="web-only" aria-hidden="true"><use href="#i-web"/></svg><span class="mac-only">Download for Mac</span><span class="web-only">Open in your browser</span></a>
+      <a class="btn" href="https://abalone.ai/flow" data-web><svg class="mac-only" aria-hidden="true"><use href="#i-dl"/></svg><svg class="web-only" aria-hidden="true"><use href="#i-web"/></svg><span class="mac-only">Download for Mac</span><span class="web-only">Get started</span></a>
       <span class="free">Free with your ChatGPT or Claude plan. <span class="mac-only">iPhone and web: coming soon.</span><span class="web-only">iPhone: coming soon.</span></span>
       <a class="alt web-only" href="https://abalone.ai/flow">Or download for Mac</a>
     </div>
@@ -1131,7 +1131,7 @@ html:not(.bgjs) .close,html:not(.bgjs) footer{background:var(--night)}
         <div class="per"><span>With your own ChatGPT or Claude plan.</span></div>
         <dl class="facts"><div><dt>Agents work on</dt><dd>Your Mac, plus your cloud computer</dd></div><div><dt>AI</dt><dd>Your ChatGPT or Claude plan</dd></div></dl>
         <ul><li><svg aria-hidden="true"><use href="#i-check"/></svg>Meet your Chief of Staff and try a real job</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Works in Gmail, Calendar, Notion and Slack</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>A cloud computer for a little each week</li></ul>
-        <div class="go"><a class="btn ghost" href="https://abalone.ai/flow" data-web><span class="mac-only">Download for Mac</span><span class="web-only">Open in your browser</span></a></div>
+        <div class="go"><a class="btn ghost" href="https://abalone.ai/flow" data-web><span class="mac-only">Download for Mac</span><span class="web-only">Get started</span></a></div>
       </article>
       <article class="tier feat rise-in" style="--i:1">
         <h3>Plus <span class="rec">Recommended</span></h3>
@@ -1174,7 +1174,7 @@ html:not(.bgjs) .close,html:not(.bgjs) footer{background:var(--night)}
       <span class="fj-send" aria-hidden="true"><svg><use href="#i-up"/></svg></span>
     </div>
     <div class="cta">
-      <a class="btn" href="https://abalone.ai/flow" data-web><svg class="mac-only" aria-hidden="true"><use href="#i-dl"/></svg><svg class="web-only" aria-hidden="true"><use href="#i-web"/></svg><span class="mac-only">Download for Mac</span><span class="web-only">Open in your browser</span></a>
+      <a class="btn" href="https://abalone.ai/flow" data-web><svg class="mac-only" aria-hidden="true"><use href="#i-dl"/></svg><svg class="web-only" aria-hidden="true"><use href="#i-web"/></svg><span class="mac-only">Download for Mac</span><span class="web-only">Get started</span></a>
       <span class="free">Free with your ChatGPT or Claude plan.</span>
       <a class="alt web-only" href="https://abalone.ai/flow">Or download for Mac</a>
     </div>
