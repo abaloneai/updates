@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Get Abalone: download for Mac</title>
+<meta name="description" content="Download Abalone for Mac. Connect your ChatGPT plan, talk instead of typing in any app, and let your Agents work while your laptop is closed. The iPhone app is coming soon; the web app works on any phone today.">
+<link rel="canonical" href="https://abalone.ai/download">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#090909" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="https://updates.abalone.ai/flow/icon.svg">
+<link rel="apple-touch-icon" href="https://updates.abalone.ai/flow/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Abalone">
+<meta property="og:title" content="Get Abalone for Mac">
+<meta property="og:description" content="Download Abalone for Mac. Sign in to ChatGPT once in the app and it works on the web too. iPhone app coming soon.">
+<meta property="og:url" content="https://abalone.ai/download">
+<meta property="og:image" content="https://updates.abalone.ai/home/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Get Abalone for Mac">
+<meta name="twitter:description" content="Download Abalone for Mac. Sign in to ChatGPT once in the app and it works on the web too. iPhone app coming soon.">
+<meta name="twitter:image" content="https://updates.abalone.ai/home/assets/og.png">
+<!--
+  THE DOWNLOAD PAGE (16 Dec 2026), served at https://abalone.ai/download and https://updates.abalone.ai/download.
+  It was at /flow until 16 Dec 2026: abalone.ai/flow forwards here (the site Worker) and flow/index.html is a redirect page.
+  Built on the homepage (updates/home/index.html): its colours, top bar, buttons, faces and footer.
+  scripts/ship.sh step 8 rewrites every Mac download address on this page by one sed pattern and needs at least two
+  lines that hold it; verify-published.sh then needs every address on the page to be the new one. So the address lives
+  in exactly two links (the Mac card and the last section) and nowhere else; the version shown is read from the link.
+  No outside file: system fonts, inline SVG, one small script.
+-->
+<style>
+:root{
+  --ground:#ffffff; --ground-2:#fafafa; --ground-3:#f2f2f2;
+  --text:#161616; --muted:#555555; --faint:#8e8e93;
+  --hair:rgba(0,0,0,.1);
+  --card:#ffffff; --card-2:#f5f5f5;
+  --solid-bg:#111111; --solid-fg:#ffffff;
+  --done:#34c759; --needs:#ff9500; --ready:#007aff; --soul:#cf3a2f;
+  --ink-rim:transparent;
+  --t-sunset:linear-gradient(150deg,#ff6b4a 0%,#e8406e 100%);
+  --t-cobalt:linear-gradient(160deg,#5c86ff 0%,#2d4bf5 55%,#1f30d6 100%);
+  --t-violet:linear-gradient(165deg,#9466ff 0%,#6634ee 100%);
+  --t-pearl:linear-gradient(180deg,#ffffff 0%,#f2efea 100%);
+  --b-sunset:linear-gradient(140deg,#e3532f 0%,#d8344f 100%);
+  --b-violet:linear-gradient(140deg,#7f52f7 0%,#5d30e2 100%);
+  --b-cobalt:linear-gradient(150deg,#4f78ff 0%,#2d4bf5 55%,#1f30d6 100%);
+  --pearl-rim:rgba(0,0,0,.08);
+  --r-block:48px; --gap:12px; --side:16px;
+  --shadow:0 24px 64px rgba(0,0,0,.14), 0 4px 12px rgba(0,0,0,.06);
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#090909; --ground-2:#121212; --ground-3:#1c1c1e;
+    --text:#f5f5f5; --muted:#a8a8ad; --faint:#98989d;
+    --hair:rgba(255,255,255,.12);
+    --card:#1c1c1e; --card-2:#2c2c2e;
+    --solid-bg:#f5f5f5; --solid-fg:#111111;
+    --done:#30d158; --needs:#ff9f0a; --ready:#0a84ff; --soul:#ca382d;
+    --ink-rim:rgba(255,255,255,.12);
+    --pearl-rim:rgba(255,255,255,.12);
+    --shadow:0 24px 64px rgba(0,0,0,.5), 0 4px 12px rgba(0,0,0,.3);
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#090909; --ground-2:#121212; --ground-3:#1c1c1e;
+  --text:#f5f5f5; --muted:#a8a8ad; --faint:#98989d;
+  --hair:rgba(255,255,255,.12);
+  --card:#1c1c1e; --card-2:#2c2c2e;
+  --solid-bg:#f5f5f5; --solid-fg:#111111;
+  --done:#30d158; --needs:#ff9f0a; --ready:#0a84ff; --soul:#ca382d;
+  --ink-rim:rgba(255,255,255,.12);
+  --pearl-rim:rgba(255,255,255,.12);
+  --shadow:0 24px 64px rgba(0,0,0,.5), 0 4px 12px rgba(0,0,0,.3);
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:80px;background:var(--ground);overflow-x:clip}
+body{margin:0;background:var(--ground);color:var(--text);font-family:var(--font);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+svg{display:block}
+:focus-visible{outline:2px solid var(--ready);outline-offset:4px;border-radius:8px}
+.vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.face{display:inline-block;line-height:0;flex:none}
+.face svg{width:100%;height:100%;overflow:visible}
+.soon-chip{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;letter-spacing:.01em;padding:4px 8px;border-radius:999px;background:var(--card-2);color:var(--muted);white-space:nowrap;vertical-align:middle}
+.soon-chip::before{content:"";width:6px;height:6px;border-radius:999px;background:var(--needs)}
+
+/* ---------- top bar, with the site's menu ---------- */
+.bar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--ground) 84%,transparent);backdrop-filter:saturate(1.4) blur(20px);-webkit-backdrop-filter:saturate(1.4) blur(20px)}
+.bar-row{height:64px;display:flex;align-items:center;gap:24px;padding:0 32px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:20px;letter-spacing:-.02em}
+.brand .mk{width:28px;height:28px}
+.mk-dark{display:none}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .mk-light{display:none}:root:not([data-theme="light"]) .mk-dark{display:block}}
+:root[data-theme="dark"] .mk-light{display:none}:root[data-theme="dark"] .mk-dark{display:block}
+.menu{display:flex;align-items:center;gap:4px;margin-left:16px}
+.menu > li{position:relative;display:flex;align-items:center}
+.menu a.mi-a{font-size:14px;font-weight:500;color:var(--muted);padding:8px 12px;border-radius:999px}
+.menu a.mi-a:hover{color:var(--text);background:var(--card-2)}
+.tr-btn{width:24px;height:24px;margin-left:-8px;border-radius:999px;display:grid;place-items:center;color:var(--muted)}
+.tr-btn svg{width:16px;height:16px;transition:transform .2s ease}
+.tr-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.tr-card{display:none;position:absolute;top:calc(100% + 8px);left:-12px;width:560px;padding:20px 24px;border-radius:24px;background:var(--card);box-shadow:var(--shadow),inset 0 0 0 1px var(--hair);z-index:40}
+.tr-card.open{display:block}
+.tr-card .cols{display:grid;grid-template-columns:1fr 2fr;gap:24px}
+.tr-h{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;margin-bottom:8px}
+.tr-list{display:grid;gap:4px}
+.tr-other .tr-list{grid-template-columns:1fr 1fr;column-gap:16px}
+.tr-list a{display:block;font-size:14px;padding:4px 0;color:var(--text)}
+.tr-list a:hover{color:var(--ready)}
+.tr-all{display:inline-flex;align-items:center;gap:4px;margin-top:12px;font-size:14px;font-weight:600}
+.tr-all svg{width:16px;height:16px}
+.bar-right{margin-left:auto;display:flex;align-items:center;gap:16px}
+.signin{font-size:14px;font-weight:600;color:var(--text);padding:8px 4px}
+.burger{display:none;width:40px;height:40px;border-radius:999px;place-items:center;align-content:center;gap:6px}
+.burger i{display:block;width:20px;height:2px;border-radius:2px;background:var(--text);transition:transform .2s ease}
+.burger[aria-expanded="true"] i:first-child{transform:translateY(4px) rotate(45deg)}
+.burger[aria-expanded="true"] i:last-child{transform:translateY(-4px) rotate(-45deg)}
+.sheet{display:none;background:var(--ground);padding:8px 16px 24px;border-top:1px solid var(--hair);max-height:calc(100svh - 64px);overflow-y:auto}
+.sheet.open{display:block}
+.s-row{display:flex;align-items:center;justify-content:space-between;min-height:52px;font-size:18px;font-weight:600;border-bottom:1px solid var(--hair)}
+.s-row a{flex:1;padding:12px 0}
+.s-row .tr-btn{width:40px;height:40px;margin:0}
+.s-tr .tr-card{position:static;width:auto;box-shadow:none;padding:4px 0 16px;background:transparent;border-bottom:1px solid var(--hair);border-radius:0}
+.s-tr .tr-card .cols{grid-template-columns:1fr;gap:16px}
+.s-foot{display:grid;gap:12px;padding-top:20px}
+.s-foot .btn{width:100%}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;font-weight:600;white-space:nowrap;transition:transform .15s ease}
+.btn:active{transform:scale(.97)}
+.btn-solid{background:var(--solid-bg);color:var(--solid-fg)}
+.btn-sm{height:40px;padding:0 20px;font-size:14px}
+.btn-md{height:48px;padding:0 24px;font-size:16px}
+.btn-lg{height:56px;padding:0 32px;font-size:18px}
+.btn-cream{background:#f4efe6;color:#111111}
+.btn-onink{box-shadow:inset 0 0 0 1px rgba(244,239,230,.5);color:#f4efe6}
+.btn-ghost{box-shadow:inset 0 0 0 1px var(--hair);color:var(--text)}
+.btn svg{width:16px;height:16px}
+
+/* ---------- this page ---------- */
+main{padding:0 var(--side)}
+.top{max-width:1240px;margin:0 auto;padding:40px 0 24px;text-align:center}
+.top h1{font-size:clamp(44px,5.4vw,80px);line-height:1;letter-spacing:-.046em;font-weight:700;text-wrap:balance}
+.top p{margin:16px auto 0;font-size:20px;line-height:1.4;color:var(--muted);max-width:620px;letter-spacing:-.01em}
+
+.get{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--gap);max-width:1240px;margin:0 auto}
+.dev{position:relative;border-radius:var(--r-block);overflow:hidden;isolation:isolate;padding:40px;display:flex;flex-direction:column;gap:20px;min-height:480px}
+.dev h2{font-size:clamp(32px,3.2vw,48px);line-height:1;letter-spacing:-.04em;font-weight:700}
+.dev .sub{margin-top:12px;font-size:18px;line-height:1.4;max-width:420px}
+.dev .pic{flex:1;display:flex;align-items:center;justify-content:center;min-height:180px}
+.dev .acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
+.dev .fine{flex-basis:100%;font-size:14px;line-height:1.45}
+.here{position:absolute;top:24px;right:24px;display:none;align-items:center;gap:8px;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px}
+.here::before{content:"";width:8px;height:8px;border-radius:999px;background:var(--done)}
+
+.d-mac{background:#000;color:#fff;box-shadow:inset 0 0 0 1px var(--ink-rim)}
+.d-mac h2{color:#f4efe6}
+.d-mac .sub{color:rgba(255,255,255,.78)}
+.d-mac .fine{color:rgba(255,255,255,.64)}
+.d-mac .here{background:rgba(255,255,255,.12);color:#f4efe6}
+.d-phone{background:var(--t-violet);color:#fff}
+.d-phone h2{color:#fff}
+.d-phone .sub{color:rgba(255,255,255,.86)}
+.d-phone .fine{color:rgba(255,255,255,.76)}
+.d-phone .here{background:rgba(255,255,255,.94);color:#161616}
+.btn-onviolet{box-shadow:inset 0 0 0 1px rgba(255,255,255,.6);color:#fff}
+.btn-white{background:#fff;color:#2b1a66}
+.ver{font-weight:500;opacity:.64}
+
+/* the visitor's own device goes first and wears "This device" */
+html[data-device="phone"] .d-phone{order:-1}
+html[data-device="phone"] .d-phone .here,html[data-device="mac"] .d-mac .here{display:inline-flex}
+html[data-device="phone"] .d-phone .btn-onviolet{background:#fff;color:#2b1a66;box-shadow:none}
+
+/* drawings */
+.laptop{width:min(100%,320px)}
+.phone{width:132px}
+.coming{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.94);color:#161616}
+.coming::before{content:"";width:8px;height:8px;border-radius:999px;background:var(--needs)}
+
+/* ---------- why get the app ---------- */
+.sec{padding:120px 0 0}
+.sec-h{max-width:960px;margin:0 auto 48px;text-align:center;padding:0 16px}
+.sec-h h2{font-size:clamp(40px,5vw,64px);line-height:1;letter-spacing:-.045em;font-weight:700;text-wrap:balance}
+.sec-h p{margin:16px auto 0;font-size:20px;line-height:1.4;color:var(--muted);max-width:600px}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);max-width:1240px;margin:0 auto}
+.reason{border-radius:40px;overflow:hidden;padding:24px;display:flex;flex-direction:column;gap:20px;color:#fff}
+.reason .art{background:#fff;color:#161616;border-radius:24px;padding:16px;min-height:236px;display:flex;flex-direction:column;justify-content:center;gap:12px;box-shadow:0 8px 24px rgba(0,0,0,.14)}
+.reason h3{font-size:24px;line-height:1.15;letter-spacing:-.025em;font-weight:700}
+.reason p{margin-top:8px;font-size:16px;line-height:1.45;color:rgba(255,255,255,.88)}
+.reason p b{color:#fff}
+.reason .also{font-size:14px;color:rgba(255,255,255,.76)}
+.r-sunset{background:var(--t-sunset)} .r-cobalt{background:var(--t-cobalt)} .r-ink{background:#161c28}
+.win{border-radius:16px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.1);overflow:hidden}
+.win-top{display:flex;align-items:center;gap:8px;padding:8px 12px;background:#f5f5f5;font-size:12px;font-weight:600;color:#555}
+.win-top i{width:8px;height:8px;border-radius:999px;background:#d6d6d6;display:block}
+.win-top span{margin-left:4px}
+.row{display:flex;align-items:center;gap:12px;padding:12px;font-size:14px;font-weight:600}
+.row .lg{flex:none;width:32px;height:32px;border-radius:999px;display:grid;place-items:center;background:#f2f2f2}
+.row .lg svg{width:18px;height:18px}
+.row .st{margin-left:auto;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px;background:#111;color:#fff;white-space:nowrap}
+.row .ok{margin-left:auto;display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;color:#1f8f3d;white-space:nowrap}
+.row .ok svg{width:14px;height:14px}
+.down{display:flex;justify-content:center;color:#8e8e93}
+.down svg{width:20px;height:20px}
+.keys{display:flex;align-items:center;justify-content:center;gap:12px}
+.key{display:grid;place-items:center;min-width:56px;height:48px;padding:0 12px;border-radius:12px;background:#f2f2f2;box-shadow:inset 0 -3px 0 rgba(0,0,0,.12);font-size:14px;font-weight:700;color:#161616}
+.pill{display:flex;align-items:center;gap:4px;height:40px;padding:0 16px;border-radius:999px;background:#111}
+.pill i{display:block;width:4px;border-radius:2px;background:#fff}
+.typed{border-radius:12px;background:#f5f5f5;padding:12px;font-size:14px;line-height:1.4}
+.typed b{font-weight:600}
+.caret{display:inline-block;width:2px;height:16px;background:#007aff;vertical-align:-3px;margin-left:2px}
+.sleep{display:flex;align-items:center;justify-content:center;gap:16px}
+.sleep svg.lid{width:120px}
+.mini{display:flex;align-items:center;gap:12px;padding:12px;border-radius:16px;background:#f5f5f5}
+.mini .face{width:40px;height:40px}
+.mini b{display:block;font-size:14px;font-weight:650;line-height:1.25}
+.mini small{display:block;font-size:12px;color:#555}
+.mini .dot{margin-left:auto;width:8px;height:8px;border-radius:999px;background:#34c759;flex:none}
+
+/* ---------- after you install ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);max-width:1240px;margin:0 auto}
+.step{background:var(--card);border-radius:32px;box-shadow:var(--shadow);padding:24px;display:flex;flex-direction:column;gap:16px}
+.step-n{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.02em}
+.step-n i{font-style:normal;width:24px;height:24px;border-radius:999px;display:grid;place-items:center;background:var(--solid-bg);color:var(--solid-fg);font-size:12px}
+.step h3{font-size:20px;line-height:1.2;letter-spacing:-.02em;font-weight:700}
+.step p{font-size:15px;line-height:1.45;color:var(--muted)}
+.stage{background:var(--card-2);border-radius:20px;min-height:148px;display:flex;align-items:center;justify-content:center;padding:16px}
+.drag{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:600;color:var(--muted);text-align:center}
+.drag img{width:56px;height:56px;display:block;margin:0 auto 4px}
+.drag .folder{width:56px;height:56px;margin:0 auto 4px;color:var(--ready)}
+.drag .arr{width:48px;color:var(--faint)}
+.signs{display:grid;gap:8px;width:100%;max-width:240px}
+.signs span{display:flex;align-items:center;justify-content:center;gap:8px;height:40px;border-radius:999px;font-size:14px;font-weight:600}
+.signs .g{background:var(--card);box-shadow:inset 0 0 0 1px var(--hair)}
+.signs .a{background:var(--solid-bg);color:var(--solid-fg)}
+.signs svg{width:16px;height:16px}
+.sw{display:grid;gap:8px;width:100%;max-width:240px}
+.sw span{display:flex;align-items:center;justify-content:space-between;gap:12px;height:44px;padding:0 12px 0 16px;border-radius:14px;background:var(--card);font-size:14px;font-weight:600}
+.sw span::after{content:"";width:40px;height:24px;border-radius:999px;background:var(--done) radial-gradient(circle at 28px 12px,#fff 9px,transparent 10px);flex:none}
+.after{max-width:1240px;margin:24px auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
+.note{display:flex;gap:12px;align-items:flex-start;padding:20px 24px;border-radius:24px;background:var(--ground-3);font-size:15px;line-height:1.45;color:var(--muted)}
+.note b{display:block;color:var(--text);font-size:16px;margin-bottom:4px}
+.note a{color:var(--text);text-decoration:underline;text-underline-offset:3px}
+.note .ic{flex:none;width:32px;height:32px;border-radius:999px;display:grid;place-items:center;background:var(--card);color:var(--text)}
+.note .ic svg{width:16px;height:16px}
+
+/* ---------- close + foot ---------- */
+.close{text-align:center;padding:120px 16px 112px}
+.close h2{margin:0 auto;font-size:clamp(40px,5vw,64px);line-height:1;letter-spacing:-.045em;font-weight:700;max-width:900px;text-wrap:balance}
+.close p{margin:20px 0 32px;font-size:20px;color:var(--muted)}
+.close .ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.trio{display:flex;justify-content:center;align-items:flex-end;gap:16px;margin-bottom:40px}
+.trio .face{width:64px;height:64px}
+.trio .face.mid{width:104px;height:104px}
+.close h2{margin:0 auto;font-size:clamp(40px,5vw,72px);line-height:1;letter-spacing:-.045em;font-weight:700;max-width:900px;text-wrap:balance}
+.close p{margin:20px 0 36px;font-size:20px;color:var(--muted)}
+.close .ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.close .small{margin:20px 0 0;font-size:14px;color:var(--muted)}
+.close .small a{text-decoration:underline;text-underline-offset:3px}
+footer{padding:48px 48px 40px;border-top:1px solid var(--hair);font-size:14px;color:var(--muted)}
+.foot-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) minmax(0,3fr);gap:32px}
+footer .brand{font-size:16px;color:var(--text)}
+footer .brand .mk{width:24px;height:24px}
+footer h2{font-size:13px;font-weight:700;color:var(--text);margin-bottom:12px;letter-spacing:.01em}
+footer ul{display:grid;gap:8px}
+footer .pairs{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:16px}
+footer a:hover{color:var(--text)}
+.foot-row{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:40px;padding-top:24px;border-top:1px solid var(--hair)}
+.foot-row .copy{margin-left:auto}
+
+@media (max-width:1100px){
+  .why{grid-template-columns:1fr;max-width:560px}
+  .steps{grid-template-columns:1fr;max-width:560px}
+  .after{grid-template-columns:1fr;max-width:560px}
+  .foot-top{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .foot-top .pairs-g{grid-column:1/-1}
+}
+@media (max-width:960px){
+  .menu{display:none}
+  .burger{display:grid}
+  .bar-right .btn{display:none}
+}
+@media (max-width:860px){
+  .get{grid-template-columns:1fr;max-width:560px}
+  .dev{min-height:0}
+}
+@media (max-width:600px){
+  :root{--r-block:32px;--gap:8px;--side:16px}
+  .bar-row{padding:0 16px;gap:12px}
+  .top{padding:32px 0 24px}
+  .top h1{font-size:44px}
+  .top p{font-size:18px}
+  .dev{padding:28px 24px 24px;gap:20px}
+  .dev h2{font-size:36px}
+  .dev .sub{font-size:16px}
+  .dev .pic{min-height:0}
+  .dev .acts .btn-lg{width:100%}
+  .here{top:20px;right:20px}
+  .laptop{width:240px}
+  .phone{width:96px}
+  .sec{padding:88px 0 0}
+  .sec-h{margin-bottom:32px;padding:0}
+  .sec-h h2{font-size:40px}
+  .sec-h p{font-size:18px}
+  .reason{border-radius:32px;padding:16px}
+  .reason .art{min-height:0}
+  .reason h3,.reason p{padding:0 8px}
+  .reason p.also{padding:0 8px 8px}
+  .step{border-radius:28px;padding:20px}
+  .note{padding:16px}
+  .close{padding:88px 0 80px}
+  .close .btn-lg{width:100%;max-width:358px}
+  footer{padding:40px 16px 32px}
+  .foot-top{grid-template-columns:1fr 1fr}
+  .foot-top .brand-g{grid-column:1/-1}
+  footer .pairs{grid-template-columns:1fr 1fr}
+  .foot-row .copy{margin-left:0;flex-basis:100%}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script>
+  // Before the page draws: an iPhone, iPad or Android phone sees the iPhone card first; a Mac sees the Mac card marked.
+  (function(){ try{
+    var ua=navigator.userAgent||'', touchMac=/Macintosh/.test(ua)&&navigator.maxTouchPoints>1;
+    var d=/iPhone|iPad|iPod|Android/.test(ua)||touchMac?'phone':(/Macintosh|Mac OS X/.test(ua)?'mac':'');
+    if(d) document.documentElement.setAttribute('data-device',d);
+  }catch(e){} })();
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<symbol id="i-check" viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="lg-openai" viewBox="176 176 364 364"><path d="M508.749 317.399C516.777 287.314 508.991 253.884 485.389 230.282C461.788 206.681 428.36 198.895 398.273 206.923C376.231 184.928 343.39 174.956 311.148 183.596C278.906 192.234 255.45 217.292 247.36 247.361C217.291 255.451 192.233 278.91 183.595 311.149C174.957 343.391 184.927 376.232 206.924 398.274C198.896 428.359 206.683 461.789 230.284 485.391C253.885 508.992 287.313 516.779 317.401 508.75C339.442 530.745 372.286 540.717 404.525 532.079C436.767 523.441 460.223 498.384 468.313 468.315C498.383 460.224 523.44 436.766 532.078 404.526C540.716 372.285 530.747 339.443 508.749 317.402V317.399ZM470.899 244.776C486.892 260.77 493.488 282.601 490.687 303.412L415.577 260.046C412.411 258.218 408.509 258.218 405.345 260.046L317.401 310.82V277.526C317.401 275.191 318.652 273.005 320.676 271.837L387.644 233.174C414.178 218.353 448.346 222.223 470.901 244.776H470.899ZM357.837 311.144L398.275 334.491V381.185L357.837 404.532L317.398 381.185V334.491L357.837 311.144ZM264.776 269.693C265.207 239.305 285.644 211.649 316.453 203.393C338.3 197.54 360.505 202.744 377.127 215.573L302.014 258.937C298.848 260.764 296.898 264.144 296.898 267.798V369.346L268.065 352.699C266.043 351.531 264.776 349.353 264.776 347.017V269.691V269.693ZM203.391 316.454C209.244 294.608 224.854 277.978 244.276 269.999V356.73C244.276 360.384 246.226 363.763 249.392 365.591L337.337 416.365L308.503 433.013C306.481 434.181 303.961 434.188 301.939 433.02L234.971 394.357C208.868 378.789 195.138 347.261 203.391 316.454ZM244.775 470.9C228.781 454.906 222.186 433.075 224.986 412.264L300.096 455.63C303.263 457.457 307.164 457.457 310.328 455.63L398.273 404.856V438.149C398.273 440.485 397.022 442.671 394.997 443.839L328.029 482.502C301.495 497.322 267.327 493.452 244.772 470.9H244.775ZM450.897 445.982C450.466 476.371 430.029 504.027 399.22 512.283C377.373 518.136 355.168 512.932 338.547 500.102L413.659 456.738C416.826 454.911 418.775 451.532 418.775 447.877V346.329L447.609 362.977C449.631 364.145 450.897 366.323 450.897 368.659V445.985V445.982ZM512.282 399.221C506.429 421.068 490.819 437.697 471.397 445.676V358.946C471.397 355.292 469.448 351.912 466.281 350.085L378.336 299.311L407.17 282.663C409.192 281.495 411.712 281.487 413.734 282.655L480.702 321.318C506.805 336.887 520.536 368.415 512.282 399.221Z" fill="currentColor"/></symbol>
+<symbol id="lg-anthropic" viewBox="0 0 94 94"><path d="M18.7657 62.4437L37.1822 52.1167L37.4857 51.2122L37.1822 50.7085H36.2715L33.1852 50.5208L22.6615 50.2391L13.5545 49.8636L4.70044 49.3942L2.47428 48.9248L0.399902 46.1553L0.602281 44.794L2.47428 43.5266L5.15579 43.7613L11.0754 44.1837L19.98 44.794L26.4055 45.1695L35.9679 46.1553H37.4857L37.6881 45.545L37.1822 45.1695L36.7774 44.794L27.5692 38.5508L17.6021 31.9791L12.3908 28.1769L9.60812 26.2524L8.19147 24.4686L7.58433 20.5256L10.1141 17.7091L13.5545 17.9438L14.4146 18.1785L17.9056 20.8542L25.343 26.6279L35.0572 33.7629L36.4739 34.9364L37.0443 34.5514L37.1316 34.2792L36.4739 33.1996L31.212 23.6706L25.596 13.9539L23.0663 9.91695L22.4086 7.52296C22.1538 6.51831 22.0038 5.68714 22.0038 4.65957L24.8877 0.716544L26.5067 0.200195L30.4025 0.716544L32.0215 2.12477L34.4501 7.66379L38.3458 16.3478L44.4172 28.1769L46.188 31.6975L47.1493 34.9364L47.5035 35.9222H48.1106V35.3589L48.6166 28.6933L49.5273 20.5256L50.438 10.0108L50.7415 7.05356L52.2088 3.48605L55.1433 1.56148L57.42 2.64112L59.292 5.31674L59.039 7.05356L57.926 14.2824L55.7504 25.5952L54.3337 33.1996H55.1433L56.1046 32.2138L59.9497 27.1442L66.3752 19.0704L69.2085 15.8784L72.5478 12.3579L74.6728 10.668H78.7203L81.6548 15.0804L80.3394 19.6337L76.1906 24.8911L72.7502 29.3504L67.8172 35.9595L64.7562 41.2734L65.0307 41.7118L65.7681 41.6489L76.8989 39.255L82.9197 38.1753L90.1041 36.9549L93.3422 38.457L93.6963 40.006L92.4315 43.151L84.7411 45.0287L75.7353 46.8594L62.3244 50.0164L62.1759 50.1358L62.3512 50.3958L68.399 50.9432L70.9794 51.084H77.3037L89.0922 51.9759L92.1785 53.9944L93.9999 56.4822L93.6963 58.4068L88.9404 60.8008L82.5655 59.2987L67.6401 55.7312L62.5301 54.4638H61.8217V54.8862L66.0717 59.064L73.9139 66.1051L83.6786 75.2116L84.1845 77.4648L82.9197 79.2485L81.6042 79.0608L73.0032 72.5829L69.6639 69.6726L62.1759 63.3356H61.67V63.9928L63.3902 66.5276L72.5478 80.2812L73.0032 84.5059L72.3454 85.8672L69.9675 86.7121L67.3871 86.2427L61.9735 78.6852L56.4587 70.2359L52.0064 62.6315L51.4687 62.971L48.8189 91.2654L47.6047 92.7206L44.7714 93.8002L42.3934 92.0164L41.1286 89.1061L42.3934 83.3324L43.9113 75.8219L45.1255 69.8604L46.2386 62.4437L46.9184 59.9661L46.8583 59.8003L46.3153 59.8916L40.7238 67.5603L32.2239 79.0608L25.4948 86.2427L23.8758 86.8999L21.0931 85.4447L21.3461 82.863L22.9145 80.5629L32.2239 68.7338L37.8399 61.3641L41.4594 57.1337L41.4242 56.5218L41.2244 56.5048L16.489 72.6299L12.0873 73.1932L10.1647 71.4094L10.4176 68.4991L11.3283 67.5603L18.7657 62.4437Z" fill="#D97757"/></symbol>
+<symbol id="i-down" viewBox="0 0 16 16"><path d="M8 1a.75.75 0 0 1 .75.75v7.44l2.47-2.47a.75.75 0 0 1 1.06 1.06l-3.75 3.75a.75.75 0 0 1-1.06 0L3.72 7.78a.75.75 0 0 1 1.06-1.06l2.47 2.47V1.75A.75.75 0 0 1 8 1Zm-6 11.75a.75.75 0 0 1 .75.75V14h10.5v-.5a.75.75 0 0 1 1.5 0v1.25a.75.75 0 0 1-.75.75H2.25a.75.75 0 0 1-.75-.75V13.5a.75.75 0 0 1 .75-.75Z" fill="currentColor"/></symbol>
+<symbol id="i-arrow-down" viewBox="0 0 20 20"><path d="M10 3v13M4 10l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-globe" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="6.25"/><path d="M1.75 8h12.5M8 1.75c1.8 1.9 2.6 4 2.6 6.25S9.8 12.35 8 14.25C6.2 12.35 5.4 10.25 5.4 8S6.2 3.65 8 1.75Z"/></g></symbol>
+<symbol id="i-refresh" viewBox="0 0 16 16"><path d="M13.25 8A5.25 5.25 0 1 1 11.7 4.3M13.25 2.5v3.25H10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-chip" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3.5" y="3.5" width="9" height="9" rx="2"/><path d="M6 1.5v2M10 1.5v2M6 12.5v2M10 12.5v2M1.5 6h2M1.5 10h2M12.5 6h2M12.5 10h2"/></g></symbol>
+<symbol id="lg-google-g" viewBox="0 0 24 24"><path d="M21.6 12.23c0-.7-.06-1.37-.18-2.02H12v3.82h5.38a4.6 4.6 0 0 1-2 3.02v2.5h3.24c1.9-1.75 2.98-4.33 2.98-7.32Z" fill="#4285F4"/><path d="M12 22c2.7 0 4.96-.9 6.62-2.43l-3.24-2.5c-.9.6-2.04.96-3.38.96-2.6 0-4.8-1.76-5.59-4.12H3.07v2.6A10 10 0 0 0 12 22Z" fill="#34A853"/><path d="M6.41 13.91a6 6 0 0 1 0-3.82v-2.6H3.07a10 10 0 0 0 0 9.02l3.34-2.6Z" fill="#FBBC05"/><path d="M12 5.97c1.47 0 2.79.5 3.83 1.5l2.87-2.87A9.6 9.6 0 0 0 12 2a10 10 0 0 0-8.93 5.49l3.34 2.6C7.2 7.73 9.4 5.97 12 5.97Z" fill="#EA4335"/></symbol>
+<symbol id="lg-apple" viewBox="0 0 24 24"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31a4.05 4.05 0 0 0-3.18-1.72c-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76a4.24 4.24 0 0 0-3.58 2.18c-1.53 2.65-.39 6.57 1.1 8.72.73 1.05 1.6 2.23 2.73 2.19 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.28-.88-2.3-3.49ZM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.65-1.05 1.68-.92 2.68.97.07 1.96-.5 2.56-1.23Z" fill="currentColor"/></symbol>
+</svg>
+
+<header class="bar" id="bar">
+  <div class="bar-row">
+    <a class="brand" href="https://abalone.ai/" aria-label="Abalone home">
+      <svg class="mk mk-light" viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="lg-l" x1="33" y1="19" x2="87" y2="105" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a3242"/><stop offset="1" stop-color="#161c28"/></linearGradient></defs><path d="M62 12 C90 12 108 34 106 60 C104 84 86 102 64 106 C50 109 36 106 31 96 C27 88 33 82 33 76 C33 70 24 68 20 58 C15 44 22 26 38 17 C45 13 53 12 62 12 Z" fill="url(#lg-l)"/><g fill="none" stroke="#f4efe6" stroke-width="13" stroke-linecap="round"><path d="M51.75 48 l3.5 16"/><path d="M83.75 48 l3.5 16"/></g></svg>
+      <svg class="mk mk-dark" viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="lg-d" x1="33" y1="19" x2="87" y2="105" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f8f5ef"/><stop offset="1" stop-color="#e9e3d8"/></linearGradient></defs><path d="M62 12 C90 12 108 34 106 60 C104 84 86 102 64 106 C50 109 36 106 31 96 C27 88 33 82 33 76 C33 70 24 68 20 58 C15 44 22 26 38 17 C45 13 53 12 62 12 Z" fill="url(#lg-d)"/><g fill="none" stroke="#1b2230" stroke-width="13" stroke-linecap="round"><path d="M51.75 48 l3.5 16"/><path d="M83.75 48 l3.5 16"/></g></svg>
+      Abalone
+    </a>
+    <nav aria-label="Main">
+      <ul class="menu">
+        <li class="tr"><a class="mi-a" href="https://abalone.ai/translate">Translate</a>
+          <button class="tr-btn" type="button" aria-expanded="false" aria-controls="tr-menu" aria-label="Languages"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="tr-card" id="tr-menu"><div class="cols"><div class="tr-popular"><p class="tr-h">Popular languages</p><ul class="tr-list"><li><a href="https://abalone.ai/translate/english-to-chinese">English to Chinese</a></li><li><a href="https://abalone.ai/translate/english-to-french">English to French</a></li><li><a href="https://abalone.ai/translate/chinese-to-english">Chinese to English</a></li><li><a href="https://abalone.ai/translate/chinese-to-french">Chinese to French</a></li><li><a href="https://abalone.ai/translate/french-to-english">French to English</a></li><li><a href="https://abalone.ai/translate/french-to-chinese">French to Chinese</a></li></ul></div><div class="tr-other"><p class="tr-h">Other languages</p><ul class="tr-list"><li><a href="https://abalone.ai/translate/english-to-arabic">English to Arabic</a></li><li><a href="https://abalone.ai/translate/arabic-to-english">Arabic to English</a></li><li><a href="https://abalone.ai/translate/english-to-somali">English to Somali</a></li><li><a href="https://abalone.ai/translate/somali-to-english">Somali to English</a></li><li><a href="https://abalone.ai/translate/english-to-urdu">English to Urdu</a></li><li><a href="https://abalone.ai/translate/urdu-to-english">Urdu to English</a></li><li><a href="https://abalone.ai/translate/english-to-hindi">English to Hindi</a></li><li><a href="https://abalone.ai/translate/hindi-to-english">Hindi to English</a></li><li><a href="https://abalone.ai/translate/english-to-tamil">English to Tamil</a></li><li><a href="https://abalone.ai/translate/tamil-to-english">Tamil to English</a></li><li><a href="https://abalone.ai/translate/english-to-telugu">English to Telugu</a></li><li><a href="https://abalone.ai/translate/telugu-to-english">Telugu to English</a></li><li><a href="https://abalone.ai/translate/english-to-punjabi">English to Punjabi</a></li><li><a href="https://abalone.ai/translate/punjabi-to-english">Punjabi to English</a></li><li><a href="https://abalone.ai/translate/english-to-malayalam">English to Malayalam</a></li><li><a href="https://abalone.ai/translate/malayalam-to-english">Malayalam to English</a></li><li><a href="https://abalone.ai/translate/english-to-kannada">English to Kannada</a></li><li><a href="https://abalone.ai/translate/kannada-to-english">Kannada to English</a></li><li><a href="https://abalone.ai/translate/english-to-marathi">English to Marathi</a></li><li><a href="https://abalone.ai/translate/marathi-to-english">Marathi to English</a></li></ul></div></div><a class="tr-all" href="https://abalone.ai/translate/all-languages">View all<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+        </li>
+        <li><a class="mi-a" href="https://abalone.ai/write">Write</a></li>
+        <li><a class="mi-a" href="https://abalone.ai/images">Image</a></li>
+        <li><a class="mi-a" href="https://abalone.ai/pricing">Pricing</a></li>
+      </ul>
+    </nav>
+    <div class="bar-right">
+      <a class="signin" href="https://abalone.ai/sign-in">Sign in</a>
+      <a class="btn btn-solid btn-sm" href="https://abalone.ai/sign-in">Get started</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Menu"><i></i><i></i></button>
+    </div>
+  </div>
+  <div class="sheet" id="sheet" aria-label="Menu">
+    <div class="s-tr">
+      <div class="s-row"><a href="https://abalone.ai/translate">Translate</a><button class="tr-btn" type="button" aria-expanded="false" aria-controls="trs-menu" aria-label="Languages"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+      <div class="tr-card" id="trs-menu"><div class="cols"><div class="tr-popular"><p class="tr-h">Popular languages</p><ul class="tr-list"><li><a href="https://abalone.ai/translate/english-to-chinese">English to Chinese</a></li><li><a href="https://abalone.ai/translate/english-to-french">English to French</a></li><li><a href="https://abalone.ai/translate/chinese-to-english">Chinese to English</a></li><li><a href="https://abalone.ai/translate/chinese-to-french">Chinese to French</a></li><li><a href="https://abalone.ai/translate/french-to-english">French to English</a></li><li><a href="https://abalone.ai/translate/french-to-chinese">French to Chinese</a></li></ul></div><div class="tr-other"><p class="tr-h">Other languages</p><ul class="tr-list"><li><a href="https://abalone.ai/translate/english-to-arabic">English to Arabic</a></li><li><a href="https://abalone.ai/translate/arabic-to-english">Arabic to English</a></li><li><a href="https://abalone.ai/translate/english-to-somali">English to Somali</a></li><li><a href="https://abalone.ai/translate/somali-to-english">Somali to English</a></li><li><a href="https://abalone.ai/translate/english-to-urdu">English to Urdu</a></li><li><a href="https://abalone.ai/translate/urdu-to-english">Urdu to English</a></li><li><a href="https://abalone.ai/translate/english-to-hindi">English to Hindi</a></li><li><a href="https://abalone.ai/translate/hindi-to-english">Hindi to English</a></li><li><a href="https://abalone.ai/translate/english-to-tamil">English to Tamil</a></li><li><a href="https://abalone.ai/translate/tamil-to-english">Tamil to English</a></li><li><a href="https://abalone.ai/translate/english-to-telugu">English to Telugu</a></li><li><a href="https://abalone.ai/translate/telugu-to-english">Telugu to English</a></li><li><a href="https://abalone.ai/translate/english-to-punjabi">English to Punjabi</a></li><li><a href="https://abalone.ai/translate/punjabi-to-english">Punjabi to English</a></li><li><a href="https://abalone.ai/translate/english-to-malayalam">English to Malayalam</a></li><li><a href="https://abalone.ai/translate/malayalam-to-english">Malayalam to English</a></li><li><a href="https://abalone.ai/translate/english-to-kannada">English to Kannada</a></li><li><a href="https://abalone.ai/translate/kannada-to-english">Kannada to English</a></li><li><a href="https://abalone.ai/translate/english-to-marathi">English to Marathi</a></li><li><a href="https://abalone.ai/translate/marathi-to-english">Marathi to English</a></li></ul></div></div><a class="tr-all" href="https://abalone.ai/translate/all-languages">View all<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    </div>
+    <div class="s-row"><a href="https://abalone.ai/write">Write</a></div>
+    <div class="s-row"><a href="https://abalone.ai/images">Image</a></div>
+    <div class="s-row"><a href="https://abalone.ai/pricing">Pricing</a></div>
+    <div class="s-foot">
+      <a class="btn btn-solid btn-md" href="https://abalone.ai/sign-in">Get started</a>
+      <a class="btn btn-ghost btn-md" href="https://abalone.ai/download">Download</a>
+      <a class="btn btn-ghost btn-md" href="https://abalone.ai/sign-in">Sign in</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1. GET ABALONE: the Mac card and the iPhone card; the visitor's own device goes first -->
+  <section class="top" aria-labelledby="h-get">
+    <h1 id="h-get">Get Abalone</h1>
+    <p>Download it for your Mac today. The iPhone app is on its way, and the web app works on any phone right now.</p>
+  </section>
+
+  <section class="get" aria-label="Downloads">
+    <article class="dev d-mac" aria-labelledby="h-mac">
+      <span class="here">This device</span>
+      <div>
+        <h2 id="h-mac">Mac</h2>
+        <p class="sub">Your Agents, plus talking instead of typing in any app.</p>
+      </div>
+      <div class="pic" aria-hidden="true">
+        <svg class="laptop" viewBox="0 0 360 220">
+          <rect x="44" y="8" width="272" height="176" rx="14" fill="#1c1c1e" stroke="rgba(255,255,255,.16)"/>
+          <rect x="54" y="18" width="252" height="156" rx="6" fill="#f4efe6"/>
+          <rect x="54" y="18" width="252" height="20" fill="#e7e1d6"/>
+          <rect x="128" y="18" width="104" height="14" rx="7" fill="#000"/>
+          <rect x="66" y="50" width="64" height="112" rx="8" fill="#ece6db"/>
+          <rect x="74" y="60" width="40" height="8" rx="4" fill="#c9c2b6"/><rect x="74" y="76" width="48" height="8" rx="4" fill="#c9c2b6"/><rect x="74" y="92" width="32" height="8" rx="4" fill="#c9c2b6"/>
+          <rect x="142" y="56" width="120" height="28" rx="14" fill="#fff"/><rect x="154" y="66" width="88" height="8" rx="4" fill="#d8d2c8"/>
+          <rect x="182" y="94" width="112" height="28" rx="14" fill="#161c28"/><rect x="194" y="104" width="80" height="8" rx="4" fill="#5a6274"/>
+          <rect x="142" y="132" width="152" height="30" rx="15" fill="#fff" stroke="#e0dacf"/>
+          <circle cx="280" cy="147" r="9" fill="#111"/>
+          <path d="M4 190h352l-14 16a12 12 0 0 1-9 4H27a12 12 0 0 1-9-4Z" fill="#2c2c2e" stroke="rgba(255,255,255,.16)"/>
+          <rect x="150" y="190" width="60" height="6" rx="3" fill="#1c1c1e"/>
+        </svg>
+      </div>
+      <div class="acts">
+        <a class="btn btn-cream btn-lg" id="mac-download" href="https://github.com/abaloneai/updates/releases/download/macos-v1.46.1/Abalone-1.46.1.dmg"><svg aria-hidden="true"><use href="#i-down"/></svg>Download for Mac <span class="ver" data-ver></span></a>
+        <p class="fine">macOS 14 Sonoma or later · Apple Silicon (M1 or newer) · About 160 MB<br>Opens a .dmg: drag Abalone to Applications.</p>
+      </div>
+    </article>
+
+    <article class="dev d-phone" aria-labelledby="h-phone">
+      <span class="here">This device</span>
+      <div>
+        <h2 id="h-phone">iPhone</h2>
+        <p class="sub">Coming soon to the App Store. Until then, the web app works on your phone today.</p>
+      </div>
+      <div class="pic" aria-hidden="true">
+        <svg class="phone" viewBox="0 0 156 300">
+          <rect x="2" y="2" width="152" height="296" rx="34" fill="#111" stroke="rgba(255,255,255,.4)"/>
+          <rect x="10" y="10" width="136" height="280" rx="27" fill="#fff"/>
+          <rect x="56" y="18" width="44" height="14" rx="7" fill="#111"/>
+          <rect x="22" y="48" width="64" height="10" rx="5" fill="#161616"/>
+          <g transform="translate(22 72)"><rect width="112" height="44" rx="14" fill="#f5f5f5"/><circle cx="22" cy="22" r="12" fill="#ea7358"/><rect x="42" y="14" width="56" height="7" rx="3.5" fill="#bdbdbd"/><rect x="42" y="25" width="36" height="6" rx="3" fill="#dcdcdc"/></g>
+          <g transform="translate(22 124)"><rect width="112" height="44" rx="14" fill="#f5f5f5"/><circle cx="22" cy="22" r="12" fill="#1f9ba5"/><rect x="42" y="14" width="48" height="7" rx="3.5" fill="#bdbdbd"/><rect x="42" y="25" width="40" height="6" rx="3" fill="#dcdcdc"/></g>
+          <g transform="translate(22 176)"><rect width="112" height="44" rx="14" fill="#f5f5f5"/><circle cx="22" cy="22" r="12" fill="#8477e0"/><rect x="42" y="14" width="52" height="7" rx="3.5" fill="#bdbdbd"/><rect x="42" y="25" width="30" height="6" rx="3" fill="#dcdcdc"/></g>
+          <rect x="22" y="244" width="112" height="28" rx="14" fill="#fff" stroke="#e3e3e3"/><circle cx="120" cy="258" r="8" fill="#111"/>
+        </svg>
+      </div>
+      <div class="acts">
+        <span class="coming">Coming soon to the App Store</span>
+        <a class="btn btn-onviolet btn-lg" href="https://abalone.ai/sign-in"><svg aria-hidden="true"><use href="#i-globe"/></svg>Open the web app</a>
+        <p class="fine">Sign in on the web with the same account you use on your Mac.</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- 2. WHY GET THE APP: three things, each drawn -->
+  <section class="sec" aria-labelledby="h-why">
+    <div class="sec-h">
+      <h2 id="h-why">Why get the app</h2>
+      <p>Three things the Mac app does for you.</p>
+    </div>
+    <div class="why">
+      <article class="reason r-cobalt" id="chatgpt" aria-labelledby="h-chatgpt">
+        <div class="art" role="img" aria-label="In the Mac app: Sign in to ChatGPT. Then on the web: ChatGPT is connected.">
+          <div class="win" aria-hidden="true">
+            <div class="win-top"><i></i><i></i><i></i><span>Abalone for Mac</span></div>
+            <div class="row"><span class="lg"><svg><use href="#lg-openai"/></svg></span>ChatGPT<span class="st">Sign in</span></div>
+          </div>
+          <div class="down" aria-hidden="true"><svg><use href="#i-arrow-down"/></svg></div>
+          <div class="win" aria-hidden="true">
+            <div class="win-top"><i></i><i></i><i></i><span>abalone.ai, on the web</span></div>
+            <div class="row"><span class="lg"><svg><use href="#lg-openai"/></svg></span>ChatGPT<span class="ok"><svg><use href="#i-check"/></svg>Connected</span></div>
+          </div>
+        </div>
+        <div>
+          <h3>Connect your ChatGPT plan</h3>
+          <p><b>ChatGPT sign-in happens in the app.</b> Sign in once on your Mac and it works on the web too.</p>
+        </div>
+        <p class="also">A Claude plan connects anywhere, the web included.</p>
+      </article>
+
+      <article class="reason r-sunset" aria-labelledby="h-talk">
+        <div class="art" role="img" aria-label="Hold the fn key and talk. Your words appear, cleaned up, where you are typing.">
+          <div class="keys" aria-hidden="true">
+            <span class="key">fn</span>
+            <span class="pill"><i style="height:8px"></i><i style="height:16px"></i><i style="height:24px"></i><i style="height:12px"></i><i style="height:20px"></i><i style="height:8px"></i><i style="height:16px"></i></span>
+          </div>
+          <div class="typed" aria-hidden="true">Hi Sam, can we move our call to <b>Thursday at 3 pm</b>? Thanks!<span class="caret"></span></div>
+        </div>
+        <div>
+          <h3>Talk instead of typing</h3>
+          <p>Hold <b>fn</b> and talk. Your words show up, cleaned up, in any app.</p>
+        </div>
+        <p class="also">Hold Caps Lock and say what you need: Scribe writes the draft for you.</p>
+      </article>
+
+      <article class="reason r-ink" aria-labelledby="h-closed">
+        <div class="art" role="img" aria-label="A closed laptop, asleep. An Agent still finishes its job: Inbox, 3 need you today, done at 6:58 am.">
+          <div class="sleep" aria-hidden="true">
+            <svg class="lid" viewBox="0 0 120 56"><rect x="6" y="20" width="108" height="16" rx="6" fill="#d8d8dc"/><rect x="2" y="36" width="116" height="8" rx="4" fill="#b8b8bd"/><path d="M96 6a8 8 0 1 0 8 10 6.5 6.5 0 0 1-8-10Z" fill="#8e8e93"/></svg>
+          </div>
+          <div class="mini" aria-hidden="true"><span class="face" data-face="abalone|#fffbf5,#f6ece0|dashes"></span><div><b>Inbox · 3 need you today</b><small>Done 6:58 am, while your Mac slept</small></div><span class="dot"></span></div>
+          <div class="mini" aria-hidden="true"><span class="face" data-face="hexagon|#1f9ba5|dots"></span><div><b>Leads · 6 drafts ready</b><small>Done 2:14 am</small></div><span class="dot"></span></div>
+        </div>
+        <div>
+          <h3>Agents keep working</h3>
+          <p>Your Agents work in the cloud. Close your laptop and they keep going.</p>
+        </div>
+        <p class="also">The finished work waits for you on your Mac and on the web.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3. AFTER YOU INSTALL: three steps, each drawn -->
+  <section class="sec" aria-labelledby="h-install">
+    <div class="sec-h">
+      <h2 id="h-install">After you install</h2>
+      <p>Three steps, about a minute.</p>
+    </div>
+    <ol class="steps">
+      <li class="step">
+        <span class="step-n"><i>1</i>Step one</span>
+        <div class="stage" role="img" aria-label="Drag the Abalone icon onto the Applications folder.">
+          <div class="drag" aria-hidden="true">
+            <div><img src="https://updates.abalone.ai/flow/icon.svg" alt="">Abalone</div>
+            <svg class="arr" viewBox="0 0 48 16"><path d="M2 8h40M36 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div><svg class="folder" viewBox="0 0 56 56"><path d="M4 14a4 4 0 0 1 4-4h14l5 5h21a4 4 0 0 1 4 4v25a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4Z" fill="currentColor" opacity=".85"/><path d="M22 26h12v12H22z" fill="#fff" opacity=".9"/></svg>Applications</div>
+          </div>
+        </div>
+        <h3>Drag it to Applications</h3>
+        <p>Open the .dmg you downloaded and drag Abalone into the Applications folder.</p>
+      </li>
+      <li class="step">
+        <span class="step-n"><i>2</i>Step two</span>
+        <div class="stage" role="img" aria-label="Sign-in buttons: Continue with Google, Continue with Apple.">
+          <div class="signs" aria-hidden="true">
+            <span class="g"><svg><use href="#lg-google-g"/></svg>Continue with Google</span>
+            <span class="a"><svg><use href="#lg-apple"/></svg>Continue with Apple</span>
+          </div>
+        </div>
+        <h3>Sign in</h3>
+        <p>Open Abalone and sign in with Google or Apple. Use the same account as on the web.</p>
+      </li>
+      <li class="step">
+        <span class="step-n"><i>3</i>Step three</span>
+        <div class="stage" role="img" aria-label="Two switches turned on: Microphone, Keyboard access.">
+          <div class="sw" aria-hidden="true"><span>Microphone</span><span>Keyboard access</span></div>
+        </div>
+        <h3>Say yes, if you want to talk</h3>
+        <p>For talking instead of typing, turn on Microphone and Keyboard access when Abalone asks.</p>
+      </li>
+    </ol>
+    <div class="after">
+      <p class="note"><span class="ic" aria-hidden="true"><svg><use href="#i-refresh"/></svg></span><span><b>Updates</b>The app tells you when a new version is ready. See what changed in the <a href="https://abalone.ai/changelog">changelog</a>.</span></p>
+      <p class="note"><span class="ic" aria-hidden="true"><svg><use href="#i-chip"/></svg></span><span><b>Older Mac with an Intel chip?</b>The Mac app needs Apple Silicon. Use the <a href="https://abalone.ai/sign-in">web app</a> instead: your Agents work the same there.</span></p>
+    </div>
+  </section>
+
+  <!-- CLOSE -->
+  <section class="close" aria-labelledby="h-close">
+    <div class="trio" aria-hidden="true">
+      <span class="face" data-face="hexagon|#1f9ba5|dots"></span>
+      <span class="face mid" data-face="abalone|#ea7358|dashes"></span>
+      <span class="face" data-face="cloud|#8477e0|arcs"></span>
+    </div>
+    <h2 id="h-close">Your Agents are ready when you are.</h2>
+    <p>Download for Mac, or start on the web now.</p>
+    <div class="ctas">
+      <a class="btn btn-solid btn-lg" href="https://github.com/abaloneai/updates/releases/download/macos-v1.46.1/Abalone-1.46.1.dmg"><svg aria-hidden="true"><use href="#i-down"/></svg>Download for Mac</a>
+      <a class="btn btn-ghost btn-lg" href="https://abalone.ai/sign-in">Open the web app</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="foot-top">
+    <div class="brand-g">
+      <a class="brand" href="https://abalone.ai/" aria-label="Abalone home">
+        <svg class="mk mk-light" viewBox="0 0 120 120" aria-hidden="true"><path d="M62 12 C90 12 108 34 106 60 C104 84 86 102 64 106 C50 109 36 106 31 96 C27 88 33 82 33 76 C33 70 24 68 20 58 C15 44 22 26 38 17 C45 13 53 12 62 12 Z" fill="#161c28"/><g fill="none" stroke="#f4efe6" stroke-width="13" stroke-linecap="round"><path d="M51.75 48 l3.5 16"/><path d="M83.75 48 l3.5 16"/></g></svg>
+        <svg class="mk mk-dark" viewBox="0 0 120 120" aria-hidden="true"><path d="M62 12 C90 12 108 34 106 60 C104 84 86 102 64 106 C50 109 36 106 31 96 C27 88 33 82 33 76 C33 70 24 68 20 58 C15 44 22 26 38 17 C45 13 53 12 62 12 Z" fill="#f8f5ef"/><g fill="none" stroke="#1b2230" stroke-width="13" stroke-linecap="round"><path d="M51.75 48 l3.5 16"/><path d="M83.75 48 l3.5 16"/></g></svg>
+        Abalone
+      </a>
+    </div>
+    <div>
+      <h2 id="foot-products">Products</h2>
+      <ul aria-labelledby="foot-products">
+        <li><a href="https://abalone.ai/translate">Translate</a></li>
+        <li><a href="https://abalone.ai/write">Write</a></li>
+        <li><a href="https://abalone.ai/images">Image</a></li>
+        <li><a href="https://abalone.ai/automate-gpt">Automate GPT</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 id="foot-resources">Resources</h2>
+      <ul aria-labelledby="foot-resources">
+        <li><a href="https://abalone.ai/pricing">Pricing</a></li>
+        <li><a href="https://abalone.ai/download">Download</a></li>
+        <li><a href="https://abalone.ai/sign-in">Sign in</a></li>
+      </ul>
+    </div>
+    <div class="pairs-g">
+      <h2 id="foot-translate">Translate</h2>
+      <ul class="pairs" aria-labelledby="foot-translate"><li><a href="https://abalone.ai/translate/english-to-chinese">English to Chinese</a></li><li><a href="https://abalone.ai/translate/english-to-french">English to French</a></li><li><a href="https://abalone.ai/translate/chinese-to-english">Chinese to English</a></li><li><a href="https://abalone.ai/translate/chinese-to-french">Chinese to French</a></li><li><a href="https://abalone.ai/translate/french-to-english">French to English</a></li><li><a href="https://abalone.ai/translate/french-to-chinese">French to Chinese</a></li><li><a href="https://abalone.ai/translate/english-to-arabic">English to Arabic</a></li><li><a href="https://abalone.ai/translate/arabic-to-english">Arabic to English</a></li><li><a href="https://abalone.ai/translate/english-to-somali">English to Somali</a></li><li><a href="https://abalone.ai/translate/somali-to-english">Somali to English</a></li><li><a href="https://abalone.ai/translate/english-to-urdu">English to Urdu</a></li><li><a href="https://abalone.ai/translate/urdu-to-english">Urdu to English</a></li><li><a href="https://abalone.ai/translate/english-to-hindi">English to Hindi</a></li><li><a href="https://abalone.ai/translate/hindi-to-english">Hindi to English</a></li><li><a href="https://abalone.ai/translate/english-to-tamil">English to Tamil</a></li><li><a href="https://abalone.ai/translate/tamil-to-english">Tamil to English</a></li><li><a href="https://abalone.ai/translate/english-to-telugu">English to Telugu</a></li><li><a href="https://abalone.ai/translate/telugu-to-english">Telugu to English</a></li><li><a href="https://abalone.ai/translate/english-to-punjabi">English to Punjabi</a></li><li><a href="https://abalone.ai/translate/punjabi-to-english">Punjabi to English</a></li><li><a href="https://abalone.ai/translate/english-to-malayalam">English to Malayalam</a></li><li><a href="https://abalone.ai/translate/malayalam-to-english">Malayalam to English</a></li><li><a href="https://abalone.ai/translate/english-to-kannada">English to Kannada</a></li><li><a href="https://abalone.ai/translate/kannada-to-english">Kannada to English</a></li><li><a href="https://abalone.ai/translate/english-to-marathi">English to Marathi</a></li><li><a href="https://abalone.ai/translate/marathi-to-english">Marathi to English</a></li><li><a href="https://abalone.ai/translate/all-languages">View all</a></li></ul>
+    </div>
+  </div>
+  <div class="foot-row">
+    <a href="https://abalone.ai/privacy">Privacy</a>
+    <a href="https://abalone.ai/terms">Terms</a>
+    <a href="https://abalone.ai/support">Support</a>
+    <a href="https://abalone.ai/changelog">Changelog</a>
+    <a href="https://abalone.ai/translate">Translator</a>
+    <span class="copy">© 2026 Abalone. On the web and Mac today. iPhone: coming soon.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // Agent faces, after agent-avatar.json (shapes, eyes, the ink rule at luminance 0.35).
+  var S = {
+    abalone:{b:'<path d="M62 12 C90 12 108 34 106 60 C104 84 86 102 64 106 C50 109 36 106 31 96 C27 88 33 82 33 76 C33 70 24 68 20 58 C15 44 22 26 38 17 C45 13 53 12 62 12 Z"/>',g:'M38 37 C44 27 55 21 67 21 C56 25 47 31 43 40 Z',ex:9.5,ey:-2},
+    squircle:{b:'<rect x="16" y="18" width="88" height="88" rx="30"/>',g:'M33 40 C38 31 48 27 59 27 C49 30 42 35 38 42 Z'},
+    hexagon:{b:'<path d="M60 16 L98 38 L98 82 L60 104 L22 82 L22 38 Z" stroke="BODY" stroke-width="12" stroke-linejoin="round"/>',g:'M51 25 L60 20 L69 25 L60 31 Z'},
+    cloud:{b:'<circle cx="40" cy="70" r="26"/><circle cx="64" cy="52" r="30"/><circle cx="86" cy="72" r="22"/><rect x="22" y="70" width="80" height="34" rx="17"/>',g:'M42 41 C46 32 55 26 66 27 C56 31 49 36 47 43 Z'}
+  };
+  function eyes(k,ink,hl){
+    switch(k){
+      case 'dots': return '<ellipse cx="42" cy="58" rx="9" ry="11" fill="'+ink+'"/><ellipse cx="78" cy="58" rx="9" ry="11" fill="'+ink+'"/><circle cx="45" cy="53.5" r="3.2" fill="'+hl+'"/><circle cx="81" cy="53.5" r="3.2" fill="'+hl+'"/>';
+      case 'small-googly': return '<ellipse cx="44" cy="58" rx="6" ry="8" fill="'+ink+'"/><ellipse cx="76" cy="58" rx="6" ry="8" fill="'+ink+'"/><circle cx="46.2" cy="54.5" r="2" fill="'+hl+'"/><circle cx="78.2" cy="54.5" r="2" fill="'+hl+'"/>';
+      case 'arcs': return '<g fill="none" stroke="'+ink+'" stroke-width="4.5" stroke-linecap="round"><path d="M35 60 q9 -11 18 0"/><path d="M67 60 q9 -11 18 0"/></g>';
+      default: return '<g stroke="'+ink+'" stroke-width="13" stroke-linecap="round"><path d="M42.25 50 l3.5 16"/><path d="M74.25 50 l3.5 16"/></g>';
+    }
+  }
+  function lum(hex){
+    var n=parseInt(hex.slice(1),16),c=[(n>>16)&255,(n>>8)&255,n&255].map(function(v){v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)});
+    return .2126*c[0]+.7152*c[1]+.0722*c[2];
+  }
+  var uid=0;
+  function face(shape,body,eye){
+    var s=S[shape]||S.abalone, cols=body.split(','), main=cols[0], fill=main, defs='';
+    if(cols.length>1){ var id='fg'+(++uid); defs='<defs><linearGradient id="'+id+'" x1="33" y1="19" x2="87" y2="105" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="'+cols[0]+'"/><stop offset="1" stop-color="'+cols[1]+'"/></linearGradient></defs>'; fill='url(#'+id+')'; }
+    var light=lum(main)>=.35, ink=light?'#1b2230':'#f4efe6', hl=light?'#ffffff':main;
+    return '<svg viewBox="0 0 120 120" aria-hidden="true">'+defs+'<g fill="'+fill+'">'+s.b.replace('BODY',fill)+'</g>'+
+      '<path d="'+s.g+'" fill="#ffffff" opacity=".3"/><g transform="translate('+(s.ex||0)+' '+(s.ey||0)+')">'+eyes(eye,ink,hl)+'</g></svg>';
+  }
+  document.querySelectorAll('[data-face]').forEach(function(el){ var p=el.getAttribute('data-face').split('|'); el.innerHTML=face(p[0],p[1],p[2]); });
+
+  // The menu: the burger opens the sheet; each Languages arrow opens its list; Escape or a tap outside closes them.
+  var burger=document.querySelector('.burger'), sheet=document.getElementById('sheet');
+  burger.addEventListener('click',function(){ var open=burger.getAttribute('aria-expanded')!=='true'; burger.setAttribute('aria-expanded',String(open)); sheet.classList.toggle('open',open); });
+  var arrows=document.querySelectorAll('.tr-btn');
+  function closeLists(except){ arrows.forEach(function(b){ if(b===except) return; b.setAttribute('aria-expanded','false'); document.getElementById(b.getAttribute('aria-controls')).classList.remove('open'); }); }
+  arrows.forEach(function(b){ b.addEventListener('click',function(e){ e.stopPropagation(); var card=document.getElementById(b.getAttribute('aria-controls')), open=b.getAttribute('aria-expanded')!=='true'; closeLists(b); b.setAttribute('aria-expanded',String(open)); card.classList.toggle('open',open); }); });
+  document.addEventListener('click',function(e){ if(!e.target.closest('.tr-card')) closeLists(null); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ closeLists(null); if(sheet.classList.contains('open')){ burger.setAttribute('aria-expanded','false'); sheet.classList.remove('open'); burger.focus(); } } });
+
+
+  // The version shown on the Mac button is read from its own address, which the release script rewrites.
+  var a=document.getElementById('mac-download'), v=document.querySelector('[data-ver]');
+  var m=a && /Abalone-([0-9]+\.[0-9]+\.[0-9]+)\.dmg/.exec(a.getAttribute('href'));
+  if(m && v) v.textContent=m[1];
+})();
+</script>
+</body>
+</html>
