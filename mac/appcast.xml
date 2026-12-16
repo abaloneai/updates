@@ -6,6 +6,35 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.46.1 — Richer message colours, and changes that show at once</title>
+            <pubDate>Wed, 16 Dec 2026 12:03:02 +0000</pubDate>
+            <sparkle:version>120</sparkle:version>
+            <sparkle:shortVersionString>1.46.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>Your messages</h2>
+                <ul>
+                <li>Your own message now sits on a deep, rich version of your Agent’s colour with white words, in light and dark. Light colours such as mustard and mint no longer look flat.</li>
+                </ul>
+                <h2>Changes show at once</h2>
+                <ul>
+                <li>A deleted chat or Agent leaves the screen the moment you confirm, before you are taken back.</li>
+                <li>A new colour or face for an Agent shows everywhere straight away: its chats, its page and the list.</li>
+                </ul>
+                <h2>Smaller things</h2>
+                <ul>
+                <li>An app you have already connected in a chat’s apps card now offers “Add another”, for a second account.</li>
+                <li>A new Agent can choose its own name and face once it knows its job, when you left them as offered.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.46.1/Abalone-1.46.1.dmg"
+                sparkle:edSignature="jX3uv/K6jMtD4rVqqd10jlUc0rh3Gcr9s7Y87z0UXpCHRw5Od3dw+WxXfmc+r0eObMiHcCPpBgH50B8jVJ6VBA=="
+                length="160801459"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.46.0 — A new first run, a calmer chat top, and glass throughout</title>
             <pubDate>Wed, 16 Dec 2026 05:07:18 +0000</pubDate>
             <sparkle:version>119</sparkle:version>
