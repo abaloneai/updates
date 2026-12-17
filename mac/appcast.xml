@@ -6,6 +6,43 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.47.0 — Meet your main Agent, more models to pick, and brighter messages</title>
+            <pubDate>Thu, 17 Dec 2026 01:06:57 +0000</pubDate>
+            <sparkle:version>121</sparkle:version>
+            <sparkle:shortVersionString>1.47.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>A new start for new people</h2>
+                <ul>
+                <li>The first screens now begin with your main Agent, named Abalone. You can rename it and change its look.</li>
+                <li>Then add more Agents with one press each, or make your own.</li>
+                <li>Your first job waits in your main Agent’s message box, ready to send.</li>
+                <li>Every step has Back, and the main button always sits at the bottom.</li>
+                </ul>
+                <h2>More models</h2>
+                <ul>
+                <li>The model menu has a new list, More models, with every model AI provided by Abalone can run, grouped by who made it.</li>
+                <li>Three open models join it: Kimi K3.1 Pro, Mistral Large 4 and a newer DeepSeek V4.1 Flash. Picking one exact model comes with Pro.</li>
+                </ul>
+                <h2>Colours</h2>
+                <ul>
+                <li>Your own messages are brighter, with white words, in every Agent colour.</li>
+                <li>An Agent’s SOUL.md, MEMORY.md and USER.md cards are now calm grey cards, not bright red and blue.</li>
+                </ul>
+                <h2>Smaller things</h2>
+                <ul>
+                <li>The download page is now abalone.ai/download.</li>
+                <li>Long descriptions in lists wrap to a second line and are no longer cut short.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.47.0/Abalone-1.47.0.dmg"
+                sparkle:edSignature="jQ82LJI21cZmlxY2q6gSW6WVM4HcgxOLNwqwwymJIa3zN5EJvllEkX8pg3ELbwq18mrvYPYGHowsCQnhM0MUDA=="
+                length="160805680"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.46.1 — Richer message colours, and changes that show at once</title>
             <pubDate>Wed, 16 Dec 2026 12:03:02 +0000</pubDate>
             <sparkle:version>120</sparkle:version>
