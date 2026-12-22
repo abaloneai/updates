@@ -6,6 +6,28 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.48.0 — Updates download while you work</title>
+            <pubDate>Tue, 22 Dec 2026 11:32:59 +0000</pubDate>
+            <sparkle:version>122</sparkle:version>
+            <sparkle:shortVersionString>1.48.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>Restart when you’re ready</h2>
+                <p>Starting with your next update, Abalone downloads new versions in the background on Wi-Fi or Ethernet.</p>
+                <ul>
+                <li>Click the blue button at the bottom of the sidebar and choose Restart to install the update. Abalone waits for you to finish dictating and reopens your chat.</li>
+                <li>Choose Not now to keep working. The update installs when you quit Abalone.</li>
+                <li>On a hotspot, in Low Data Mode, or if your Mac needs an administrator’s password, you choose when to download.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.48.0/Abalone-1.48.0.dmg"
+                sparkle:edSignature="F1fcewmLjnS7e4P+gF4khfCjEizh+vOnC88xpG+5kgBoq9h3dAICYyjR8UBbz9D6PtercVKr0tsYsHVrERQKBA=="
+                length="160855092"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.47.0 — Meet your main Agent, more models to pick, and brighter messages</title>
             <pubDate>Thu, 17 Dec 2026 01:06:57 +0000</pubDate>
             <sparkle:version>121</sparkle:version>
