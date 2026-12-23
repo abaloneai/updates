@@ -6,6 +6,28 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.50.0 — Softer edges, and a clearer message box</title>
+            <pubDate>Wed, 23 Dec 2026 17:24:15 +0000</pubDate>
+            <sparkle:version>124</sparkle:version>
+            <sparkle:shortVersionString>1.50.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>What’s better</h2>
+                <ul>
+                <li>As you scroll, words now blur softly behind the controls at the top of a chat, an Agent’s page and the side panel.</li>
+                <li>Words now fade softly behind the message box too, so the top and bottom of a chat match.</li>
+                <li>In the message box, Send is now at the end, in your Agent’s colour, with the microphone just before it. While the box is empty, the microphone sits at the end on its own.</li>
+                <li>Deleting your account and the note on sharing data with AI are worded more clearly.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.50.0/Abalone-1.50.0.dmg"
+                sparkle:edSignature="PzAYpZCLqem0kHp+Kh4liyKF+Bchp7hc5RmOcM1OFjug2y+URsL3RL+ES9CwDz2Kr9T7/nDlossutmyJ//I6Aw=="
+                length="160883744"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.49.0 — A clearer message box, Schedule chats you can spot, and Claude Opus 5.6</title>
             <pubDate>Wed, 23 Dec 2026 01:12:32 +0000</pubDate>
             <sparkle:version>123</sparkle:version>
