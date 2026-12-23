@@ -6,6 +6,58 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.49.0 — A clearer message box, Schedule chats you can spot, and Claude Opus 5.6</title>
+            <pubDate>Wed, 23 Dec 2026 01:12:32 +0000</pubDate>
+            <sparkle:version>123</sparkle:version>
+            <sparkle:shortVersionString>1.49.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>The message box</h2>
+                <ul>
+                <li>Its buttons are bigger and easier to read.</li>
+                <li>The microphone always sits in the same place at the end of the box, so you never press Send by mistake after you speak.</li>
+                <li>You can change the model while a reply is still running. Your pick is used for your next message.</li>
+                </ul>
+                <h2>New models</h2>
+                <ul>
+                <li>Claude Opus 5.6 and Claude Sonnet 5.6, on AI provided by Abalone and on your own Claude subscription.</li>
+                </ul>
+                <h2>A new start for new people</h2>
+                <ul>
+                <li>Meet your main Agent, choose who answers your Agents, then learn dictation and Scribe on your Mac (or connect your apps in a browser).</li>
+                <li>You land straight in a chat with your main Agent, with four ready jobs to start from.</li>
+                </ul>
+                <h2>Plans and billing</h2>
+                <ul>
+                <li>Billing and Plans are now two clear places: Billing for your own plan and payments, Plans for the plan cards.</li>
+                <li>Every plan card follows the same layout, so they are easy to compare.</li>
+                </ul>
+                <h2>Smaller things</h2>
+                <ul>
+                <li>Chats a Schedule started wear a small clock in the sidebar and on each Agent’s page.</li>
+                <li>When an Agent asks to create something, the Create button can also “Always allow” it, so the next one needs no press.</li>
+                <li>Pictures in a chat open full screen.</li>
+                <li>Questions such as “Switch model?” come as one clear card.</li>
+                <li>The coloured SOUL.md, MEMORY.md and USER.md cards are back.</li>
+                <li>An Agent uses your Mac’s browser and files only when you send the message from your Mac.</li>
+                </ul>
+                <h2>Fixes</h2>
+                <ul>
+                <li>A very long answer no longer starts over by itself.</li>
+                <li>Scrolling up while a reply is being written keeps your place.</li>
+                <li>The end of a chat stays just above a notice over the message box.</li>
+                <li>A long message you send opens at its end.</li>
+                <li>Searching your chats works on accounts with many chats.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.49.0/Abalone-1.49.0.dmg"
+                sparkle:edSignature="A4vLZ0kRgcsjioF9qDluTLg4Uk/LpV0xXFUqes3GfG/EjneE0c7guH4QFMiYMKhdEiWYU3AvgVJFcAikJD60Aw=="
+                length="160883375"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.48.0 — Updates download while you work</title>
             <pubDate>Tue, 22 Dec 2026 11:32:59 +0000</pubDate>
             <sparkle:version>122</sparkle:version>
