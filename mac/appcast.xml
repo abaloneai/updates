@@ -6,6 +6,30 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.51.0 — Change the model while your Agent replies</title>
+            <pubDate>Thu, 24 Dec 2026 15:29:11 +0000</pubDate>
+            <sparkle:version>125</sparkle:version>
+            <sparkle:shortVersionString>1.51.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>What’s better</h2>
+                <ul>
+                <li>You can pick another model while your Agent is still replying. The reply carries on, and the message you send next is answered by the new model, right after it.</li>
+                <li>In the message box, the ＋ now comes first, just before the model, and both have the same filled shape. The microphone and the other buttons beside it are lighter too.</li>
+                </ul>
+                <h2>What’s fixed</h2>
+                <ul>
+                <li>Get Plus at the foot of the sidebar opens the plans again.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.51.0/Abalone-1.51.0.dmg"
+                sparkle:edSignature="scSP2/q6Duv0GHAp7OfwqVe0im5O0Xu0kF590I6jJiftr3n/ZdHSaOst5hUHV9cehrPtHgA20YJI7KezyiiDCg=="
+                length="160878237"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.50.0 — Softer edges, and a clearer message box</title>
             <pubDate>Wed, 23 Dec 2026 17:24:15 +0000</pubDate>
             <sparkle:version>124</sparkle:version>
