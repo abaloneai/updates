@@ -6,6 +6,27 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.52.0 — Simpler plans and billing</title>
+            <pubDate>Fri, 25 Dec 2026 08:16:51 +0000</pubDate>
+            <sparkle:version>127</sparkle:version>
+            <sparkle:shortVersionString>1.52.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>What’s better</h2>
+                <ul>
+                <li>Billing is simpler: your plan is one row that opens the plans, with only the ways to manage it under that.</li>
+                <li>Already on a plan? The way to the next one up now stays at the foot of the sidebar and at the top of Settings.</li>
+                <li>Switch between paying on the web and in the iPhone app without waiting: cancel where you pay now, then pick a plan in the other place straight away. It starts that day, and you get money back for the days you had left.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.52.0/Abalone-1.52.0.dmg"
+                sparkle:edSignature="pVwGWkGvmXMlDhQrHHTBPERb1su+CdMhkczfcUaPjT6q6QsG6gOKAeLRr1jbmDxgL+4IkayyVlf43Wpn3KOVAw=="
+                length="160886570"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.51.1 — A calmer message box</title>
             <pubDate>Thu, 24 Dec 2026 20:20:18 +0000</pubDate>
             <sparkle:version>126</sparkle:version>
