@@ -6,6 +6,33 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.54.0 — One chat per Agent, with threads</title>
+            <pubDate>Sat, 26 Dec 2026 16:10:35 +0000</pubDate>
+            <sparkle:version>129</sparkle:version>
+            <sparkle:shortVersionString>1.54.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>New</h2>
+                <ul>
+                <li>Each Agent has one main chat you always come back to. Your earlier chats are all still there, as threads.</li>
+                <li>Give an Agent a longer job and it can start a thread for it by itself, so the chat stays free. The result comes back into the chat when it’s done.</li>
+                <li>The Threads list shows what each one is doing: Working, Needs you, Ready for review or Complete.</li>
+                </ul>
+                <h2>What’s better</h2>
+                <ul>
+                <li>A chat you come back to after a break uses less of your plan: a long one is summed up in the background while you’re away.</li>
+                <li>Add an app an Agent asked for from Connected apps, and the chat that asked carries on by itself.</li>
+                <li>The ＋ menu lines up with the message box and has clearer icons.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.54.0/Abalone-1.54.0.dmg"
+                sparkle:edSignature="41uj2fN1mCN4ilKQcUVDkukTm2XZEl09Wmbx+3vxG6IdLzDimibGvU6SMc/COIbRnjNAg51pi7uJsvyoAAhwCw=="
+                length="160821660"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.53.0 — See the page your Agent is on</title>
             <pubDate>Sat, 26 Dec 2026 07:28:53 +0000</pubDate>
             <sparkle:version>128</sparkle:version>
