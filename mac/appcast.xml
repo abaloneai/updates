@@ -6,6 +6,33 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.53.0 — See the page your Agent is on</title>
+            <pubDate>Sat, 26 Dec 2026 07:28:53 +0000</pubDate>
+            <sparkle:version>128</sparkle:version>
+            <sparkle:shortVersionString>1.53.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>What’s new</h2>
+                <ul>
+                <li>When your Agent uses a browser or your cloud computer, a card in the chat shows the screen and follows each step as it works. Press Open for a closer look.</li>
+                </ul>
+                <h2>What’s better</h2>
+                <ul>
+                <li>The side panel no longer opens by itself: it opens when you open it.</li>
+                <li>Ask for your cloud computer or your Mac’s browser by name, and your Agent switches to it in the same chat.</li>
+                <li>Before your Mac asks for a permission, Abalone now tells you what it is for.</li>
+                <li>Abalone asks you once about sharing with AI companies, when you set it up, and not again.</li>
+                <li>The message box stays on your last words when you finish dictating, and a new chat opens at its end.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.53.0/Abalone-1.53.0.dmg"
+                sparkle:edSignature="D7kSTTBhlnujs96gjlT8VZXKu9JKaZ4ORz1v2KJanZEOBQWvy1ARaaevKAm8Fy7lH0McpIAsUfHJiu+X4V2SAQ=="
+                length="160911639"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.52.0 — Simpler plans and billing</title>
             <pubDate>Fri, 25 Dec 2026 08:16:51 +0000</pubDate>
             <sparkle:version>127</sparkle:version>
