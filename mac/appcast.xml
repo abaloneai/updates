@@ -6,6 +6,34 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.56.0 — Clearer threads, shorter chats</title>
+            <pubDate>Sun, 27 Dec 2026 09:39:49 +0000</pubDate>
+            <sparkle:version>130</sparkle:version>
+            <sparkle:shortVersionString>1.56.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>What’s better</h2>
+                <ul>
+                <li>The Threads list is easier to read. Each thread shows if it needs you, is working or is ready to review, and finished ones are folded away.</li>
+                <li>When an Agent mentions another chat, you see a small blue link with its icon. Click it to go there.</li>
+                <li>Longer replies put the key words in bold, so you can skim them.</li>
+                <li>While an Agent works, the chat shows only its newest step. Click that line to see every step, right there in the chat.</li>
+                <li>The card of an Agent’s browser or computer shows only while the Agent is working.</li>
+                <li>Click a photo or PDF in the message box to see it full size, also in a new chat.</li>
+                <li>Open a PDF and you can scroll through every page, not just the first.</li>
+                <li>Drop files anywhere on a chat, then press Enter to send them. A folder can’t be attached, and the message box now says so.</li>
+                <li>A message you send goes straight to its place in the chat and stays there.</li>
+                <li>Sheets have a plain, solid top, with nothing blurred behind the title.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.56.0/Abalone-1.56.0.dmg"
+                sparkle:edSignature="huwtyBFZm2sgF2PvSKwWTkqJujF51TsVRfSxfBqggbV7BRsFEhXVdxyljckEqKrMQUkawT1DDfFGf0//dDczCA=="
+                length="160876956"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.54.0 — One chat per Agent, with threads</title>
             <pubDate>Sat, 26 Dec 2026 16:10:35 +0000</pubDate>
             <sparkle:version>129</sparkle:version>
