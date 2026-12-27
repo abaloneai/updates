@@ -227,7 +227,7 @@
                 </tr>
             </tbody>
         </table>
-        <p>We don't read your location, your contacts, or your browsing outside Abalone's own browser.</p>
+        <p>We don't read your precise location or your contacts. Apart from the public page visits described in section 5, including the page that sent you, we don't read your browsing outside Abalone's own browser.</p>
         <p>We use cookies and similar tools to run Abalone. In the web app, a cookie tells the site whether to open the app or the home page. Each app keeps your sign-in on your device so you stay signed in: the Mac app in a file, the iPhone app in the phone's keychain, and the web app in your browser's storage.</p>
         <p>The apps also keep a few things on your device so they open quickly and nothing you typed is lost: your unsent message drafts, messages and choices that haven't reached us yet (for example while you were offline) and a few display choices, and in the iPhone app the name on your account. The iPhone app remembers whether you finished the first steps after signing up. It keeps your Agents’ faces and order, and a separate copy of what it last loaded so you can see it offline. That includes your Agents, recent chat titles and previews of their latest messages, and the newest messages in up to five chats you opened last. These copies stay on your phone. The app clears them when you sign out or someone else signs in. Deleting the app removes them too. When the app sees that a chat was deleted, it removes its copy of that chat. The iPhone app also keeps your Agents' names and faces on the phone for the share sheet until you sign out. After you send a message to an Agent, the iPhone app tells iOS that Agent's name and face, so iOS can suggest it at the top of the share sheet. That stays on your phone, in iOS's own store; it is never sent to us, and it is deleted when you sign out or delete that Agent.</p>
         <p>When you share a web link to Abalone from another app, your iPhone itself asks that site for the page's title and picture to show them on the share sheet; nothing of that reaches us, and only the title the sharing app gave goes with your message.</p>
@@ -293,7 +293,7 @@
         <p>We may use what you keep in Abalone, and how you use it, to make Abalone better. You can tell us not to use your content this way (below). For example, we look at dictations and polished text to find mistakes, see which features people use, turn real requests into tests, tune our prompts, and train or tune AI models that power Abalone.</p>
         <ul>
             <li>If you'd rather we didn't use your content this way, email <strong>hello@abalone.ai</strong> from your account's address and we'll stop, including for what you made before. If you're in the EU or UK, this is how you use your right to object to this use. Everything still works the same, and your history stays.</li>
-            <li>We do this only to improve Abalone. We never sell it or use it for ads. The Abalone Mac app, iPhone app and web app use no ad trackers or tracking pixels, and the abalone.ai pages this policy covers load no tracker, tracking pixel or analytics script, ours or anyone else's.</li>
+            <li>We do this only to improve Abalone. We never sell it or use it for ads. The Abalone Mac app, iPhone app and web app use no ad trackers or tracking pixels. On the public abalone.ai pages this policy covers, Cloudflare counts visits for us with a small script: the page you opened, the page that sent you, your country, your browser, system and kind of device, and how fast the page loaded. It uses no cookies, and it doesn't tell us who you are. Our own server also counts visits to the home page: the day, and whether you came from another site.</li>
             <li>We never use what you've deleted.</li>
             <li>Before we use content this way, we take out names, emails and other details that point to you where we can, and only a small number of people at Abalone can see it.</li>
             <li>Content you made before 23 October 2026 is never used this way. Until then our policy said "No AI training on your data", and we keep that promise for everything made under it.</li>
@@ -337,8 +337,8 @@
                 </tr>
                 <tr>
                     <td>Cloudflare</td>
-                    <td>Holds our weekly backup; serves abalone.ai and the web app</td>
-                    <td>An encrypted copy of our data it can't read; your IP when you visit abalone.ai or use the web app</td>
+                    <td>Holds our weekly backup; serves abalone.ai and the web app; counts visits to public abalone.ai pages</td>
+                    <td>An encrypted copy of our data it can't read; your IP when you visit abalone.ai or use the web app; for public pages, the page opened, referring page, country, browser, system, device type and page load time</td>
                 </tr>
                 <tr>
                     <td>GitHub</td>
@@ -429,7 +429,7 @@
             <li>A plan you pay for by card ends at once, and your card is removed from Stripe within minutes.</li>
             <li>A plan you bought in the iPhone app is billed by Apple, and deleting your Abalone account doesn't stop Apple's billing: cancel it in your Apple subscriptions (<a href="https://apps.apple.com/account/subscriptions/">https://apps.apple.com/account/subscriptions/</a>) first. The app tells you this before you delete, with a button that opens them.</li>
             <li>We delete everything that identifies you: your profile, email and name, dictations, audio, dictionary, chats and their files, agents, memory pages, schedules, skills, purchases and devices; we ask Composio to delete your app logins and E2B to delete your cloud computer, which takes your own AI's sign-in with it. This is done within 30 days, copies in our backups included.</li>
-            <li>What's on your own device stays there until you remove it: your files, and what an app keeps on your device (section 3). If you signed in with Apple, Apple keeps its own record of that sign-in, under Apple's own policy, until you remove it: in your Apple Account settings, open Sign in with Apple, choose Abalone, then Stop Using. Companies in section 7 keep their own short records on their own schedules (Composio, and Supabase's service logs, up to a year).</li>
+            <li>What's on your own device stays there until you remove it: your files, and what an app keeps on your device, except what section 3 says the app clears when you sign out. If you signed in with Apple, Apple keeps its own record of that sign-in, under Apple's own policy, until you remove it: in your Apple Account settings, open Sign in with Apple, choose Abalone, and stop using it there. Companies in section 7 keep their own short records on their own schedules (Composio, and Supabase's service logs, up to a year).</li>
             <li><strong>What we keep:</strong>
                 <ul>
                     <li>Billing records the law requires: Stripe keeps invoices and payments for tax, and Apple keeps its own records of App Store purchases.</li>
