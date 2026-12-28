@@ -6,6 +6,28 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.58.0 — Threads and Schedules</title>
+            <pubDate>Mon, 28 Dec 2026 16:32:28 +0000</pubDate>
+            <sparkle:version>133</sparkle:version>
+            <sparkle:shortVersionString>1.58.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>What’s better</h2>
+                <ul>
+                <li>Your main chat shows up to three threads, with the ones that need you first. Choose See all to open the full list.</li>
+                <li>Unread replies are in Ready to review. Read a thread and it moves to Idle on your next visit. Tick a thread and you have five seconds to undo. You can also choose Mark as done from the thread menu or ask your Agent to close it. To reopen it, choose Reopen above the message box or send a message.</li>
+                <li>Schedules now write in your Agent’s main chat. Click the clock and name to read the instruction. Open a past run to jump straight to it.</li>
+                <li>Want a Schedule in its own thread? Ask your Agent. If the chat is busy or waiting for your answer, the Schedule shows when it was due and what it’s waiting for. Times that come due while it waits run together once.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.58.0/Abalone-1.58.0.dmg"
+                sparkle:edSignature="jnL9bCWDN0HwfSCQQ3KaGu4PcqdMPUr1mRfxYpz/tcAouyPFL4l5l/Dl8fWLNiipUZmMd+VGQc4Z8mYz1j/4DA=="
+                length="160843446"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.57.0 — Free answers from day one</title>
             <pubDate>Mon, 28 Dec 2026 11:03:14 +0000</pubDate>
             <sparkle:version>132</sparkle:version>
