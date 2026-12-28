@@ -6,6 +6,26 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.58.1 — Your saved keys, on your phone too</title>
+            <pubDate>Mon, 28 Dec 2026 17:04:39 +0000</pubDate>
+            <sparkle:version>134</sparkle:version>
+            <sparkle:shortVersionString>1.58.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>What’s better</h2>
+                <ul>
+                <li>You can now add, replace and delete the API keys your Agents use from your phone, in Settings → Secrets.</li>
+                <li>Deleting a key now asks you first, on every device.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.58.1/Abalone-1.58.1.dmg"
+                sparkle:edSignature="5MLoYXO5O5obNP+fkn/Eg53/gykFYTlC/jjEO6SDQGU3cAOnKb+c/yxdYfR6iG3oB+6MCSbiCcwBnqDbfm07AA=="
+                length="160844162"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.58.0 — Threads and Schedules</title>
             <pubDate>Mon, 28 Dec 2026 16:32:28 +0000</pubDate>
             <sparkle:version>133</sparkle:version>
