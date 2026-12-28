@@ -6,6 +6,31 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.57.0 — Free answers from day one</title>
+            <pubDate>Mon, 28 Dec 2026 11:03:14 +0000</pubDate>
+            <sparkle:version>132</sparkle:version>
+            <sparkle:shortVersionString>1.57.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>What’s new</h2>
+                <ul>
+                <li>Your Agents now answer on the free plan. New accounts also get a welcome week, with 17 times the usual free use.</li>
+                <li>Setup starts with the Claude or ChatGPT plan you already pay for. No plan? Start free.</li>
+                <li>On Free, your own plan answers first and Abalone’s AI is the backup.</li>
+                </ul>
+                <h2>What’s better</h2>
+                <ul>
+                <li>Changing plans shows what you pay today, and what renews and when.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.57.0/Abalone-1.57.0.dmg"
+                sparkle:edSignature="uDwXE7+8qwXbETyAhwUp46DRhu6+M3hD2FN+XCv7BFFsVWyjxQH7B6uPfH6gwhbZfcSRR7EqiW09auN1wWAEDw=="
+                length="160841374"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.56.1 — Cleaner presses</title>
             <pubDate>Mon, 28 Dec 2026 04:39:03 +0000</pubDate>
             <sparkle:version>131</sparkle:version>
