@@ -6,6 +6,25 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.56.1 — Cleaner presses</title>
+            <pubDate>Mon, 28 Dec 2026 04:39:03 +0000</pubDate>
+            <sparkle:version>131</sparkle:version>
+            <sparkle:shortVersionString>1.56.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>What’s better</h2>
+                <ul>
+                <li>Rows, menus and cards light up as one clean shape when you press them, and nothing stays lit afterwards.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.56.1/Abalone-1.56.1.dmg"
+                sparkle:edSignature="U+sncyiLAYie7R57bwy9sNSW+0gRdK99RaXJE/cFA2S5JokCG2JoefS18797iqskAJFFHuCudSIjV4oI78bkBg=="
+                length="160877028"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.56.0 — Clearer threads, shorter chats</title>
             <pubDate>Sun, 27 Dec 2026 09:39:49 +0000</pubDate>
             <sparkle:version>130</sparkle:version>
