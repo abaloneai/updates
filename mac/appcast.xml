@@ -6,6 +6,26 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.62.0 — Use Claude Code on your Mac</title>
+            <pubDate>Tue, 29 Dec 2026 16:49:13 +0000</pubDate>
+            <sparkle:version>139</sparkle:version>
+            <sparkle:shortVersionString>1.62.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>New</h2>
+                <ul>
+                <li>Ask an Agent to use Claude Code in a folder you’ve allowed on your Mac, from any device. It uses the sign-in you already have in Terminal and your own plan, and asks once for each Agent and folder.</li>
+                </ul>
+                <p>We’ve updated our <a href="https://abalone.ai/privacy">privacy policy</a> to cover Claude Code on your Mac.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.62.0/Abalone-1.62.0.dmg"
+                sparkle:edSignature="gd4BBxJ+AKcok7tWqohUK5PpesFIwcWZX3cJ9hdYk5vOdOkGOHd0SFqRfIsXqKCTHqpy+7wdZZiSekD0AUAhBA=="
+                length="161096611"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.61.0 — A calmer chat, and Agents that say where you left off</title>
             <pubDate>Tue, 29 Dec 2026 15:45:34 +0000</pubDate>
             <sparkle:version>138</sparkle:version>
