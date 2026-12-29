@@ -6,6 +6,29 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.60.0 — A clearer view of your usage, and more room to read</title>
+            <pubDate>Tue, 29 Dec 2026 11:08:14 +0000</pubDate>
+            <sparkle:version>137</sparkle:version>
+            <sparkle:shortVersionString>1.60.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>What’s better</h2>
+                <ul>
+                <li>When you have used 75% of a limit, a slim banner shows above the message box. Click it to see your limits and when they reset.</li>
+                <li>Usage bars look the same everywhere: blue, then yellow from 75%, then red from 90%.</li>
+                <li>The usage ring in the message box is gone, so nothing shows until you are close to a limit.</li>
+                <li>A Threads button at the top of each Agent’s chat opens its threads, and shows when one needs you or has a new reply.</li>
+                <li>Chats use more of the window’s width on your Mac and the web, with even margins.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.60.0/Abalone-1.60.0.dmg"
+                sparkle:edSignature="Z9lMkY79yzghhmTS60Yw+zLjxRtGF3mjfz31/ZmzWJYff5omhdlecmATRlIsZvothV9cfPoUX8Qc0f36HxL8DQ=="
+                length="161061514"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.59.0 — Your Agents can work on your Mac</title>
             <pubDate>Tue, 29 Dec 2026 07:36:23 +0000</pubDate>
             <sparkle:version>136</sparkle:version>
