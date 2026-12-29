@@ -6,6 +6,33 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.59.0 — Your Agents can work on your Mac</title>
+            <pubDate>Tue, 29 Dec 2026 07:36:23 +0000</pubDate>
+            <sparkle:version>136</sparkle:version>
+            <sparkle:shortVersionString>1.59.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>New</h2>
+                <ul>
+                <li>Give an Agent a folder on your Mac and it can run commands and edit code there. Protected files, such as your saved keys and git settings, still need your OK.</li>
+                <li>Ask from your phone or the web and the work runs on your Mac, in the folders you allowed. Your Mac needs to be on, with Abalone open.</li>
+                <li>Ask an Agent to use Codex on your Mac, from any device. It asks once for each Agent and folder, and uses your own plan.</li>
+                <li>A laptop button at the top of the chat shows whether your Mac is connected and which folders are allowed.</li>
+                </ul>
+                <h2>What’s better</h2>
+                <ul>
+                <li>The Agent’s face and name now sit together on the left of every chat’s top.</li>
+                </ul>
+                <p>We’ve updated our <a href="https://abalone.ai/privacy">privacy policy</a> to cover commands and files on your Mac.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.59.0/Abalone-1.59.0.dmg"
+                sparkle:edSignature="fzpvEfJYQfHyXJJJxPgKOQXfdC5YbgtPgel3WfkpEME/BDhT6elpuhYTacjy/0bfmqUxRdigG084tKBl1jZgCA=="
+                length="161039410"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.58.2 — Easier ways to finish and tidy your threads</title>
             <pubDate>Mon, 28 Dec 2026 19:09:30 +0000</pubDate>
             <sparkle:version>135</sparkle:version>
