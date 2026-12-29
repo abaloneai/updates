@@ -354,8 +354,6 @@ footer a:hover{color:var(--text)}
 /* ---------- the makers ---------- */
 .mk4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;max-width:1216px;margin:auto}.mk4 li{padding:24px;border-radius:24px;background:var(--ground-3)}.mk4 i{display:block;width:72px;height:72px;margin-bottom:24px}.mk4 h3{font-size:20px;letter-spacing:-.03em;line-height:1.2}.mk4 p{margin:8px 0 0;color:var(--muted);line-height:1.4}.mk4 .btn{margin-top:20px}
 /* ---------- the models, one line ---------- */
-.runs{padding:72px 0 0;text-align:center}.runs h2{font-size:24px;letter-spacing:-.03em}
-.runs ul{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:20px 0}.runs p{color:var(--muted);text-wrap:balance}
 /* ---------- one night ---------- */
 .night{max-width:1280px;margin:120px auto 0;padding:80px 80px 0;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:64px;background:var(--ground-3)}
 .night h2{margin:0;font-size:clamp(40px,5vw,72px);line-height:1;letter-spacing:-.045em;font-weight:700;text-wrap:balance}
@@ -371,7 +369,7 @@ footer a:hover{color:var(--text)}
 @media (max-width:600px){.first h1{font-size:clamp(32px,9.6vw,48px)}.sky{padding:64px 12px 0}.wins{margin:32px -12px 0;padding-bottom:28px;gap:12px}.wins ul{gap:12px}.wins li{width:292px;padding:12px}.wins li>i{width:72px}.first .line{font-size:16px;margin-top:20px}.first .go{gap:8px}.first .go .btn{padding-inline:20px}.soon-line{padding:0 8px}
 .wake{margin-top:64px}
 .mk4{gap:8px}.mk4 li{padding:16px}.mk4 i{width:56px;height:56px;margin-bottom:16px}.mk4 h3{font-size:16px}.mk4 p{font-size:14px}.mk4 .btn{padding-inline:12px}
-.runs{padding-top:56px}.runs .mp{height:44px;font-size:14px}.runs .mp .lg{width:28px;height:28px}.night li{grid-template-columns:minmax(0,1fr);gap:0;font-size:16px;padding:16px 0}.night time{font-size:14px}}
+.night li{grid-template-columns:minmax(0,1fr);gap:0;font-size:16px;padding:16px 0}.night time{font-size:14px}}
 @media (max-width:359px){.first h1{font-size:28px}}
 /* ---------- the apps: pills, a shelf, one card opened ---------- */
 .pills{display:flex;justify-content:center;gap:8px;max-width:1216px;margin:32px auto 0}
@@ -412,6 +410,10 @@ footer a:hover{color:var(--text)}
   .about{padding:20px 16px calc(24px + env(safe-area-inset-bottom))}.about h3{font-size:24px}.about .say{margin:8px 0 20px}.about .crew{margin:0 0 20px}.about .btn{width:100%}.about .st{font-size:14px}
 }
 .stage .a-race .scr{height:auto;aspect-ratio:9/4}
+.ais{margin:0 auto 40px;font-weight:600;color:rgba(255,255,255,.88)}.ais p{margin:0 0 12px;font-size:14px;font-weight:500;color:rgba(255,255,255,.72)}
+.ais ul{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;list-style:none;margin:0;padding:0;font-size:14px;line-height:20px;letter-spacing:-.01em}.ais li{display:flex;align-items:center;gap:8px;white-space:nowrap}.ais svg,.ais i{flex:none;width:16px;height:16px}
+.ais i{display:grid;place-items:center;border-radius:4px;background:rgba(255,255,255,.88);color:#070b26;font-size:12px;font-style:normal;line-height:1;font-weight:700}.sky:has(.ais){padding-top:48px}.link-card .ais{display:none}
+@media (max-width:600px){.ais .full{display:none}.sky:has(.ais){padding-top:32px}.ais{margin-bottom:28px}.ais p{margin-bottom:8px;font-size:12px}.ais ul{gap:8px 12px;font-size:12px;line-height:16px}.ais li{gap:4px}.ais svg,.ais i{width:12px;height:12px}.ais i{font-size:9px;border-radius:3px}}
 </style>
 </head>
 <body>
@@ -507,6 +509,8 @@ footer a:hover{color:var(--text)}
   <section class="first" aria-labelledby="h-hero">
     <div class="sky">
       <svg class="stars" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><g fill="#fff" opacity=".7"><circle cx="493" cy="163" r="1"/><circle cx="821" cy="253" r="1"/><circle cx="194" cy="42" r="1"/><circle cx="832" cy="289" r="1.5"/><circle cx="130" cy="121" r="1.5"/><circle cx="576" cy="407" r="1"/><circle cx="227" cy="142" r="1"/><circle cx="62" cy="336" r="1.5"/><circle cx="566" cy="107" r="1"/><circle cx="644" cy="156" r="1.5"/><circle cx="187" cy="318" r="1.5"/><circle cx="804" cy="267" r="1"/><circle cx="374" cy="134" r="2"/><circle cx="583" cy="53" r="1.5"/><circle cx="24" cy="157" r="1.5"/><circle cx="1051" cy="107" r="2"/><circle cx="877" cy="314" r="1.5"/><circle cx="892" cy="239" r="1"/><circle cx="487" cy="164" r="1.5"/><circle cx="98" cy="49" r="1"/><circle cx="957" cy="328" r="1.5"/><circle cx="1072" cy="281" r="2"/><circle cx="712" cy="82" r="1"/><circle cx="146" cy="219" r="1"/><circle cx="913" cy="149" r="1"/><circle cx="738" cy="231" r="1.5"/><circle cx="1153" cy="109" r="1.5"/><circle cx="216" cy="39" r="1"/><circle cx="578" cy="399" r="1"/><circle cx="260" cy="177" r="1"/><circle cx="605" cy="243" r="1"/><circle cx="97" cy="190" r="1"/><circle cx="595" cy="384" r="1.5"/><circle cx="47" cy="173" r="1.5"/><circle cx="668" cy="86" r="2"/><circle cx="169" cy="158" r="1"/><circle cx="919" cy="157" r="1"/><circle cx="522" cy="203" r="1"/><circle cx="688" cy="301" r="1"/><circle cx="754" cy="30" r="2"/><circle cx="357" cy="194" r="1.5"/><circle cx="604" cy="300" r="1"/><circle cx="909" cy="114" r="2"/><circle cx="435" cy="66" r="1"/><circle cx="137" cy="36" r="1"/><circle cx="316" cy="318" r="1"/><circle cx="1128" cy="259" r="1"/><circle cx="668" cy="26" r="1"/><circle cx="1093" cy="157" r="2"/><circle cx="420" cy="252" r="1"/><circle cx="505" cy="232" r="2"/><circle cx="1017" cy="26" r="1"/><circle cx="872" cy="235" r="1"/><circle cx="886" cy="118" r="2"/><circle cx="394" cy="24" r="1"/><circle cx="530" cy="137" r="1"/><circle cx="1086" cy="114" r="1"/><circle cx="864" cy="141" r="1"/><circle cx="675" cy="34" r="1.5"/><circle cx="1167" cy="67" r="2"/><circle cx="92" cy="261" r="2"/><circle cx="200" cy="228" r="1"/><circle cx="1182" cy="92" r="1.5"/><circle cx="616" cy="344" r="2"/><circle cx="655" cy="425" r="2"/><circle cx="1091" cy="118" r="1.5"/><circle cx="703" cy="208" r="2"/><circle cx="162" cy="151" r="1"/><circle cx="101" cy="210" r="1"/><circle cx="561" cy="349" r="1"/><circle cx="352" cy="360" r="2"/><circle cx="1175" cy="249" r="2"/><circle cx="809" cy="119" r="1"/><circle cx="442" cy="88" r="1"/><circle cx="537" cy="67" r="2"/><circle cx="790" cy="121" r="1"/><circle cx="423" cy="90" r="1.5"/><circle cx="1161" cy="404" r="2"/><circle cx="1088" cy="233" r="1"/><circle cx="171" cy="25" r="1"/></g><path d="M1040 84a44 44 0 1 0 40 62a36 36 0 0 1-40-62z" fill="#ffeec2"/></svg>
+    <!-- The models: names from model-catalog.ts, each one Abalone runs, 29 Dec 2026 (GPT-6.3 Astra on the person's own ChatGPT plan). -->
+    <div class="ais"><p id="h-ais">Runs on the best AI</p><ul aria-labelledby="h-ais"><li><svg aria-hidden="true"><use href="#lg-openai"/></svg>GPT-6.3 Astra</li><li><svg aria-hidden="true"><use href="#lg-anthropic"/></svg><span><span class="full">Claude </span>Opus 5.6</span></li><li><svg aria-hidden="true"><use href="#lg-anthropic"/></svg><span><span class="full">Claude </span>Sonnet 5.6</span></li><li><svg aria-hidden="true"><use href="#lg-anthropic"/></svg><span><span class="full">Claude </span>Fable 5.2</span></li><li><svg aria-hidden="true"><use href="#lg-deepseek"/></svg><span>DeepSeek V4.1<span class="full"> Flash</span></span></li><li><i aria-hidden="true">K</i>Kimi K3.1 Pro</li></ul></div>
     <h1 id="h-hero"><span>Your team of</span> <span>super smart Agents.</span></h1>
     <p class="line">Build anything. Do any job. Get it done.</p>
     <div class="go">
@@ -573,13 +577,6 @@ footer a:hover{color:var(--text)}
       <svg class="status" viewBox="0 0 348 49" aria-hidden="true"><use href="#phone-status"/></svg>
       <img src="https://updates.abalone.ai/home/assets/phone-threads.jpg" width="720" height="1476" alt="Threads grouped by status: one needs you, two are working and two are ready to review." loading="lazy" decoding="async">
     </div></div></div>
-  </section>
-
-  <!-- 3. THE MODELS: names from model-catalog.ts, offered on our key, 28 Dec 2026. -->
-  <section class="runs" id="models" aria-labelledby="h-models">
-    <h2 id="h-models">Runs on the best AI.</h2>
-    <ul><li class="mp"><span class="lg"><svg aria-hidden="true"><use href="#lg-openai"/></svg></span>GPT-6.2 Sol</li><li class="mp"><span class="lg"><svg aria-hidden="true"><use href="#lg-anthropic"/></svg></span>Claude Opus 5.6</li><li class="mp"><span class="lg"><svg aria-hidden="true"><use href="#lg-anthropic"/></svg></span>Claude Fable 5.2</li><li class="mp"><span class="lg"><svg aria-hidden="true"><use href="#lg-deepseek"/></svg></span>DeepSeek V4.1 Flash</li></ul>
-    <p>AI is included, with the top models on Pro. Already pay for ChatGPT or Claude? Plug in your plan.</p>
   </section>
 
   <!-- 4. MAKERS. Example makers: the page says these apps are coming soon. -->
@@ -673,6 +670,7 @@ footer a:hover{color:var(--text)}
     <p class="buy">Sign up on the web, then pick your plan there. Monthly, cancel any time.</p>
     <div class="faq">
       <h3>Questions</h3>
+      <dl><dt>Which AI do I get?</dt><dd>AI is included on every plan, and Pro has the top models. GPT-6.3 Astra runs on your own ChatGPT plan: plug it in and your Agents use it.</dd></dl>
       <dl><dt>Can I use my ChatGPT or Claude plan?</dt><dd>Yes. Plug it in and it drives your Agents. Without one, AI provided by Abalone runs them, on Free too.</dd></dl>
       <dl><dt>Does anything go out without me?</dt><dd>In your connected apps, a message to someone else waits for your Send, and changes wait for your OK. You can choose to let an Agent add events to your own calendar without asking. On its own cloud computer, it works without asking.</dd></dl>
       <dl><dt>Do my Agents stop when I close my laptop?</dt><dd>No. Every account gets a cloud computer, and your Agents keep going on it. Plus and Pro give it more time each week.</dd></dl>
