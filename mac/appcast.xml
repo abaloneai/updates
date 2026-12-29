@@ -6,6 +6,28 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.61.0 — A calmer chat, and Agents that say where you left off</title>
+            <pubDate>Tue, 29 Dec 2026 15:45:34 +0000</pubDate>
+            <sparkle:version>138</sparkle:version>
+            <sparkle:shortVersionString>1.61.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>What’s better</h2>
+                <ul>
+                <li>Chats on your Mac and the web sit in one centred column that is easier to read, with more room around the buttons at the top.</li>
+                <li>On your iPhone, each Agent shows what was last said, so you can see where you left off.</li>
+                <li>Right-click a thread on a chat’s Threads card or in search to rename, move, finish or delete it. On your iPhone, hold it.</li>
+                <li>Long numbered lists show every number whole.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.61.0/Abalone-1.61.0.dmg"
+                sparkle:edSignature="uq1oq8MbsH93W9nyC+8HzcNVi5c7NKTMwJaRffuizQ588NPvUwd0xDOZtCptUvalDysVBz5s9OopsCsZTmLzDw=="
+                length="161055815"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.60.0 — A clearer view of your usage, and more room to read</title>
             <pubDate>Tue, 29 Dec 2026 11:08:14 +0000</pubDate>
             <sparkle:version>137</sparkle:version>
