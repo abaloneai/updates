@@ -227,9 +227,10 @@ main{padding:0 var(--side)}
 .plan .btn{margin-top:auto}
 .plan.star{background:#000000;color:#ffffff;box-shadow:inset 0 0 0 1px var(--ink-rim)}
 .plan.star .for,.plan.star .price > span:last-child,.plan.star .sub{color:rgba(255,255,255,.66)}
-/* Pro's size: three radio buttons, so it works with the keys and without the script; the three prices and usage lines
-   share one cell, so switching never moves the card. Without :has() it shows Pro 100. */
+/* Pro, Max and Ultra on one card: three radio buttons, so it works with the keys and without the script; the three names,
+   prices, usage lines and buttons share one cell each, so switching never moves the card. Without :has() it shows Pro. */
 .plan .seg{margin:0 0 0 auto;border:0;min-width:0}
+@media (max-width:360px){ .plan .pname{gap:8px} .plan .seg label > span{padding:4px 8px} }
 .swap{display:grid}
 .swap > *{grid-area:1/1;visibility:hidden}
 .pro:has([value="100"]:checked) [data-v="100"],.pro:has([value="200"]:checked) [data-v="200"],.pro:has([value="500"]:checked) [data-v="500"]{visibility:visible}
@@ -650,30 +651,30 @@ footer a:hover{color:var(--text)}
         <a class="btn btn-md btn-cream" href="https://abalone.ai/sign-in">Get Plus</a>
       </article>
       <article class="plan pro">
-        <div class="pname"><span class="tl t-violet"><span class="face" data-face="abalone|#fffbf5,#f1ecf8|dashes"></span></span><h3>Pro</h3>
-          <fieldset class="seg"><legend class="vh">Pro size</legend>
-            <label><input class="vh" type="radio" name="pro" value="100" checked><span><span class="vh">Pro </span>100</span></label>
-            <label><input class="vh" type="radio" name="pro" value="200"><span><span class="vh">Pro </span>200</span></label>
-            <label><input class="vh" type="radio" name="pro" value="500"><span><span class="vh">Pro </span>500</span></label>
+        <div class="pname"><span class="tl t-violet"><span class="face" data-face="abalone|#fffbf5,#f1ecf8|dashes"></span></span><h3 class="swap"><span data-v="100">Pro</span><span data-v="200">Max</span><span data-v="500">Ultra</span></h3>
+          <fieldset class="seg"><legend class="vh">Pick a plan</legend>
+            <label><input class="vh" type="radio" name="pro" value="100" checked><span>Pro</span></label>
+            <label><input class="vh" type="radio" name="pro" value="200"><span>Max</span></label>
+            <label><input class="vh" type="radio" name="pro" value="500"><span>Ultra</span></label>
           </fieldset></div>
         <p class="for">For bigger jobs, every day.</p>
         <p class="price"><span class="swap" aria-live="polite"><b data-v="100">$100</b><b data-v="200">$200</b><b data-v="500">$500</b></span><span>/month</span></p>
         <p class="sub swap"><span data-v="100">5× Plus’s usage each week.</span><span data-v="200">10× Plus’s usage each week.</span><span data-v="500">25× Plus’s usage each week.</span></p>
         <ul>
           <li>Everything in Plus</li>
-          <li>Heavy and Max, top models for your hardest work</li>
+          <li>Heavy and Max levels for your hardest work</li>
           <li>Pick any model in any chat</li>
         </ul>
-        <a class="btn btn-md btn-ghost" href="https://abalone.ai/sign-in">Get Pro</a>
+        <a class="btn btn-md btn-ghost" href="https://abalone.ai/sign-in"><span class="swap"><span data-v="100">Get Pro</span><span data-v="200">Get Max</span><span data-v="500">Get Ultra</span></span></a>
       </article>
     </div>
     <p class="buy">Sign up on the web, then pick your plan there. Monthly, cancel any time.</p>
     <div class="faq">
       <h3>Questions</h3>
-      <dl><dt>Which AI do I get?</dt><dd>AI is included on every plan, and Pro has the top models. GPT-6.3 Astra runs on your own ChatGPT plan: plug it in and your Agents use it.</dd></dl>
+      <dl><dt>Which AI do I get?</dt><dd>AI is included on every plan. Pro, Max and Ultra have the top models. GPT-6.3 Astra runs on your own ChatGPT plan: plug it in and your Agents use it.</dd></dl>
       <dl><dt>Can I use my ChatGPT or Claude plan?</dt><dd>Yes. Plug it in and it drives your Agents. Without one, AI provided by Abalone runs them, on Free too.</dd></dl>
       <dl><dt>Does anything go out without me?</dt><dd>In your connected apps, a message to someone else waits for your Send, and changes wait for your OK. You can choose to let an Agent add events to your own calendar without asking. On its own cloud computer, it works without asking.</dd></dl>
-      <dl><dt>Do my Agents stop when I close my laptop?</dt><dd>No. Every account gets a cloud computer, and your Agents keep going on it. Plus and Pro give it more time each week.</dd></dl>
+      <dl><dt>Do my Agents stop when I close my laptop?</dt><dd>No. Every account gets a cloud computer, and your Agents keep going on it. Every paid plan gives it more time each week.</dd></dl>
       <dl><dt>Can I cancel?</dt><dd>Yes. Plans are monthly, and you can cancel any time.</dd></dl>
     </div>
   </section>
