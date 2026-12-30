@@ -6,6 +6,25 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.64.0 — New names for our plans</title>
+            <pubDate>Wed, 30 Dec 2026 13:38:13 +0000</pubDate>
+            <sparkle:version>141</sparkle:version>
+            <sparkle:shortVersionString>1.64.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>What’s better</h2>
+                <ul>
+                <li>Pro 100, Pro 200 and Pro 500 are now called Pro, Max and Ultra. The price and usage of each plan stay the same.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.64.0/Abalone-1.64.0.dmg"
+                sparkle:edSignature="QlXM+02kgfXFBqBChBvs03QF8reM8Mo+unx3+6VooFK2Hnzz+nVa5FoEyrB1YzrCuKvdhFK7i5jd/PhTpUFSAA=="
+                length="161116729"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.63.0 — See what your Agent made, and tidier chats</title>
             <pubDate>Wed, 30 Dec 2026 11:44:31 +0000</pubDate>
             <sparkle:version>140</sparkle:version>
