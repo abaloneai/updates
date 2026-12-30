@@ -6,6 +6,32 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.63.0 — See what your Agent made, and tidier chats</title>
+            <pubDate>Wed, 30 Dec 2026 11:44:31 +0000</pubDate>
+            <sparkle:version>140</sparkle:version>
+            <sparkle:shortVersionString>1.63.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>New</h2>
+                <ul>
+                <li>When an Agent adds a calendar event, sets up a Schedule or makes an Agent or a Skill, a card in the chat shows it, with Open and Undo where they apply.</li>
+                </ul>
+                <h2>What’s better</h2>
+                <ul>
+                <li>The icons under a reply now line up with its text.</li>
+                <li>A Schedule’s line in a chat stays tidy. Open it to copy its instructions or run it again.</li>
+                <li>The soft light around a working Agent’s face is no longer cut off into a grey square.</li>
+                <li>On your iPhone, the top of a chat is one line, and it is easier to read in dark mode.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.63.0/Abalone-1.63.0.dmg"
+                sparkle:edSignature="QZ2DB4u1vLRfn3lz3hc45qOtY+DGZsiBUs/ow1G6Jj8HQeIIZ0HkuRw+N0/U0hkQvZRddO7Q8aWlahbC/4vXBA=="
+                length="161117627"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.62.0 — Use Claude Code on your Mac</title>
             <pubDate>Tue, 29 Dec 2026 16:49:13 +0000</pubDate>
             <sparkle:version>139</sparkle:version>
