@@ -6,6 +6,36 @@
         <description>Updates for Abalone Flow.</description>
         <language>en</language>
         <item>
+            <title>Version 1.65.0 — A Library for your docs and files</title>
+            <pubDate>Thu, 31 Dec 2026 03:04:21 +0000</pubDate>
+            <sparkle:version>142</sparkle:version>
+            <sparkle:shortVersionString>1.65.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="108"/>
+            <description><![CDATA[
+                <h2>New</h2>
+                <ul>
+                <li>Your docs and files now have one home: the Library, in the sidebar. Sort them into folders, and find what changed last under Recent.</li>
+                <li>Write docs right in Abalone, or upload PDFs, pictures and other files.</li>
+                <li>Open files right where they are: flick through PDFs, zoom into pictures, and play video and sound in place.</li>
+                <li>Edit tables (CSV) and text files right there. Your changes save by themselves.</li>
+                <li>All your Agents share your Library. Ask one to save something there, or to use what is already in it.</li>
+                </ul>
+                <h2>What’s better</h2>
+                <ul>
+                <li>Ask your Agent to change an event it added to your calendar, like “move it to 2”, and it does it right away. The chat shows what changed, with Undo where it can be put back. Events with guests or a meeting link still ask first.</li>
+                <li>Search now covers your Library too: names of files and folders, and the words inside your docs.</li>
+                <li>Deleted something? Open Trash and put it back. Things stay there until you delete them for good.</li>
+                </ul>
+                <p>We’ve updated our <a href="https://abalone.ai/privacy">privacy policy</a> to cover the Library.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/abaloneai/updates/releases/download/macos-v1.65.0/Abalone-1.65.0.dmg"
+                sparkle:edSignature="ZQXlfP3JVnnfaK6voN6poELROA1O4n9OoHa0sLtf40pCkn5PJHIhLKcOJhcMU83MDe7C83CwVXb/MNWUBi5sAw=="
+                length="162241249"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 1.64.0 — New names for our plans</title>
             <pubDate>Wed, 30 Dec 2026 13:38:13 +0000</pubDate>
             <sparkle:version>141</sparkle:version>
